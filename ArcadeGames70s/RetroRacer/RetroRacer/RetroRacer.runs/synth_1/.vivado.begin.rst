@@ -1,5 +1,0 @@
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado" Owner="rscott" Host="rscottubuntu-5440" Pid="2387312" HostCore="12" HostMemory="16054012">
-    </Process>
-</ProcessHandle>
