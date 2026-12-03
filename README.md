@@ -1,7 +1,7 @@
 # RetroBoy: A FPGA-Based SoC Game Console
 
 <p align="center">
-  <img src=".assets/RetroBoy-icon.png" width="400" alt="RetroBoy">
+  <img src="Docs/RetroBoy-icon.png" width="400" alt="RetroBoy">
 </p>
 
 ## **Project Description**
@@ -14,7 +14,7 @@ RetroBoy is a FPGA based game console, My idea for this project is to create a d
 | SoC: |
 ## **RetoBoy (REV 1) Block Diagram**
 <p align="center">
-  <img src=".assets/BlockDiagram.png" width="400" alt="Block Diagram">
+  <img src="Docs/BlockDiagram.png" width="400" alt="Block Diagram">
 </p>
 
 
