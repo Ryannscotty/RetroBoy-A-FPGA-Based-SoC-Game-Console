@@ -1,0 +1,494 @@
+#-----------------------------------------------------------
+# xsim v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Fri Nov 13 10:04:34 2026
+# Process ID         : 113006
+# Current directory  : /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/build
+# Command line       : xsim -mode tcl -source {xsim.dir/mux2_tb_sim/xsim_script.tcl}
+# Log file           : /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/build/xsim.log
+# Journal file       : /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/build/xsim.jou
+# Running On         : rscottubuntu-5440
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-1345U
+# CPU Frequency      : 4403.372 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 12
+# Host memory        : 16439 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 18586 MB
+# Available Virtual  : 9664 MB
+#-----------------------------------------------------------
+source xsim.dir/mux2_tb_sim/xsim_script.tcl
+# xsim {mux2_tb_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+Error: MISMATCH: PCSrc='0' PCTarget=0x1B98CA53 PCPlus4=0x4867850A | expected PCNext=0x4867850A got 0x1B98CA53
+Time: 30 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x1B98CA53 PCPlus4=0x4867850A | expected PCNext=0x1B98CA53 got 0x4867850A
+Time: 40 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x1B98CA53 PCPlus4=0x6078460F | expected PCNext=0x6078460F got 0x1B98CA53
+Time: 50 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x1B98CA53 PCPlus4=0x6078460F | expected PCNext=0x1B98CA53 got 0x6078460F
+Time: 60 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x1B98CA53 PCPlus4=0xBEEFDEAD | expected PCNext=0xBEEFDEAD got 0x1B98CA53
+Time: 70 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x1B98CA53 PCPlus4=0xBEEFDEAD | expected PCNext=0x1B98CA53 got 0xBEEFDEAD
+Time: 80 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xDEADBEEF PCPlus4=0x1B98CA53 | expected PCNext=0x1B98CA53 got 0xDEADBEEF
+Time: 90 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xDEADBEEF PCPlus4=0x1B98CA53 | expected PCNext=0xDEADBEEF got 0x1B98CA53
+Time: 100 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xDEADBEEF PCPlus4=0x4867850A | expected PCNext=0x4867850A got 0xDEADBEEF
+Time: 110 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xDEADBEEF PCPlus4=0x4867850A | expected PCNext=0xDEADBEEF got 0x4867850A
+Time: 120 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xDEADBEEF PCPlus4=0x6078460F | expected PCNext=0x6078460F got 0xDEADBEEF
+Time: 130 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xDEADBEEF PCPlus4=0x6078460F | expected PCNext=0xDEADBEEF got 0x6078460F
+Time: 140 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xDEADBEEF PCPlus4=0xBEEFDEAD | expected PCNext=0xBEEFDEAD got 0xDEADBEEF
+Time: 150 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xDEADBEEF PCPlus4=0xBEEFDEAD | expected PCNext=0xDEADBEEF got 0xBEEFDEAD
+Time: 160 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xDEAD468D PCPlus4=0x1B98CA53 | expected PCNext=0x1B98CA53 got 0xDEAD468D
+Time: 170 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xDEAD468D PCPlus4=0x1B98CA53 | expected PCNext=0xDEAD468D got 0x1B98CA53
+Time: 180 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xDEAD468D PCPlus4=0x4867850A | expected PCNext=0x4867850A got 0xDEAD468D
+Time: 190 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xDEAD468D PCPlus4=0x4867850A | expected PCNext=0xDEAD468D got 0x4867850A
+Time: 200 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xDEAD468D PCPlus4=0x6078460F | expected PCNext=0x6078460F got 0xDEAD468D
+Time: 210 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xDEAD468D PCPlus4=0x6078460F | expected PCNext=0xDEAD468D got 0x6078460F
+Time: 220 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xDEAD468D PCPlus4=0xBEEFDEAD | expected PCNext=0xBEEFDEAD got 0xDEAD468D
+Time: 230 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xDEAD468D PCPlus4=0xBEEFDEAD | expected PCNext=0xDEAD468D got 0xBEEFDEAD
+Time: 240 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xBEEFA873 PCPlus4=0x1B98CA53 | expected PCNext=0x1B98CA53 got 0xBEEFA873
+Time: 250 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xBEEFA873 PCPlus4=0x1B98CA53 | expected PCNext=0xBEEFA873 got 0x1B98CA53
+Time: 260 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xBEEFA873 PCPlus4=0x4867850A | expected PCNext=0x4867850A got 0xBEEFA873
+Time: 270 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xBEEFA873 PCPlus4=0x4867850A | expected PCNext=0xBEEFA873 got 0x4867850A
+Time: 280 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xBEEFA873 PCPlus4=0x6078460F | expected PCNext=0x6078460F got 0xBEEFA873
+Time: 290 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xBEEFA873 PCPlus4=0x6078460F | expected PCNext=0xBEEFA873 got 0x6078460F
+Time: 300 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xBEEFA873 PCPlus4=0xBEEFDEAD | expected PCNext=0xBEEFDEAD got 0xBEEFA873
+Time: 310 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xBEEFA873 PCPlus4=0xBEEFDEAD | expected PCNext=0xBEEFA873 got 0xBEEFDEAD
+Time: 320 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x04435AC5 PCPlus4=0x108ABD7F | expected PCNext=0x108ABD7F got 0x04435AC5
+Time: 330 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x84A62CF5 PCPlus4=0xF17A66D8 | expected PCNext=0xF17A66D8 got 0x84A62CF5
+Time: 340 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xCFF91831 PCPlus4=0x6F0B5A85 | expected PCNext=0x6F0B5A85 got 0xCFF91831
+Time: 350 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xDD6CA44D PCPlus4=0x1A6B9FEB | expected PCNext=0xDD6CA44D got 0x1A6B9FEB
+Time: 360 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x89EA5C64 PCPlus4=0x3E5E6AEE | expected PCNext=0x89EA5C64 got 0x3E5E6AEE
+Time: 370 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xE698F96F PCPlus4=0xF8A916EB | expected PCNext=0xF8A916EB got 0xE698F96F
+Time: 380 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x5521680C PCPlus4=0xE4DB3920 | expected PCNext=0xE4DB3920 got 0x5521680C
+Time: 390 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x1A84E737 PCPlus4=0xAC893CEE | expected PCNext=0xAC893CEE got 0x1A84E737
+Time: 400 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x5620EDFD PCPlus4=0x4E62D1C3 | expected PCNext=0x5620EDFD got 0x4E62D1C3
+Time: 410 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xFD081FB7 PCPlus4=0xB1D1F66A | expected PCNext=0xB1D1F66A got 0xFD081FB7
+Time: 420 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x29728567 PCPlus4=0x102644ED | expected PCNext=0x29728567 got 0x102644ED
+Time: 430 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x2BC55A2E PCPlus4=0x10C5D196 | expected PCNext=0x2BC55A2E got 0x10C5D196
+Time: 440 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x42DA541F PCPlus4=0xFC146A5F | expected PCNext=0xFC146A5F got 0x42DA541F
+Time: 450 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x4373A4AF PCPlus4=0x52D596F7 | expected PCNext=0x52D596F7 got 0x4373A4AF
+Time: 460 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xFD3F984E PCPlus4=0xF376C991 | expected PCNext=0xFD3F984E got 0xF376C991
+Time: 470 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x57013AC5 PCPlus4=0xBDE8E87F | expected PCNext=0x57013AC5 got 0xBDE8E87F
+Time: 480 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x7BB75920 PCPlus4=0xAEF1CE65 | expected PCNext=0x7BB75920 got 0xAEF1CE65
+Time: 490 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xD6FDCCA8 PCPlus4=0x0368E7FE | expected PCNext=0x0368E7FE got 0xD6FDCCA8
+Time: 500 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x0D1392F1 PCPlus4=0x865EA506 | expected PCNext=0x865EA506 got 0x0D1392F1
+Time: 510 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x26A0A004 PCPlus4=0x1453905F | expected PCNext=0x26A0A004 got 0x1453905F
+Time: 520 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x48EC85EA PCPlus4=0x65B4BB99 | expected PCNext=0x48EC85EA got 0x65B4BB99
+Time: 530 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x7D7D2742 PCPlus4=0x220A9493 | expected PCNext=0x220A9493 got 0x7D7D2742
+Time: 540 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x2992BA00 PCPlus4=0x579BA5CB | expected PCNext=0x2992BA00 got 0x579BA5CB
+Time: 550 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xC2D0C44A PCPlus4=0xFB058228 | expected PCNext=0xFB058228 got 0xC2D0C44A
+Time: 560 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xE6BD22B0 PCPlus4=0x37384129 | expected PCNext=0x37384129 got 0xE6BD22B0
+Time: 570 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x7D624ECE PCPlus4=0x0909DF55 | expected PCNext=0x7D624ECE got 0x0909DF55
+Time: 580 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x937C3A58 PCPlus4=0x6F2826D3 | expected PCNext=0x6F2826D3 got 0x937C3A58
+Time: 590 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x6CDDD5F3 PCPlus4=0xD1757D02 | expected PCNext=0x6CDDD5F3 got 0xD1757D02
+Time: 600 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xEED5DDC4 PCPlus4=0x1A17307B | expected PCNext=0xEED5DDC4 got 0x1A17307B
+Time: 610 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x5C65C7D9 PCPlus4=0x7B9DEAE0 | expected PCNext=0x7B9DEAE0 got 0x5C65C7D9
+Time: 620 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xC753BF74 PCPlus4=0xDDC0DB50 | expected PCNext=0xDDC0DB50 got 0xC753BF74
+Time: 630 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x07EB82E4 PCPlus4=0x417C08E6 | expected PCNext=0x07EB82E4 got 0x417C08E6
+Time: 640 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xCC9EAE6E PCPlus4=0xB5D4EDC9 | expected PCNext=0xCC9EAE6E got 0xB5D4EDC9
+Time: 650 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xCB23977D PCPlus4=0x41366920 | expected PCNext=0x41366920 got 0xCB23977D
+Time: 660 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x4DE692E0 PCPlus4=0x1A223D00 | expected PCNext=0x4DE692E0 got 0x1A223D00
+Time: 670 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x0CD0313B PCPlus4=0x1B2422C6 | expected PCNext=0x0CD0313B got 0x1B2422C6
+Time: 680 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x6873FE11 PCPlus4=0xDD2A4868 | expected PCNext=0x6873FE11 got 0xDD2A4868
+Time: 690 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x11AD2DC4 PCPlus4=0xF5250B20 | expected PCNext=0xF5250B20 got 0x11AD2DC4
+Time: 700 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x135515A8 PCPlus4=0x4DAA54E1 | expected PCNext=0x135515A8 got 0x4DAA54E1
+Time: 710 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x0F1BB747 PCPlus4=0x705951CB | expected PCNext=0x0F1BB747 got 0x705951CB
+Time: 720 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x4A9C645D PCPlus4=0x61C413B0 | expected PCNext=0x4A9C645D got 0x61C413B0
+Time: 730 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x8979384B PCPlus4=0x7D1C0956 | expected PCNext=0x7D1C0956 got 0x8979384B
+Time: 740 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xD9EA4607 PCPlus4=0xED057E7B | expected PCNext=0xED057E7B got 0xD9EA4607
+Time: 750 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x76953467 PCPlus4=0xFD35E164 | expected PCNext=0xFD35E164 got 0x76953467
+Time: 760 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xC4DD6E96 PCPlus4=0xAF86D8FF | expected PCNext=0xAF86D8FF got 0xC4DD6E96
+Time: 770 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xD06F3167 PCPlus4=0xC8CEA771 | expected PCNext=0xD06F3167 got 0xC8CEA771
+Time: 780 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x2380E421 PCPlus4=0xD67FE64F | expected PCNext=0x2380E421 got 0xD67FE64F
+Time: 790 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x0061B849 PCPlus4=0x26D94398 | expected PCNext=0x26D94398 got 0x0061B849
+Time: 800 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x3CEC3FFD PCPlus4=0x5A385A3A | expected PCNext=0x3CEC3FFD got 0x5A385A3A
+Time: 810 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x983101D6 PCPlus4=0xE40FE754 | expected PCNext=0x983101D6 got 0xE40FE754
+Time: 820 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xE0AC6961 PCPlus4=0xD31FF2E1 | expected PCNext=0xE0AC6961 got 0xD31FF2E1
+Time: 830 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x117AB239 PCPlus4=0x6A63D4B5 | expected PCNext=0x6A63D4B5 got 0x117AB239
+Time: 840 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xBA9E54BF PCPlus4=0xE8FAF814 | expected PCNext=0xBA9E54BF got 0xE8FAF814
+Time: 850 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xFA98E97F PCPlus4=0x9A05B9FC | expected PCNext=0xFA98E97F got 0x9A05B9FC
+Time: 860 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x31063BE5 PCPlus4=0xED03B350 | expected PCNext=0x31063BE5 got 0xED03B350
+Time: 870 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x3DAB33DC PCPlus4=0x91DD2B2C | expected PCNext=0x3DAB33DC got 0x91DD2B2C
+Time: 880 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xECDF3C91 PCPlus4=0x04AAA7EB | expected PCNext=0x04AAA7EB got 0xECDF3C91
+Time: 890 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x56067E8A PCPlus4=0x54513043 | expected PCNext=0x56067E8A got 0x54513043
+Time: 900 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xBE8A7272 PCPlus4=0xA3CFC587 | expected PCNext=0xA3CFC587 got 0xBE8A7272
+Time: 910 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xA19DAF8D PCPlus4=0x6DF3B6C1 | expected PCNext=0xA19DAF8D got 0x6DF3B6C1
+Time: 920 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xB8AFB6DC PCPlus4=0xA4576104 | expected PCNext=0xA4576104 got 0xB8AFB6DC
+Time: 930 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x6D883EEB PCPlus4=0x7A4BB853 | expected PCNext=0x6D883EEB got 0x7A4BB853
+Time: 940 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x73977701 PCPlus4=0x469A6E52 | expected PCNext=0x469A6E52 got 0x73977701
+Time: 950 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x764F9233 PCPlus4=0xA313BC4E | expected PCNext=0xA313BC4E got 0x764F9233
+Time: 960 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x485888EE PCPlus4=0x9CBBA530 | expected PCNext=0x485888EE got 0x9CBBA530
+Time: 970 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xC365D7F1 PCPlus4=0x1D4CA3D5 | expected PCNext=0xC365D7F1 got 0x1D4CA3D5
+Time: 980 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xEE8C65BD PCPlus4=0x8FA06E22 | expected PCNext=0xEE8C65BD got 0x8FA06E22
+Time: 990 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x37751CD2 PCPlus4=0xBF7AA4BD | expected PCNext=0x37751CD2 got 0xBF7AA4BD
+Time: 1 us  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x9ABD1D41 PCPlus4=0x7048AB47 | expected PCNext=0x7048AB47 got 0x9ABD1D41
+Time: 1010 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xC646C3D0 PCPlus4=0xAE18EC79 | expected PCNext=0xAE18EC79 got 0xC646C3D0
+Time: 1020 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xB75E9B6A PCPlus4=0xA4357A46 | expected PCNext=0xB75E9B6A got 0xA4357A46
+Time: 1030 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x3A4BD93F PCPlus4=0xBB135AF4 | expected PCNext=0xBB135AF4 got 0x3A4BD93F
+Time: 1040 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x7E3AEA73 PCPlus4=0xDA4EB266 | expected PCNext=0xDA4EB266 got 0x7E3AEA73
+Time: 1050 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x8CEC57D3 PCPlus4=0xE8D6BC29 | expected PCNext=0xE8D6BC29 got 0x8CEC57D3
+Time: 1060 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xF60D528F PCPlus4=0xF6AB0AC0 | expected PCNext=0xF60D528F got 0xF6AB0AC0
+Time: 1070 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x87DD54F6 PCPlus4=0x72D1C3BD | expected PCNext=0x87DD54F6 got 0x72D1C3BD
+Time: 1080 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xAC2BF8F9 PCPlus4=0xA7F72B67 | expected PCNext=0xA7F72B67 got 0xAC2BF8F9
+Time: 1090 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x0961BF90 PCPlus4=0x7CCAFEDD | expected PCNext=0x0961BF90 got 0x7CCAFEDD
+Time: 1100 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xF9B695A4 PCPlus4=0xEBC3EF91 | expected PCNext=0xEBC3EF91 got 0xF9B695A4
+Time: 1110 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xD6FB018D PCPlus4=0x851FEAC3 | expected PCNext=0x851FEAC3 got 0xD6FB018D
+Time: 1120 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x249FEADE PCPlus4=0xBA627187 | expected PCNext=0xBA627187 got 0x249FEADE
+Time: 1130 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xEDE7B2D3 PCPlus4=0xFE16A439 | expected PCNext=0xFE16A439 got 0xEDE7B2D3
+Time: 1140 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x1322FFEB PCPlus4=0xC9C56EBE | expected PCNext=0xC9C56EBE got 0x1322FFEB
+Time: 1150 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x9F9F5D4F PCPlus4=0xA7099C44 | expected PCNext=0xA7099C44 got 0x9F9F5D4F
+Time: 1160 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x04239B87 PCPlus4=0xB779D779 | expected PCNext=0xB779D779 got 0x04239B87
+Time: 1170 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x6252C376 PCPlus4=0x4C348E4F | expected PCNext=0x4C348E4F got 0x6252C376
+Time: 1180 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xCEE7B1EE PCPlus4=0x9FAD2493 | expected PCNext=0x9FAD2493 got 0xCEE7B1EE
+Time: 1190 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xB73AA291 PCPlus4=0xE4C2038F | expected PCNext=0xB73AA291 got 0xE4C2038F
+Time: 1200 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x7FE57A4A PCPlus4=0x0610E078 | expected PCNext=0x0610E078 got 0x7FE57A4A
+Time: 1210 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x2FF0A67E PCPlus4=0xDFEDE4C0 | expected PCNext=0xDFEDE4C0 got 0x2FF0A67E
+Time: 1220 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x10A51A67 PCPlus4=0xD2C94129 | expected PCNext=0xD2C94129 got 0x10A51A67
+Time: 1230 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x07A75178 PCPlus4=0x66CD0B75 | expected PCNext=0x07A75178 got 0x66CD0B75
+Time: 1240 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x649185F5 PCPlus4=0x09B3F35C | expected PCNext=0x649185F5 got 0x09B3F35C
+Time: 1250 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x8652DD3A PCPlus4=0x4D28A845 | expected PCNext=0x8652DD3A got 0x4D28A845
+Time: 1260 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x96BCC527 PCPlus4=0x4994662A | expected PCNext=0x4994662A got 0x96BCC527
+Time: 1270 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x49E856BB PCPlus4=0xBC7A0A44 | expected PCNext=0xBC7A0A44 got 0x49E856BB
+Time: 1280 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x0C8C0C9A PCPlus4=0xDAC25E71 | expected PCNext=0xDAC25E71 got 0x0C8C0C9A
+Time: 1290 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x363D0D9B PCPlus4=0xDCC9CC75 | expected PCNext=0xDCC9CC75 got 0x363D0D9B
+Time: 1300 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x8F1A0FB5 PCPlus4=0xDBE4C756 | expected PCNext=0xDBE4C756 got 0x8F1A0FB5
+Time: 1310 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x29CE97AC PCPlus4=0xA41271F4 | expected PCNext=0x29CE97AC got 0xA41271F4
+Time: 1320 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xDF55371B PCPlus4=0x5A5862B8 | expected PCNext=0x5A5862B8 got 0xDF55371B
+Time: 1330 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x9F148D23 PCPlus4=0x120F83B2 | expected PCNext=0x120F83B2 got 0x9F148D23
+Time: 1340 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xFE9FD16F PCPlus4=0x370F0F46 | expected PCNext=0x370F0F46 got 0xFE9FD16F
+Time: 1350 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xD9CD10D3 PCPlus4=0x7662BF5E | expected PCNext=0x7662BF5E got 0xD9CD10D3
+Time: 1360 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x23147374 PCPlus4=0x47365ACF | expected PCNext=0x47365ACF got 0x23147374
+Time: 1370 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xD2A33649 PCPlus4=0xFC3ABA03 | expected PCNext=0xFC3ABA03 got 0xD2A33649
+Time: 1380 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x449C642A PCPlus4=0x6194BA65 | expected PCNext=0x449C642A got 0x6194BA65
+Time: 1390 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xDF5561FA PCPlus4=0x9DA0BEB0 | expected PCNext=0xDF5561FA got 0x9DA0BEB0
+Time: 1400 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x056B234E PCPlus4=0x6D3086D0 | expected PCNext=0x6D3086D0 got 0x056B234E
+Time: 1410 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x5433A4C8 PCPlus4=0x727AC017 | expected PCNext=0x727AC017 got 0x5433A4C8
+Time: 1420 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x37841951 PCPlus4=0xA38F99B9 | expected PCNext=0xA38F99B9 got 0x37841951
+Time: 1430 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x4382B3F5 PCPlus4=0xE1B51F86 | expected PCNext=0x4382B3F5 got 0xE1B51F86
+Time: 1440 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xB6641E61 PCPlus4=0x9872C717 | expected PCNext=0xB6641E61 got 0x9872C717
+Time: 1450 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x59E9C65C PCPlus4=0x59B30152 | expected PCNext=0x59E9C65C got 0x59B30152
+Time: 1460 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xE60CDF24 PCPlus4=0x6DFABFD7 | expected PCNext=0x6DFABFD7 got 0xE60CDF24
+Time: 1470 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xB06FC6EA PCPlus4=0xBC954A12 | expected PCNext=0xBC954A12 got 0xB06FC6EA
+Time: 1480 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x7070F61A PCPlus4=0x9162DD44 | expected PCNext=0x7070F61A got 0x9162DD44
+Time: 1490 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x09EE0662 PCPlus4=0xCC9C5311 | expected PCNext=0xCC9C5311 got 0x09EE0662
+Time: 1500 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x6372DA16 PCPlus4=0xBD1C120A | expected PCNext=0x6372DA16 got 0xBD1C120A
+Time: 1510 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x00F45F14 PCPlus4=0x6FD2296A | expected PCNext=0x00F45F14 got 0x6FD2296A
+Time: 1520 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x9A754337 PCPlus4=0x4A3330E1 | expected PCNext=0x9A754337 got 0x4A3330E1
+Time: 1530 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xF36FA21B PCPlus4=0x8E48ABA1 | expected PCNext=0xF36FA21B got 0x8E48ABA1
+Time: 1540 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x503CC273 PCPlus4=0xD7D55C7A | expected PCNext=0x503CC273 got 0xD7D55C7A
+Time: 1550 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xBB2028F1 PCPlus4=0xB401C89E | expected PCNext=0xBB2028F1 got 0xB401C89E
+Time: 1560 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xC3A65EB1 PCPlus4=0x5B1C9C2A | expected PCNext=0x5B1C9C2A got 0xC3A65EB1
+Time: 1570 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x3515C2C5 PCPlus4=0x9708BBF7 | expected PCNext=0x9708BBF7 got 0x3515C2C5
+Time: 1580 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x9DB88C00 PCPlus4=0xE6130F5B | expected PCNext=0xE6130F5B got 0x9DB88C00
+Time: 1590 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x63EADB80 PCPlus4=0x049EC4E4 | expected PCNext=0x049EC4E4 got 0x63EADB80
+Time: 1600 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xC53C642E PCPlus4=0x3EB5A04E | expected PCNext=0xC53C642E got 0x3EB5A04E
+Time: 1610 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x00CC00F3 PCPlus4=0xFD9966B3 | expected PCNext=0xFD9966B3 got 0x00CC00F3
+Time: 1620 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xBC9C162F PCPlus4=0x2E806274 | expected PCNext=0xBC9C162F got 0x2E806274
+Time: 1630 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xEF19856D PCPlus4=0x065FF53B | expected PCNext=0x065FF53B got 0xEF19856D
+Time: 1640 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x9706A159 PCPlus4=0x3CFE9E99 | expected PCNext=0x9706A159 got 0x3CFE9E99
+Time: 1650 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xF242FE35 PCPlus4=0xD979C31C | expected PCNext=0xD979C31C got 0xF242FE35
+Time: 1660 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x17EEAB97 PCPlus4=0x5FEBDC22 | expected PCNext=0x17EEAB97 got 0x5FEBDC22
+Time: 1670 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xDAD80C5A PCPlus4=0x707638A9 | expected PCNext=0xDAD80C5A got 0x707638A9
+Time: 1680 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xD1279E99 PCPlus4=0x5469B89F | expected PCNext=0xD1279E99 got 0x5469B89F
+Time: 1690 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xF6456AF3 PCPlus4=0x6938F85D | expected PCNext=0xF6456AF3 got 0x6938F85D
+Time: 1700 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x89F0CA2E PCPlus4=0x38D26556 | expected PCNext=0x89F0CA2E got 0x38D26556
+Time: 1710 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x0BFDC3E6 PCPlus4=0xC89BA25E | expected PCNext=0x0BFDC3E6 got 0xC89BA25E
+Time: 1720 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x32257DFE PCPlus4=0x2ACBC2FB | expected PCNext=0x32257DFE got 0x2ACBC2FB
+Time: 1730 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x9466F49D PCPlus4=0xB8F67956 | expected PCNext=0xB8F67956 got 0x9466F49D
+Time: 1740 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xBAA9A480 PCPlus4=0x1C67C241 | expected PCNext=0xBAA9A480 got 0x1C67C241
+Time: 1750 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xB9EF847D PCPlus4=0xE4F4AB5C | expected PCNext=0xE4F4AB5C got 0xB9EF847D
+Time: 1760 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xF4275002 PCPlus4=0x1D7B84D9 | expected PCNext=0xF4275002 got 0x1D7B84D9
+Time: 1770 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xA7C66DBF PCPlus4=0xBC01B811 | expected PCNext=0xA7C66DBF got 0xBC01B811
+Time: 1780 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x434699B9 PCPlus4=0x44952552 | expected PCNext=0x434699B9 got 0x44952552
+Time: 1790 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x6E2BF7E6 PCPlus4=0x73611453 | expected PCNext=0x73611453 got 0x6E2BF7E6
+Time: 1800 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x1F5DCAA7 PCPlus4=0xB530F6C9 | expected PCNext=0xB530F6C9 got 0x1F5DCAA7
+Time: 1810 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x42AB396C PCPlus4=0x89C54A9E | expected PCNext=0x89C54A9E got 0x42AB396C
+Time: 1820 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x6FE1F7E0 PCPlus4=0xCECAFE21 | expected PCNext=0xCECAFE21 got 0x6FE1F7E0
+Time: 1830 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xBC61C845 PCPlus4=0x80EF09E6 | expected PCNext=0xBC61C845 got 0x80EF09E6
+Time: 1840 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x1E2E322B PCPlus4=0x6282B1B7 | expected PCNext=0x6282B1B7 got 0x1E2E322B
+Time: 1850 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xD0A1C5C6 PCPlus4=0x4E3BF23F | expected PCNext=0xD0A1C5C6 got 0x4E3BF23F
+Time: 1860 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x7E332B2E PCPlus4=0x2DFAEF56 | expected PCNext=0x7E332B2E got 0x2DFAEF56
+Time: 1870 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x8853128F PCPlus4=0xB5A8C289 | expected PCNext=0x8853128F got 0xB5A8C289
+Time: 1880 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x1EF6BA70 PCPlus4=0xBFFF754C | expected PCNext=0xBFFF754C got 0x1EF6BA70
+Time: 1890 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xA68685A5 PCPlus4=0x648DBBBC | expected PCNext=0xA68685A5 got 0x648DBBBC
+Time: 1900 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x7FBC5C39 PCPlus4=0x86C073F7 | expected PCNext=0x7FBC5C39 got 0x86C073F7
+Time: 1910 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xA43C1A58 PCPlus4=0xD4B96423 | expected PCNext=0xD4B96423 got 0xA43C1A58
+Time: 1920 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x7A32698B PCPlus4=0xBA496190 | expected PCNext=0x7A32698B got 0xBA496190
+Time: 1930 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x9328FFAE PCPlus4=0x237A5347 | expected PCNext=0x9328FFAE got 0x237A5347
+Time: 1940 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x5F63C9F7 PCPlus4=0x995CEBE8 | expected PCNext=0x5F63C9F7 got 0x995CEBE8
+Time: 1950 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x60ACB3CE PCPlus4=0xA5752D41 | expected PCNext=0x60ACB3CE got 0xA5752D41
+Time: 1960 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xE57DA717 PCPlus4=0x4F0CDF6C | expected PCNext=0xE57DA717 got 0x4F0CDF6C
+Time: 1970 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xDEA26B8D PCPlus4=0xD621EFC4 | expected PCNext=0xDEA26B8D got 0xD621EFC4
+Time: 1980 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xDD131104 PCPlus4=0xCBD9F5BF | expected PCNext=0xCBD9F5BF got 0xDD131104
+Time: 1990 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xCB21C34A PCPlus4=0x76BE6A3F | expected PCNext=0xCB21C34A got 0x76BE6A3F
+Time: 2 us  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x4F473410 PCPlus4=0xA9BE4A11 | expected PCNext=0x4F473410 got 0xA9BE4A11
+Time: 2010 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x5629D6D2 PCPlus4=0x1B0E027F | expected PCNext=0x5629D6D2 got 0x1B0E027F
+Time: 2020 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x58982BF7 PCPlus4=0xAD842C96 | expected PCNext=0xAD842C96 got 0x58982BF7
+Time: 2030 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x2606690B PCPlus4=0xDBBB40B4 | expected PCNext=0x2606690B got 0xDBBB40B4
+Time: 2040 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x47561CB2 PCPlus4=0x9DECD4E2 | expected PCNext=0x47561CB2 got 0x9DECD4E2
+Time: 2050 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xD2F9A98C PCPlus4=0x55A49C3F | expected PCNext=0xD2F9A98C got 0x55A49C3F
+Time: 2060 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xB46DC5B7 PCPlus4=0x0AE02B7F | expected PCNext=0xB46DC5B7 got 0x0AE02B7F
+Time: 2070 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xA1921E50 PCPlus4=0x290D2D1F | expected PCNext=0x290D2D1F got 0xA1921E50
+Time: 2080 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xC18308CF PCPlus4=0x95E4470A | expected PCNext=0xC18308CF got 0x95E4470A
+Time: 2090 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x18E2D035 PCPlus4=0x707B2EAC | expected PCNext=0x707B2EAC got 0x18E2D035
+Time: 2100 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xE8B44181 PCPlus4=0xD3FEF093 | expected PCNext=0xE8B44181 got 0xD3FEF093
+Time: 2110 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x8023807A PCPlus4=0xBB94C6F7 | expected PCNext=0xBB94C6F7 got 0x8023807A
+Time: 2120 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xB04C57CE PCPlus4=0x9FB1C232 | expected PCNext=0x9FB1C232 got 0xB04C57CE
+Time: 2130 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x4BE6BF04 PCPlus4=0xFCE65DB2 | expected PCNext=0xFCE65DB2 got 0x4BE6BF04
+Time: 2140 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xF26BE41D PCPlus4=0xA3CF3747 | expected PCNext=0xF26BE41D got 0xA3CF3747
+Time: 2150 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xCE0BC75C PCPlus4=0x0C851E10 | expected PCNext=0x0C851E10 got 0xCE0BC75C
+Time: 2160 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x99622C49 PCPlus4=0x5A521678 | expected PCNext=0x5A521678 got 0x99622C49
+Time: 2170 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xB09F643E PCPlus4=0xF003F45C | expected PCNext=0xB09F643E got 0xF003F45C
+Time: 2180 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x3C50EBE6 PCPlus4=0x5E9F9A80 | expected PCNext=0x5E9F9A80 got 0x3C50EBE6
+Time: 2190 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xBA98318C PCPlus4=0x0E1CC671 | expected PCNext=0x0E1CC671 got 0xBA98318C
+Time: 2200 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x4D0A4509 PCPlus4=0x46B8C72B | expected PCNext=0x4D0A4509 got 0x46B8C72B
+Time: 2210 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xC55C9231 PCPlus4=0xAAF0494D | expected PCNext=0xAAF0494D got 0xC55C9231
+Time: 2220 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x962B758F PCPlus4=0x213E0460 | expected PCNext=0x213E0460 got 0x962B758F
+Time: 2230 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x8D9A4BF6 PCPlus4=0x615F8357 | expected PCNext=0x615F8357 got 0x8D9A4BF6
+Time: 2240 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x451A1246 PCPlus4=0x5900A90E | expected PCNext=0x5900A90E got 0x451A1246
+Time: 2250 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x99E8C6FE PCPlus4=0xD9C3321A | expected PCNext=0x99E8C6FE got 0xD9C3321A
+Time: 2260 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xBDF6AC86 PCPlus4=0xAC30ED8C | expected PCNext=0xAC30ED8C got 0xBDF6AC86
+Time: 2270 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0x4BE66039 PCPlus4=0x6561B5AD | expected PCNext=0x6561B5AD got 0x4BE66039
+Time: 2280 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xF5E51B91 PCPlus4=0x6C9A814C | expected PCNext=0x6C9A814C got 0xF5E51B91
+Time: 2290 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0x0A425A8C PCPlus4=0x72926E87 | expected PCNext=0x0A425A8C got 0x72926E87
+Time: 2300 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='0' PCTarget=0xE8D5C8D2 PCPlus4=0x15D7EE76 | expected PCNext=0x15D7EE76 got 0xE8D5C8D2
+Time: 2310 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Error: MISMATCH: PCSrc='1' PCTarget=0xE0E5F6FC PCPlus4=0x8A4D0273 | expected PCNext=0xE0E5F6FC got 0x8A4D0273
+Time: 2320 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Note: mux1_tb: 232 checks, 230 errors
+Time: 2320 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+Failure: mux1_tb FAILED
+Time: 2320 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/mux2_tb.vhd
+$finish called at time : 2320 ns
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Nov 13 10:04:36 2026...

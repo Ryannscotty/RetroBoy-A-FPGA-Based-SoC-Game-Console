@@ -1,0 +1,25 @@
+#-----------------------------------------------------------
+# xsim v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Fri Nov 13 10:04:29 2026
+# Process ID         : 112841
+# Current directory  : /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/build
+# Command line       : xsim -mode tcl -source {xsim.dir/mux1_tb_sim/xsim_script.tcl}
+# Log file           : /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/build/xsim.log
+# Journal file       : /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/build/xsim.jou
+# Running On         : rscottubuntu-5440
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-1345U
+# CPU Frequency      : 4399.887 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 12
+# Host memory        : 16439 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 18586 MB
+# Available Virtual  : 9667 MB
+#-----------------------------------------------------------
+source xsim.dir/mux1_tb_sim/xsim_script.tcl
+run -all

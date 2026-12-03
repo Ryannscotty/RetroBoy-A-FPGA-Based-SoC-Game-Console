@@ -1,0 +1,51 @@
+#-----------------------------------------------------------
+# xsim v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Fri Nov 13 10:04:39 2026
+# Process ID         : 113171
+# Current directory  : /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/build
+# Command line       : xsim -mode tcl -source {xsim.dir/regfile_tb_sim/xsim_script.tcl}
+# Log file           : /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/build/xsim.log
+# Journal file       : /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/build/xsim.jou
+# Running On         : rscottubuntu-5440
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-1345U
+# CPU Frequency      : 4336.262 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 12
+# Host memory        : 16439 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 18586 MB
+# Available Virtual  : 9502 MB
+#-----------------------------------------------------------
+source xsim.dir/regfile_tb_sim/xsim_script.tcl
+# xsim {regfile_tb_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+Note: reg_file_tb started
+Time: 0 ps  Iteration: 0  Process: /regfile_tb/stimulus  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/RegisterFile_tb.vhd
+Note: PASS  1. reset clears every register, writes ignored during reset
+Time: 346 ns  Iteration: 0  Process: /regfile_tb/stimulus  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/RegisterFile_tb.vhd
+Note: PASS  2. x1..x31 each hold their own value
+Time: 1296 ns  Iteration: 0  Process: /regfile_tb/stimulus  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/RegisterFile_tb.vhd
+Note: PASS  3. every data bit can be set and cleared
+Time: 2256 ns  Iteration: 0  Process: /regfile_tb/stimulus  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/RegisterFile_tb.vhd
+Note: PASS  4. x0 always reads 0
+Time: 2276 ns  Iteration: 0  Process: /regfile_tb/stimulus  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/RegisterFile_tb.vhd
+Note: PASS  5. WE3 = '0' never writes
+Time: 2916 ns  Iteration: 0  Process: /regfile_tb/stimulus  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/RegisterFile_tb.vhd
+Note: PASS  6. reset is asynchronous
+Time: 3246 ns  Iteration: 0  Process: /regfile_tb/stimulus  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/RegisterFile_tb.vhd
+Note: PASS  7. read-during-write returns the new value (write-first)
+Time: 3276 ns  Iteration: 0  Process: /regfile_tb/stimulus  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/RegisterFile_tb.vhd
+Note: PASS  8. 2000 random cycles match the model
+Time: 23276 ns  Iteration: 0  Process: /regfile_tb/stimulus  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/RegisterFile_tb.vhd
+Note: Checks: 4656, errors: 0
+Time: 23276 ns  Iteration: 0  Process: /regfile_tb/stimulus  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/RegisterFile_tb.vhd
+Note: TEST PASSED
+Time: 23276 ns  Iteration: 0  Process: /regfile_tb/stimulus  File: /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/RegisterFile_tb.vhd
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Nov 13 10:04:41 2026...

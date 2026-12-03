@@ -1,0 +1,16 @@
+ProjectLog.txt
+RISC-V-CPU/RV32I_pipeline_AXI_MMIO_guide.pdf
+RISC-V-CPU/32-bit/vhdl_ls.toml
+UI-Application/Qt5_Widgets_on_Zynq_7000_Yocto_Tutorial.pdf 
+UI-Application/TestAPP/
+UI-Application/TestAPP2/
+XilinxBlockDesign/build/
+XilinxBlockDesign/vivado-boards/
+XilinxBlockDesign/.Xil/
+XilinxBlockDesign/build.tcl
+XilinxBlockDesign/*.jou
+XilinxBlockDesign/*.log 
+ArcadeGames70s/RetroRacer/RetroRacer/
+
+
+

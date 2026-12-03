@@ -1,0 +1,138 @@
+library ieee;
+use ieee.std_logic_1164.all;
+use ieee.numeric_std.all;
+
+
+entity retroboycpu is 
+port
+(
+    CLK         : IN STD_LOGIC;
+    RESET       : IN STD_LOGIC
+);
+end entity retroboycpu;
+
+
+
+architecture rtl of retroboycpu is
+
+--********************************************************************************************************--
+--********************************************************************************************************--
+--**********************************  DATAPATH CONTROLLER UNITS ******************************************--
+--********************************************************************************************************--
+--********************************************************************************************************--
+signal PC_FETCH     : STD_LOGIC_VECTOR(31 downto 0);
+--********************************************************************************************************--
+--********************************************************************************************************--
+--**********************************  CONTROL UNITS             ******************************************--
+--********************************************************************************************************--
+--********************************************************************************************************--
+signal Register_Write_Enable_D      : STD_LOGIC := '0';
+signal ResultSrc_D                  : STD_LOGIC_VECTOR(1 downto 0) := "00";
+signal Memory_Write_Enable_D        : STD_LOGIC := '0';
+signal ALUControl_D                 : STD_LOGIC_VECTOR(4 downto 0) := "00000";
+signal ALUSrc_D                     : STD_LOGIC := '0';
+signal ImmSrc_D                     : STD_LOGIC_VECTOR(2 downto 0) := "000";
+signal Funct7_out_D                 : STD_LOGIC := '0';
+signal JALR_SEL_D                   : STD_LOGIC := '0';
+signal JUMP_D,BRANCH_D              : STD_LOGIC := '0';
+--********************************************************************************************************--
+--********************************************************************************************************--
+--**********************************  INSTRUCTION MEMORY UNIT   ******************************************--
+--********************************************************************************************************--
+--********************************************************************************************************--
+signal INSTRUC_MEM_RD   : STD_LOGIC_VECTOR(31 downto 0);
+signal INSTRUC_MEM_DECODE_OUT : STD_LOGIC_VECTOR(31 downto 0);
+--********************************************************************************************************--
+--********************************************************************************************************--
+--**********************************  DATA MEMORY UNIT          ******************************************--
+--********************************************************************************************************--
+--********************************************************************************************************--
+signal ALURes_INT           : STD_LOGIC_VECTOR(31 downto 0); 
+signal WriteData_INT        : STD_LOGIC_VECTOR(31 downto 0);
+signal DataMEM_WR_EN_INT    : STD_LOGIC;
+signal DataMem_RD_IN_INT    : STD_LOGIC_VECTOR(31 downto 0);
+signal DataMem_FUNCT3_INT   : STD_LOGIC_VECTOR(2 downto 0);   -- load/store size
+
+
+begin
+
+
+
+Control_Unit: entity work.control_unit_top
+                port map
+                (
+                --------------- INPUT From FETCH PIPELINE ----------------------------
+                    INSTRUCTION_MEMORY_DEC_IN => INSTRUC_MEM_DECODE_OUT,
+                -------------- OUTPUT From DECODE STAGE PIPELINE TO DATAPATH_UNIT ---------------------
+                    ResultSrc => ResultSrc_D,
+                    Memory_Write_Enable => Memory_Write_Enable_D,
+                    ALUControl => ALUControl_D,
+                    ALUSrc => ALUSrc_D,
+                    JUMP => JUMP_D,
+                    BRANCH => BRANCH_D,
+                --*********** OUTPUT From DECODE PIPELINE To Sign Extender ********--
+                    ImmSrc => ImmSrc_D, 
+                -------------- OUTPUT From DECODE STAGE PIPELINE TO DATAPATH_UNIT ---------------------
+                    Register_Write_Enable => Register_Write_Enable_D,
+                    JALR_SEL => JALR_SEL_D,
+                    Funct7_out => Funct7_out_D
+
+                );
+
+INSTR_MEM: entity work.instr_mem
+            port map
+            (
+            ---------------- INPUT --------------------------
+                PC => PC_FETCH,
+            ---------------- OUTPUT -------------------------
+                INSTRUCTIONS => INSTRUC_MEM_RD
+            );
+
+DATA_MEM: entity work.data_mem
+            port map
+            (
+                CLKIN => CLK,
+                -------- INPUTS From MEMORY STAGE PIPELINE -----------------
+                MEM_WR_EN => DataMEM_WR_EN_INT,
+                FUNCT3 => DataMem_FUNCT3_INT,
+                ALU_RESULT_ADDR => ALURes_INT,
+                WR_DATA => WriteData_INT,
+                --------- OUTPUT To WRITEBACK STAGE PIPELINE --------------------
+                RD => DataMem_RD_IN_INT
+            );
+
+DATAPATH_UNIT: entity work.datapath_top
+                port map
+                (
+                    ---------------- INPUT From INSTRUCT MEM BLOCK ---------
+                    INSTRUC_MEM_IN => INSTRUC_MEM_RD,
+                --------------- INPUT From Control Unit To EXECUTE STAGE PIPEPLINE ----------
+                    CLK => CLK,
+                    RESET => RESET,
+                    ResultSrc => ResultSrc_D,
+                    Memory_Write_Enable => Memory_Write_Enable_D,
+                    JUMP => JUMP_D,
+                    BRANCH => BRANCH_D,
+                    ALUSrc => ALUSrc_D,
+                    ImmSrc_CONTROL => ImmSrc_D,
+                    Register_Write_Enable => Register_Write_Enable_D,
+                    ---------------- TODO: JALR_SEL  Operations -----------------------
+                    JALR_SEL => JALR_SEL_D,
+                --------------- INPUT From Control Unit To EXECUTE STAGE PIPEPLINE ----------
+                    Funct7_out => Funct7_out_D,
+                    ALUControl => ALUControl_D,
+                ------------ OUTPUTS To Control Unit -------------------------
+                    INSTRUC_MEM_DECODE => INSTRUC_MEM_DECODE_OUT,
+                ------------ OUTPUTS To Instruction memory BLOCK -------------------
+                    PC_OUT_FETCH => PC_FETCH,
+                ------------ OUTPUT/INPUT from memory pipeline to data memory block -----------
+                    ALURes => ALURes_INT,
+                    WriteData => WriteData_INT,
+                    DataMEM_WR_EN => DataMEM_WR_EN_INT,
+                    DataMem_FUNCT3 => DataMem_FUNCT3_INT,
+                    DataMem_RD_IN => DataMem_RD_IN_INT
+                );
+
+
+
+end architecture rtl;

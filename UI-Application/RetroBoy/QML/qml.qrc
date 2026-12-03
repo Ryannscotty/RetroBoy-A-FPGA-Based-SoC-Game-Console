@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/">
+        <file>RetroBoy.qml</file>
+        <file>StatusBar.qml</file>
+        <file>SettingsButton.qml</file>
+        <file>ConsoleImageButton.qml</file>
+        <file>console-images/70sComputer.png</file>
+    </qresource>
+</RCC>

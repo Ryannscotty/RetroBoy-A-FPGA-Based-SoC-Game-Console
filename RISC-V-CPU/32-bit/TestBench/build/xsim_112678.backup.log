@@ -1,0 +1,48 @@
+#-----------------------------------------------------------
+# xsim v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Fri Nov 13 10:04:24 2026
+# Process ID         : 112678
+# Current directory  : /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/build
+# Command line       : xsim -mode tcl -source {xsim.dir/instruction_mem_sim/xsim_script.tcl}
+# Log file           : /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/build/xsim.log
+# Journal file       : /home/rscott/Desktop/Personal-Projects/FPGA/RISCV-CPU/32-bit/TestBench/build/xsim.jou
+# Running On         : rscottubuntu-5440
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-1345U
+# CPU Frequency      : 482.373 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 12
+# Host memory        : 16439 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 18586 MB
+# Available Virtual  : 9633 MB
+#-----------------------------------------------------------
+source xsim.dir/instruction_mem_sim/xsim_script.tcl
+# xsim {instruction_mem_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PC = 00000000   INSTRUCTION = 00500113
+PC = 00000004   INSTRUCTION = 00C00193
+PC = 00000008   INSTRUCTION = FF718393
+PC = 0000000C   INSTRUCTION = 0023E233
+PC = 00000010   INSTRUCTION = 0041F2B3
+PC = 00000014   INSTRUCTION = 004282B3
+PC = 00000018   INSTRUCTION = 02728863
+PC = 0000001C   INSTRUCTION = 0041A233
+PC = 00000020   INSTRUCTION = 00020463
+PC = 00000024   INSTRUCTION = 00000293
+PC = 00000028   INSTRUCTION = 0023A233
+PC = 0000002C   INSTRUCTION = 005203B3
+PC = 00000030   INSTRUCTION = 402383B3
+PC = 00000034   INSTRUCTION = 0471AA23
+PC = 00000038   INSTRUCTION = 06002103
+PC = 0000003C   INSTRUCTION = 005104B3
+PC = 00000040   INSTRUCTION = 008001EF
+PC = 00000044   INSTRUCTION = 00100113
+PC = 00000048   INSTRUCTION = 00910133
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Nov 13 10:04:26 2026...

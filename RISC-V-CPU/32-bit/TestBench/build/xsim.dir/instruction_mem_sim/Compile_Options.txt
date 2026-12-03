@@ -1,0 +1,1 @@
+-L "machxo2" "instruction_mem" -s "instruction_mem_sim" 

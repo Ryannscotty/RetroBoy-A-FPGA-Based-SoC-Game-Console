@@ -1,0 +1,5 @@
+v 4
+file . "Utils/unisim_stub.vhd" "a53d1c50532614905e68caab4e7fa4660761c8e1" "20261107075931.854":
+  package vcomponents at 3( 145) + 0 on 11;
+  entity bufg at 8( 301) + 0 on 12;
+  architecture sim of bufg at 10( 415) + 0 on 13;
