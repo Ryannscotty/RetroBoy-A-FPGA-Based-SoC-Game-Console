@@ -1,1 +1,9 @@
-# RetroBoy-A-FPGA-Based-SoC-Game-Console
+## RetroBoy: A FPGA-Based SoC Game Console
+
+
+
+
+
+
+
+
