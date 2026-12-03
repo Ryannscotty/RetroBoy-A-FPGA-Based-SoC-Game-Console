@@ -1,5 +1,5 @@
-[submodule "RetroBoy-BSP/v2025.1-1/poky"]
-path = RetroBoy-BSP/v2025.1-1/poky
-url = https://git.yoctoproject.org/poky
-branch = scarthgap
-ignore = untracked
+##[submodule "RetroBoy-BSP/v2025.1-1/poky"]
+##path = RetroBoy-BSP/v2025.1-1/poky
+##url = https://git.yoctoproject.org/poky
+##branch = scarthgap
+##ignore = untracked
