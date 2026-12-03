@@ -1,7 +1,7 @@
 # RetroBoy: A FPGA-Based SoC Game Console
 
 <p align="center">
-  <img src="Docs/RetroBoy-icon.png" width="400" alt="RetroBoy">
+  <img src="Docs/RetroBoy-logo.png" width="800" alt="RetroBoy">
 </p>
 
 ## **Project Description**
