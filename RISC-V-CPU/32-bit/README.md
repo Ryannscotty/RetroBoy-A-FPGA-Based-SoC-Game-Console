@@ -7,4 +7,4 @@
 # **RV32I**
 
 <p align="center">
-<img src="../RISCV_CARD.png" width="800" alt="RV32I">
+<img src="../../Docs/RV32I.png" width="800" alt="RV32I">
