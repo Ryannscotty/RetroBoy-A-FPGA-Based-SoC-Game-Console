@@ -7,5 +7,5 @@
 # **RV32I**
 
 <p align="center">
-  <img src="RISC-V-CPU/RISC-V card.png" width="800" alt="RetroBoyCPU">
+  <img src="RISC-V-CPU/RISCV_CARD.pdf" width="800" alt="RetroBoyCPU">
 </p>
