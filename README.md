@@ -10,8 +10,8 @@ RetroBoy is a FPGA based game console, My idea for this project is to create a d
 ### **Hardware Specifications**
 | Components     |  Part     |
 |:---------------|:---------:|
-| Processor 1    |ZYNQ-70007s|
-| Processor 2    | ARTIX-7   |
+| Processor 1    |ZYNQ-70007s SoC|
+| Processor 2    | ARTIX-7 FPGA  |
 
 
 ## **RetoBoy (REV 1) Block Diagram**
