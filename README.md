@@ -8,10 +8,12 @@
 RetroBoy is a FPGA based game console, My idea for this project is to create a device that runs onboard-GB/GBC/GBA cartilages and have the ability to run other Hardware Emulators as well such as Clssic Computer games, Sega, Nintendo and whatever I can fit into the design, all at your figure tips. Eventually A game dock will be Designed to Run older Game Console cartilages. 
 
 ### **Hardware Specifications**
-| Hardware Specs |
-|:---------------|
-| FPGA:|
-| SoC: |
+| Components     |  Part     |
+|:---------------|:---------:|
+| Processor 1    |ZYNQ-70007s|
+| Processor 2    | ARTIX-7   |
+
+
 ## **RetoBoy (REV 1) Block Diagram**
 <p align="center">
   <img src="Docs/RetroBoy-Diagram(REV1).png" width="800" alt="Block Diagram">
