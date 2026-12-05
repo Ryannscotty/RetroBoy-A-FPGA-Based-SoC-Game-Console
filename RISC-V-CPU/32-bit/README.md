@@ -15,7 +15,7 @@
 - ✅ Implement Single-Cycle Processor
 - ✅ Implement 5-stage Pipeline
 - [ ] Hazard unit (forwarding, stall, flush)
-- [ ] Memory-mapped I/O
+- [ ] Memory-mapped I/O Unit
 - [ ] GPIO MMIO Peripheral
 - [ ] Test Blinky Led
 - [ ] SPI MMIO Peripheral
