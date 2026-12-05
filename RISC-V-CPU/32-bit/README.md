@@ -1,8 +1,24 @@
 # **RETRO BOY CPU**
-
 <p align="center">
   <img src="../../Docs/RetroBoy-RISC-V-CPU-logo.png" width="800" alt="RetroBoyCPU">
 </p>
+
+**A 5-stage pipelined RV32I processor in VHDL.**
+<p align="center">
+  <img src="../../Docs/RISCV_CPU.png" width="800" alt="RISCVCPU">
+</p>
+
+## Features
+- RV32I base instructions, byte/half loads
+- Target: Artix-7 FPGA
+## CheckList
+- ✅ Implement Single-Cycle Processor
+- ✅ Implement 5-stage Pipeline
+- [ ] Hazard unit (forwarding, stall, flush)
+- [ ] Memory-mapped I/O
+- [ ] GPIO MMIO Peripheral
+- [ ] Test Blinky Led
+- [ ] SPI MMIO Peripheral
 
 # **RV32I**
 
