@@ -7,6 +7,8 @@ by Steven Hugg
 </p>
 
 ## **CheckList**
+
+
 - ✅ Finish VHDL Game Core
 - ✅ Test On VGA Monitor
 - [ ] Port Core to C++
@@ -16,7 +18,19 @@ by Steven Hugg
 <p align="left">
   <img src="../../Docs/RetroRacer.png" width="400" alt="RetroRacer">
 </p>
+
 <p align="center">
-  <video src="../../Docs/RetroRacer.mov" width="320" height="240" controls></video>
+  <video src="https://github.com/user-attachments/assets/ff0f4068-dc1e-48ca-9a3f-4a7fea8f4611" width="320" controls></video>
 </p>
+
+
+
+
+
+
+
+
+
+
+
 
