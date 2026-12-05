@@ -24,3 +24,10 @@
 
 <p align="center">
 <img src="../../Docs/RV32I.png" width="800" alt="RV32I">
+<p>
+  
+# **References**
+This Processor design is based of the textbook " Digital Design & Computer Architecture RISC-V Edition" By Harris & Harris
+<p align="center">
+<img src="../../Docs/DD&CA_Harris.png" width="400" alt="RV32I">
+<p>
