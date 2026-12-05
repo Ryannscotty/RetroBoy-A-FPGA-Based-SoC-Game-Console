@@ -21,6 +21,7 @@ RetroBoy is a FPGA based game console, My idea for this project is to create a d
 | HDMI           | |
 | Battery IC     | |
 | DAC            | |
+| eMMC           | |
 
 
 ## **RetoBoy (REV 1) Block Diagram**
