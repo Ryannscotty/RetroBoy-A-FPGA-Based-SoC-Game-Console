@@ -19,11 +19,7 @@ by Steven Hugg
   <img src="../../Docs/RetroRacer.png" width="400" alt="RetroRacer">
 </p>
 
-<p align="center">
-  <video src="https://github.com/user-attachments/assets/ff0f4068-dc1e-48ca-9a3f-4a7fea8f4611" width="320" controls></video>
-</p>
-
-
+https://github.com/user-attachments/assets/ff0f4068-dc1e-48ca-9a3f-4a7fea8f4611
 
 
 
