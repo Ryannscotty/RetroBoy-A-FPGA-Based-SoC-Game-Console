@@ -2,3 +2,21 @@
 Retro Pong is a personal spin on a classic 70s 8-bit game, Retro Pong was my attempt to re-create a game core to understand how games were made 
 from the past and to gain fundamental game design knowledge in the same process. This Core was based on the textbook FPGA Prototyping By VHDL Examples
 From Pong P. Chu
+<p align="left">
+  <img src="Docs/Pong_CHU_TB.png" width="400" alt="TextBook">
+</p>
+
+## **CheckList**
+- ✅ Finish VHDL Game Core
+- ✅ Test On VGA Monitor
+- [ ] Port Core to C++
+- [ ] Test Port On RISC-V CPU
+
+# **DEMO**
+<p align="left">
+  <img src="Docs/RetroPong.png" width="400" alt="RetroPong">
+</p>
+<p align="left">
+  <img src="Docs/RetroPong.mpeg" width="400" alt="GamePlay">
+</p>
+
