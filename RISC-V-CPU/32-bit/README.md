@@ -28,6 +28,6 @@
   
 # **References**
 This Processor design is based of the textbook " Digital Design & Computer Architecture RISC-V Edition" By Harris & Harris
-<p align="center">
+<p align="left">
 <img src="../../Docs/DD&CA_Harris.png" width="400" alt="RV32I">
 <p>
