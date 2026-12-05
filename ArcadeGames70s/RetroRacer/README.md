@@ -3,7 +3,7 @@ Retro Racer is a personal spin on a classic 70s 8-bit game, Retro Racer was my a
 from the past and to gain fundamental game design knowledge in the same process. This Core was based on the book "Designing Video Game Hardware in Verilog"
 by Steven Hugg
 <p align="left">
-  <img src="../../Docs/Steven_Hugg_TB.png" width="400" alt="TextBook">
+  <img src="../../Docs/Stevn_Hugg_TB.png" width="200" alt="TextBook">
 </p>
 
 ## **CheckList**
