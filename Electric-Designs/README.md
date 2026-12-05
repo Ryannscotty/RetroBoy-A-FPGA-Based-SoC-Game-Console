@@ -10,7 +10,7 @@
   <img src="../Docs/Basys3.png" width="400" alt="Basys3">
 </p>
 
-**BASYS3: ARTIX-7 FPGA**
+**BASYS 3: ARTIX-7 FPGA**
 
 These development boards will be used as initial testing Hardware for easy development and deployment.
 
