@@ -6,7 +6,7 @@
 - ✅ Create WiFi & Battery Banner
 - ✅ Add Settings & Game Console Button
 - [ ] Add Back/Forth Arrows
-- [ ] Connect Signals & Slots handlers
+- [ ] Connect Signals & Slots handlers & FW Peripherals
 
 <p align="left">
   <img src="../../Docs/RetroBoy_UI.png" width="400" alt="UI">
