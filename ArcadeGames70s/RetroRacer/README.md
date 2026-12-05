@@ -17,6 +17,6 @@ by Steven Hugg
   <img src="../../Docs/RetroRacer.png" width="400" alt="RetroRacer">
 </p>
 <p align="left">
-  <img src="../../Docs/RetroRacer.mpeg" width="400" alt="GamePlay">
+  <img src="../../Docs/RetroRacer.mov" width="400" alt="GamePlay">
 </p>
 
