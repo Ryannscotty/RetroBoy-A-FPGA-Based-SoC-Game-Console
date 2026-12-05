@@ -2,11 +2,15 @@
 
 ## **DEV BOARDS**
 <p align="left">
-  <img src="../../Docs/CoraZ7.png" width="400" alt="coraz7">
+  <img src="../Docs/CoraZ7.png" width="400" alt="coraz7">
 </p>
+
+**CORAZ7: ZYNQ-70007s SoC**
 <p align="left">
-  <img src="../../Docs/Basys3.png" width="800" alt="Basys3">
+  <img src="../Docs/Basys3.png" width="400" alt="Basys3">
 </p>
+
+**BASYS3: ARTIX-7 FPGA**
 
 These development boards will be used as initial testing Hardware for easy development and deployment.
 
