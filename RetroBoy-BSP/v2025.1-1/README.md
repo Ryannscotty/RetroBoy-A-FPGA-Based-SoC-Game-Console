@@ -8,7 +8,7 @@ This BSP will contain the RetroBoy UI application,SD card Controller, Wifi Modul
 - Custom RetroBoy meta-layer containing GameCores
 
 ## CheckList
-- ✅ Deploy Linux Image on Dev Board Hardware
+- ✅ Deploy Embedded Linux Test Image on Dev Board Hardware
 - ✅ Test Blinky LED Bitstream Upon BOOT
 - [ ] Test Blinky LED from C-Program
 - [ ] Test RetroBoy UI Application
