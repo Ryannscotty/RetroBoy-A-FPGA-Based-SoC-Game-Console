@@ -16,7 +16,7 @@ From Pong P. Chu
 <p align="left">
   <img src="../../Docs/RetroPong.jpeg" width="400" alt="RetroPong">
 </p>
-<p align="left">
-  <img src="Docs/RetroPong.mpeg" width="400" alt="GamePlay">
-</p>
+
+https://github.com/user-attachments/assets/63e60134-8ecf-4659-951f-ce714c714c84
+
 
