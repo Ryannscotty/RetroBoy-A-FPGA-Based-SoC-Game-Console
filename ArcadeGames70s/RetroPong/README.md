@@ -14,7 +14,7 @@ From Pong P. Chu
 
 # **DEMO**
 <p align="left">
-  <img src="../../Docs/RetroPong.png" width="400" alt="RetroPong">
+  <img src="../../Docs/RetroPong.jpeg" width="400" alt="RetroPong">
 </p>
 <p align="left">
   <img src="Docs/RetroPong.mpeg" width="400" alt="GamePlay">
