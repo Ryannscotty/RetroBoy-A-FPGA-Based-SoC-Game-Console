@@ -1,5 +1,29 @@
 # **HARDWARE DESIGNS**
 
 ## **DEV BOARDS**
+<p align="left">
+  <img src="../../Docs/CoraZ7.png" width="400" alt="coraz7">
+</p>
+<p align="left">
+  <img src="../../Docs/Basys3.png" width="800" alt="Basys3">
+</p>
+
+These development boards will be used as initial testing Hardware for easy development and deployment.
 
 ## **HIL TEST BOARD**
+
+This HIL Test Board will be the BackBone of the Main RetroBoy Hardware, The goal for this Board is to Be an exact replica of the future Release version of 
+the board design, this board will act as an breakout testing harness with the ability for automated HIL test and to troubleshoot every aspect and feature of the Retro Boy Console Via Logic Analyzer, Oscilloscopes, and Function generators. 
+
+## **HIL Test Board CheckList**
+- [ ] GamePad Buttons
+- [ ] LCD Display
+- [ ] Game Cartridge Container
+- [ ] Power Network
+- [ ] Processor 1
+- [ ] Processor 2
+- [ ] Flash,DDR3 and PSRAM Memory
+- [ ] Bluetooth Module
+- [ ] WiFi Module
+- [ ] USB HUB
+
