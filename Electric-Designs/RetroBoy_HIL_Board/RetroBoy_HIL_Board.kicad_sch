@@ -1,0 +1,346 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "229b76d8-b5d1-4fcd-a145-75b5e0a28908")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 15.24 17.78)
+		(size 27.94 73.66)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b675452f-0b1c-41e1-8e59-92003d58c6d4")
+		(property "Sheetname" "GamePad_Buttons"
+			(at 15.24 17.0684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "GamePad_Buttons.kicad_sch"
+			(at 15.24 92.0246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "A_Button" output
+			(at 43.18 26.67 0)
+			(uuid "592c9092-aace-4154-b7d2-c6a63d2b7f80")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "B_Button" output
+			(at 43.18 29.21 0)
+			(uuid "61ed3be0-ec96-4a7f-a2b0-917431f120f4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COMA" output
+			(at 43.18 68.58 0)
+			(uuid "61c85362-fe83-4a8b-8670-9070350f568b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COMB" output
+			(at 43.18 71.12 0)
+			(uuid "0536d60b-9a8f-4891-8967-75a28a5e3c9c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ENC_A" output
+			(at 43.18 73.66 0)
+			(uuid "24bd1bbe-f0b4-4193-a11e-63991958deda")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ENC_B" output
+			(at 43.18 76.2 0)
+			(uuid "88a91b9c-0e8e-46ae-a52e-db207844be83")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" passive
+			(at 43.18 22.86 0)
+			(uuid "3720c303-4622-4191-ba6a-e38a1cd5e51b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Menu_Overlay" output
+			(at 43.18 44.45 0)
+			(uuid "d98d3ae3-9f3f-4f13-9ffd-c03244c8da08")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Select_Button" output
+			(at 43.18 41.91 0)
+			(uuid "62d7e4da-cf6b-4047-b690-08878490fae5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SEL_Button" output
+			(at 43.18 60.96 0)
+			(uuid "1fb5105f-6a5e-40e1-9ea3-3b79a54f986b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SEL_Button_2" output
+			(at 43.18 63.5 0)
+			(uuid "22f9118e-21d9-468c-802d-e21da94a3b15")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Start_Button" output
+			(at 43.18 39.37 0)
+			(uuid "5251255d-de5f-49ba-8141-bfa6d7a1e3ff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SW1" output
+			(at 43.18 78.74 0)
+			(uuid "33b650f0-3401-49d2-bf69-a838e1a4f75d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SW2" output
+			(at 43.18 81.28 0)
+			(uuid "20150277-49d3-4b0b-b1b4-8c73af6ca302")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SW3" output
+			(at 43.18 83.82 0)
+			(uuid "7defd152-8c88-4681-9b86-8b01d873e574")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SW4" output
+			(at 43.18 86.36 0)
+			(uuid "33192c1a-1b33-40df-aa3d-58dec79a2ac1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SW5" output
+			(at 43.18 88.9 0)
+			(uuid "7e38e006-af15-4f6c-bd7f-53f42af639d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VCC" passive
+			(at 43.18 20.32 0)
+			(uuid "eea6eaa4-c933-44c9-9ff9-3d1148e8f246")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "X_Button" output
+			(at 43.18 31.75 0)
+			(uuid "2b36c81c-537f-44d9-a5d9-a95cda553ea1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "X_OUT" output
+			(at 43.18 50.8 0)
+			(uuid "520426ee-9ee2-4c89-a140-66516a4b1c9b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "X_OUT_2" output
+			(at 43.18 53.34 0)
+			(uuid "eae6300b-6eb3-4eaa-92be-e5a03c30510f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Y_Button" output
+			(at 43.18 34.29 0)
+			(uuid "80f7ef9d-719d-4e01-9f6f-6cdd6ef3ada7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Y_OUT" output
+			(at 43.18 55.88 0)
+			(uuid "194a64ab-3639-43ca-844c-6c91928685d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Y_OUT_2" output
+			(at 43.18 58.42 0)
+			(uuid "e9b4a0ea-df29-47ab-9081-e06bfb1499a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "RetroBoy_HIL_Board"
+				(path "/db62b05b-d38e-4225-a65d-9d076c57821f"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 99.06)
+		(size 22.86 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d138b995-c2d9-4a72-9db3-bac73f8ffbc3")
+		(property "Sheetname" "LCD"
+			(at 20.32 98.3484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "LCD.kicad_sch"
+			(at 20.32 137.7446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RetroBoy_HIL_Board"
+				(path "/db62b05b-d38e-4225-a65d-9d076c57821f"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,1099 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "96defefb-f1d1-4abb-b5c7-d42a1bc13c21")
+	(paper "A2")
+	(title_block
+		(title "GamePad Bittons")
+		(rev "R0")
+		(comment 1 "Action Buttons")
+		(comment 2 "Control/Settings Buttons")
+		(comment 3 "D-Pad/Encoder Buttons")
+		(comment 4 "JoySticks(L/R)")
+	)
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 54.61 208.28) (xy 69.85 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f6462a4-020f-4218-869b-d37e55a2b739")
+	)
+	(wire
+		(pts
+			(xy 50.8 35.56) (xy 62.23 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19425038-7a30-4a52-868f-22ec5b70ed7d")
+	)
+	(wire
+		(pts
+			(xy 46.99 130.81) (xy 59.69 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "238ba624-a6df-4b6e-b256-c19227413d40")
+	)
+	(wire
+		(pts
+			(xy 46.99 162.56) (xy 59.69 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a52e723-384d-4dee-bc66-2f30be5154c2")
+	)
+	(wire
+		(pts
+			(xy 54.61 232.41) (xy 69.85 232.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cbc4ed8-b50c-41f9-b10c-7857f13ab750")
+	)
+	(wire
+		(pts
+			(xy 45.72 88.9) (xy 55.88 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "350f3477-d97b-42e5-be1f-9db487b43f0c")
+	)
+	(wire
+		(pts
+			(xy 45.72 77.47) (xy 55.88 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "394cefd0-b153-4211-a458-5acdac0dab26")
+	)
+	(wire
+		(pts
+			(xy 50.8 24.13) (xy 62.23 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a5bce3f-3f6b-4f67-b6ce-70848b4cb943")
+	)
+	(wire
+		(pts
+			(xy 46.99 134.62) (xy 59.69 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d2182f9-9f59-4e31-87f0-98278c4bfba5")
+	)
+	(wire
+		(pts
+			(xy 46.99 158.75) (xy 59.69 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5525c7fc-4bf2-4c93-ad8d-d8771b648299")
+	)
+	(wire
+		(pts
+			(xy 46.99 142.24) (xy 59.69 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f216107-0072-4999-93d7-9babd0235c8d")
+	)
+	(wire
+		(pts
+			(xy 54.61 220.98) (xy 69.85 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "620154d2-fd90-463b-a1f9-d9851f1d2a36")
+	)
+	(wire
+		(pts
+			(xy 54.61 236.22) (xy 69.85 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d55b846-49db-4043-9e21-d2fa72c22499")
+	)
+	(wire
+		(pts
+			(xy 45.72 73.66) (xy 55.88 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fc43a79-5fa3-47d8-98f7-e11c8ede2802")
+	)
+	(wire
+		(pts
+			(xy 46.99 151.13) (xy 59.69 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81da925b-a3f6-48ca-b590-fc566c064888")
+	)
+	(wire
+		(pts
+			(xy 54.61 224.79) (xy 69.85 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "872dcf84-d82a-4340-813d-0ae7b0249ef9")
+	)
+	(wire
+		(pts
+			(xy 50.8 39.37) (xy 62.23 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b891178-9222-4c58-98f2-9e02f15c004d")
+	)
+	(wire
+		(pts
+			(xy 50.8 31.75) (xy 62.23 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c138834-ad0f-46cd-bdbf-f1da9d46ea94")
+	)
+	(wire
+		(pts
+			(xy 46.99 147.32) (xy 59.69 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9388a390-76a2-4e25-ae11-70d67d97e603")
+	)
+	(wire
+		(pts
+			(xy 46.99 138.43) (xy 59.69 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9dae7524-6fd6-42d7-801b-abf4d579ddff")
+	)
+	(wire
+		(pts
+			(xy 50.8 27.94) (xy 62.23 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf6a9a37-9015-41cf-94c4-7daa35fa355c")
+	)
+	(wire
+		(pts
+			(xy 45.72 85.09) (xy 55.88 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c13568d1-776e-4c19-8def-c32d8e23d752")
+	)
+	(wire
+		(pts
+			(xy 54.61 204.47) (xy 69.85 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c618cbcc-740b-4f17-9be9-d135f97d3224")
+	)
+	(wire
+		(pts
+			(xy 54.61 217.17) (xy 69.85 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7196b11-ebcb-4ada-b1bd-e55bbdb85442")
+	)
+	(wire
+		(pts
+			(xy 54.61 228.6) (xy 69.85 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7a87eba-09a5-4da9-92bf-e2417dc41c32")
+	)
+	(wire
+		(pts
+			(xy 50.8 20.32) (xy 62.23 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4aed1dc-aa31-4689-bc7a-6ee7168e0403")
+	)
+	(wire
+		(pts
+			(xy 45.72 81.28) (xy 55.88 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d55b864e-a9df-41e0-bfaa-77d2d1b7999a")
+	)
+	(wire
+		(pts
+			(xy 46.99 154.94) (xy 59.69 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebef6efc-0342-4ea3-b863-d622c3eb16b6")
+	)
+	(hierarchical_label "Y_OUT_2"
+		(shape output)
+		(at 69.85 217.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1349c2e9-5fa9-49a9-b945-81a42e503576")
+	)
+	(hierarchical_label "SW4"
+		(shape output)
+		(at 59.69 158.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "202cf7d4-0e01-463a-b981-7848c1905cd6")
+	)
+	(hierarchical_label "SEL_Button"
+		(shape output)
+		(at 69.85 236.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "27e862d9-bc23-4bcb-bfbc-898e4bc27763")
+	)
+	(hierarchical_label "Menu_Overlay"
+		(shape output)
+		(at 55.88 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "30698dc3-56ba-493e-8de5-30de3acd262f")
+	)
+	(hierarchical_label "Y_OUT"
+		(shape output)
+		(at 69.85 220.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "473cba69-a2ca-4451-8fba-24c26cb169be")
+	)
+	(hierarchical_label "B_Button"
+		(shape output)
+		(at 62.23 24.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4da6a6ac-b332-4db1-8e16-00a88289d1cc")
+	)
+	(hierarchical_label "SW1"
+		(shape output)
+		(at 59.69 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "58f9e2d9-4efe-4fa5-89f2-c75dadf9ea03")
+	)
+	(hierarchical_label "COMB"
+		(shape output)
+		(at 59.69 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5e2e6e40-15bd-4ab8-b944-1e29745972a8")
+	)
+	(hierarchical_label "Y_Button"
+		(shape output)
+		(at 62.23 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "66cdbd15-0ae2-4aa6-92bc-a33f21e41cd1")
+	)
+	(hierarchical_label "SW5"
+		(shape output)
+		(at 59.69 162.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6750ca5d-099d-4f51-85e5-201ef4a7f5ab")
+	)
+	(hierarchical_label "GND"
+		(shape passive)
+		(at 55.88 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7b56eda7-b3a9-4e75-a78d-bea21a75413a")
+	)
+	(hierarchical_label "SW2"
+		(shape output)
+		(at 59.69 151.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "85c5e8e6-f89d-4563-b8ba-91893d086b31")
+	)
+	(hierarchical_label "GND"
+		(shape passive)
+		(at 62.23 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "910cb9d4-27e1-4b40-a037-0c13ac713f65")
+	)
+	(hierarchical_label "A_Button"
+		(shape output)
+		(at 62.23 20.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "930321ac-f28d-4a91-b932-9143393bf8ff")
+	)
+	(hierarchical_label "ENC_A"
+		(shape output)
+		(at 59.69 138.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "94b6040c-c89e-41f0-842a-af58c1a32fe7")
+	)
+	(hierarchical_label "X_OUT_2"
+		(shape output)
+		(at 69.85 224.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9b72f2ee-cff2-4021-9b99-6533fef4fcee")
+	)
+	(hierarchical_label "VCC"
+		(shape passive)
+		(at 55.88 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b0ddfba3-f5e3-4a06-8b06-292bf6793006")
+	)
+	(hierarchical_label "VCC"
+		(shape passive)
+		(at 62.23 31.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bee26319-9c68-4560-905a-35afce639fb3")
+	)
+	(hierarchical_label "X_Button"
+		(shape output)
+		(at 62.23 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c3141203-3817-4826-a833-694214e168e0")
+	)
+	(hierarchical_label "Select_Button"
+		(shape output)
+		(at 55.88 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c4e4939a-4cac-40c5-8143-9cf1f49907ec")
+	)
+	(hierarchical_label "Start_Button"
+		(shape output)
+		(at 55.88 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d6aedc5b-5bf8-4969-a1ea-421df93aa4bf")
+	)
+	(hierarchical_label "SW3"
+		(shape output)
+		(at 59.69 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dbe4569d-1a9d-43a6-b5fa-e7e9f1f23064")
+	)
+	(hierarchical_label "GND"
+		(shape passive)
+		(at 69.85 204.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dec74f16-b789-4b08-a252-76631832b41f")
+	)
+	(hierarchical_label "VCC"
+		(shape passive)
+		(at 69.85 208.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dfc4039b-3126-4229-93d5-9fe618d5e595")
+	)
+	(hierarchical_label "COMA"
+		(shape output)
+		(at 59.69 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e500ec5a-1086-48b7-99d1-de96c6e8d42b")
+	)
+	(hierarchical_label "SEL_Button_2"
+		(shape output)
+		(at 69.85 232.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e50c5ace-3d48-42be-bc6c-5482036c8e6f")
+	)
+	(hierarchical_label "X_OUT"
+		(shape output)
+		(at 69.85 228.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e6ff5506-0f31-4653-8a36-3fa20dbc67f7")
+	)
+	(hierarchical_label "ENC_B"
+		(shape output)
+		(at 59.69 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "eadc93c4-6b02-49e0-a8b1-3d5f696a653f")
+	)
+	(sheet
+		(at 20.32 17.78)
+		(size 30.48 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "62c065c2-689c-472f-a2a5-4e1681d16ea7")
+		(property "Sheetname" "Action_Buttons"
+			(at 20.32 17.0684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Action_Buttons.kicad_sch"
+			(at 20.32 43.7646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "A_Button" output
+			(at 50.8 20.32 0)
+			(uuid "626d642b-6466-4209-a2d5-90258d6df62d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "B_Button" output
+			(at 50.8 24.13 0)
+			(uuid "1937639b-2fdb-4b36-bbf8-eaa2aae2b863")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" passive
+			(at 50.8 27.94 0)
+			(uuid "794b9962-af95-4b63-ba5e-d2dd477146f0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VCC" passive
+			(at 50.8 31.75 0)
+			(uuid "7115f6e2-d10f-46e8-80c4-d52a7e904232")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "X_Button" output
+			(at 50.8 35.56 0)
+			(uuid "464dd3a1-b309-4f95-a4a4-481d9d62dc49")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Y_Button" output
+			(at 50.8 39.37 0)
+			(uuid "edf4d83d-5d36-40eb-8ea6-f053f6ea07cd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project ""
+				(path "/b675452f-0b1c-41e1-8e59-92003d58c6d4"
+					(page "#")
+				)
+			)
+			(project "RetroBoy_HIL_Board"
+				(path "/db62b05b-d38e-4225-a65d-9d076c57821f/b675452f-0b1c-41e1-8e59-92003d58c6d4"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 21.59 128.27)
+		(size 25.4 36.83)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "664ca59d-806e-41bc-a159-ba551b954906")
+		(property "Sheetname" "D-Pad"
+			(at 21.59 127.5584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "D-Pad.kicad_sch"
+			(at 21.59 165.6846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "COMA" bidirectional
+			(at 46.99 130.81 0)
+			(uuid "d36e4cf7-3499-4e2e-ac0d-84882c17d5ec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COMB" bidirectional
+			(at 46.99 134.62 0)
+			(uuid "17c2e9fa-7b1b-42ec-9c5e-545f6945b72b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ENC_A" output
+			(at 46.99 138.43 0)
+			(uuid "875b63c9-e8dd-413f-a6b6-97eecb32558d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ENC_B" output
+			(at 46.99 142.24 0)
+			(uuid "ad772884-2ab1-4310-8201-af35ce8253ac")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SW1" output
+			(at 46.99 147.32 0)
+			(uuid "fb590a2f-d1a7-4aea-8622-c1ae0cd7cf2b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SW2" output
+			(at 46.99 151.13 0)
+			(uuid "823bfe56-3a8c-443a-ae9c-1c6b2bbc3b44")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SW3" output
+			(at 46.99 154.94 0)
+			(uuid "5749cce9-070b-4b01-ba12-2e48e7b537e7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SW4" output
+			(at 46.99 158.75 0)
+			(uuid "8cc37afe-c33d-49a8-bbe7-5f4e6acb827b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SW5" output
+			(at 46.99 162.56 0)
+			(uuid "9e11aab7-945f-48d2-854e-f11432f5f13d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project ""
+				(path "/b675452f-0b1c-41e1-8e59-92003d58c6d4"
+					(page "#")
+				)
+			)
+			(project "RetroBoy_HIL_Board"
+				(path "/db62b05b-d38e-4225-a65d-9d076c57821f/b675452f-0b1c-41e1-8e59-92003d58c6d4"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 200.66)
+		(size 34.29 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "df4c89d5-322a-49a1-8708-f2821250a8e9")
+		(property "Sheetname" "JosySticks"
+			(at 20.32 199.9484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "JoySticks.kicad_sch"
+			(at 20.32 239.3446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 20.32 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "GND" passive
+			(at 54.61 204.47 0)
+			(uuid "2c564a32-445f-4997-853d-557e3d0172f2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SEL_Button" output
+			(at 54.61 236.22 0)
+			(uuid "b7afcde8-d526-47d0-b03a-2e2ac7a0253a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SEL_Button_2" output
+			(at 54.61 232.41 0)
+			(uuid "4f62d275-aca0-4400-8f5e-efea143e141a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VCC" passive
+			(at 54.61 208.28 0)
+			(uuid "ee89d33d-b2e8-43f0-a2f7-86ed55f22f8d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "X_OUT" output
+			(at 54.61 228.6 0)
+			(uuid "f429f186-6a46-4c83-a14f-94b3fa3de053")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "X_OUT_2" output
+			(at 54.61 224.79 0)
+			(uuid "c71f0cc6-e584-425a-884b-7ca9873e0aec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Y_OUT" output
+			(at 54.61 220.98 0)
+			(uuid "0ff90f77-b009-4d17-8c82-53d2698830d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Y_OUT_2" output
+			(at 54.61 217.17 0)
+			(uuid "d09f2c87-799c-466d-97c6-06b2a911a2a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project ""
+				(path "/b675452f-0b1c-41e1-8e59-92003d58c6d4"
+					(page "#")
+				)
+			)
+			(project "RetroBoy_HIL_Board"
+				(path "/db62b05b-d38e-4225-a65d-9d076c57821f/b675452f-0b1c-41e1-8e59-92003d58c6d4"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 69.85)
+		(size 25.4 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "faa9b6c6-1da5-4e4f-905d-afc41a75b490")
+		(property "Sheetname" "Control_Buttons"
+			(at 20.32 69.1384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Control_Buttons.kicad_sch"
+			(at 20.32 93.2946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "GND" passive
+			(at 45.72 73.66 0)
+			(uuid "dffe575e-b7f5-41d4-ba44-c88004b9576f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Menu_Overlay" output
+			(at 45.72 88.9 0)
+			(uuid "867c94c9-25de-4272-80d5-8f48904d4187")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Select_Button" output
+			(at 45.72 85.09 0)
+			(uuid "6235fcf1-7d68-4c52-9821-442b594312cd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Start_Button" output
+			(at 45.72 81.28 0)
+			(uuid "12264441-d067-4c99-87d3-df5e31dc672b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VCC" passive
+			(at 45.72 77.47 0)
+			(uuid "db413d0f-f1ad-48f1-9fd0-f52cae6a1614")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project ""
+				(path "/b675452f-0b1c-41e1-8e59-92003d58c6d4"
+					(page "#")
+				)
+			)
+			(project "RetroBoy_HIL_Board"
+				(path "/db62b05b-d38e-4225-a65d-9d076c57821f/b675452f-0b1c-41e1-8e59-92003d58c6d4"
+					(page "4")
+				)
+			)
+		)
+	)
+)
