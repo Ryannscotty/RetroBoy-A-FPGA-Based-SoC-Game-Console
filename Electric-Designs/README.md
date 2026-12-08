@@ -20,7 +20,7 @@ This HIL Test Board will be the BackBone of the Main RetroBoy Hardware, The goal
 the board design, this board will act as an breakout testing harness with the ability for automated HIL test and to troubleshoot every aspect and feature of the Retro Boy Console Via Logic Analyzer, Oscilloscopes, and Function generators. 
 
 ## **HIL Test Board CheckList**
-- [ ] GamePad Buttons
+- ✅ GamePad Buttons
 - [ ] LCD Display
 - [ ] Game Cartridge Container
 - [ ] Power Network
@@ -30,4 +30,8 @@ the board design, this board will act as an breakout testing harness with the ab
 - [ ] Bluetooth Module
 - [ ] WiFi Module
 - [ ] USB HUB
+
+<p align="left">
+  <img src="../Docs/HIL_TestBoard_REV_0-0.png" width="400" alt="Basys3">
+</p>
 
