@@ -19,7 +19,7 @@ RetroBoy is a FPGA based game console, My idea for this project is to create a d
 | Display        | 3.5 in,320X480 TFT ILI9488|
 | WIFI Module    | Quectel FC41D|
 | HDMI           | HDMI Retimer|
-| Battery IC     | |
+| Battery IC     | TI BQ26221|
 | DAC            | TLV320DAC3101|
 | eMMC           | |
 
