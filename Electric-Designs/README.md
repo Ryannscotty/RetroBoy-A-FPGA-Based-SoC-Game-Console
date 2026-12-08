@@ -30,7 +30,7 @@ the board design, this board will act as an breakout testing harness with the ab
 - [ ] Bluetooth Module
 - [ ] WiFi Module
 - [ ] USB HUB
-
+## **Test Board Status**
 <p align="left">
   <img src="../Docs/HIL_TestBoard_REV_0-0.png" width="400" alt="TestBoard">
 </p>
