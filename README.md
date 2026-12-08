@@ -12,15 +12,15 @@ RetroBoy is a FPGA based game console, My idea for this project is to create a d
 |:---------------|:---------:|
 | Processor 1    |ZYNQ-70007s SoC|
 | Processor 2    | ARTIX-7 FPGA  |
-| Flash Memory   | |
-| PSRAM          | |
-| BT Module      | |
-| USB HUB        | |
-| Display        | |
-| WIFI Module    | |
-| HDMI           | |
+| Flash Memory   | 32MB Mircon MT25QU256|
+| PSRAM          | APMemory(APS256XXN-OB9)|
+| BT Module      | uBlox Nora-B206|
+| USB HUB        | Genesys Logic(GL850G),SMSC(USB3300-EZK)|
+| Display        | 3.5 in,320X480 TFT ILI9488|
+| WIFI Module    | Quectel FC41D|
+| HDMI           | HDMI Retimer|
 | Battery IC     | |
-| DAC            | |
+| DAC            | TLV320DAC3101|
 | eMMC           | |
 
 
