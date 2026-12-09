@@ -664,7 +664,7 @@
         "uuid": "db62b05b-d38e-4225-a65d-9d076c57821f"
       }
     ],
-    "used_designators": "#PWR35-37,#PWR42-48",
+    "used_designators": "#PWR49-51,#PWR54-55,#PWR71",
     "variants": []
   },
   "sheets": [
@@ -695,6 +695,14 @@
     [
       "d138b995-c2d9-4a72-9db3-bac73f8ffbc3",
       "LCD"
+    ],
+    [
+      "8270fd13-331a-4702-964e-a33bdfa9b75c",
+      "Cart Holder"
+    ],
+    [
+      "9beb7515-c7d8-4852-8cdd-43ca04949a7f",
+      "Level Shifters"
     ]
   ],
   "text_variables": {},

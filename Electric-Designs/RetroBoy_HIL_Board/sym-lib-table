@@ -3,4 +3,5 @@
 	(lib (name "Adafruit ANO Rotary Encoder Breakout-eagle-import") (type "KiCad") (uri "${KIPRJMOD}/Adafruit ANO Rotary Encoder Breakout-eagle-import.kicad_sym") (options "") (descr ""))
 	(lib (name "TS04-66-50-BK-100-SMT") (type "KiCad") (uri "${KIPRJMOD}/Libraries/PushButtons/TS04-66-50-BK-100-SMT.kicad_sym") (options "") (descr ""))
 	(lib (name "RetroBoy_HIL_Board-eagle-import") (type "KiCad") (uri "${KIPRJMOD}/RetroBoy_HIL_Board-eagle-import.kicad_sym") (options "") (descr ""))
+	(lib (name "Gekkio_Connector_Specialized")(type "KiCad")(uri "${KIPRJMOD}/libs/Gekkio_Connector_Specialized.kicad_sym")(options "")(descr ""))
 )

@@ -6,6 +6,52 @@
 	(paper "A4")
 	(lib_symbols)
 	(sheet
+		(at 17.78 140.97)
+		(size 27.94 53.34)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8270fd13-331a-4702-964e-a33bdfa9b75c")
+		(property "Sheetname" "Cart Holder"
+			(at 17.78 140.2584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "GBA_Cart.kicad_sch"
+			(at 17.78 194.8946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RetroBoy_HIL_Board"
+				(path "/db62b05b-d38e-4225-a65d-9d076c57821f"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 15.24 17.78)
 		(size 27.94 73.66)
 		(exclude_from_sim no)
@@ -292,7 +338,7 @@
 		)
 	)
 	(sheet
-		(at 20.32 99.06)
+		(at 17.78 96.52)
 		(size 22.86 38.1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -308,7 +354,7 @@
 		)
 		(uuid "d138b995-c2d9-4a72-9db3-bac73f8ffbc3")
 		(property "Sheetname" "LCD"
-			(at 20.32 98.3484 0)
+			(at 17.78 95.8084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -319,7 +365,7 @@
 			)
 		)
 		(property "Sheetfile" "LCD.kicad_sch"
-			(at 20.32 137.7446 0)
+			(at 17.78 135.2046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
