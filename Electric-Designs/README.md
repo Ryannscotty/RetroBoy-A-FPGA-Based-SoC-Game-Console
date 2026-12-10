@@ -32,6 +32,6 @@ the board design, this board will act as an breakout testing harness with the ab
 - [ ] USB HUB
 ## **Test Board Status**
 <p align="left">
-  <img src="../Docs/HIL_TestBoard_REV_0-0.png" width="400" alt="TestBoard">
+  <img src="../Docs/HIL_TestBoard.png" width="400" alt="TestBoard">
 </p>
 
