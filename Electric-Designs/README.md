@@ -21,8 +21,8 @@ the board design, this board will act as an breakout testing harness with the ab
 
 ## **HIL Test Board CheckList**
 - ✅ GamePad Buttons
-- [ ] LCD Display
-- [ ] Game Cartridge Container
+- ✅ LCD Display
+- ✅ Game Cartridge Container
 - [ ] Power Network
 - [ ] Processor 1
 - [ ] Processor 2
