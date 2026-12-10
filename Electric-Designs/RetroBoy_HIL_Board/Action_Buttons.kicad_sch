@@ -1219,6 +1219,16 @@
 		)
 		(uuid "065b8ba4-4524-48d0-ace0-ed3cb5933a5a")
 	)
+	(label "Y_Button"
+		(at 168.91 151.13 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "5090a21f-2140-4af6-9ebc-d43b98fc0e80")
+	)
 	(label "X_Button"
 		(at 168.91 148.59 0)
 		(effects
@@ -1227,7 +1237,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "37cdf299-1eed-4cae-a090-07358c42fc2f")
+		(uuid "686aa370-8758-46f9-9364-2c151a6ac21b")
 	)
 	(label "Y_Button"
 		(at 165.1 77.47 0)
@@ -1239,16 +1249,6 @@
 		)
 		(uuid "6e4dc1f4-917c-4c67-9478-9633efb12d99")
 	)
-	(label "A_Button"
-		(at 168.91 151.13 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left bottom)
-		)
-		(uuid "7dfdfd1d-eb87-407b-a8ad-8e4277ea4d9c")
-	)
 	(label "Y_Button"
 		(at 127 36.83 0)
 		(effects
@@ -1259,6 +1259,16 @@
 		)
 		(uuid "8568a281-6f6c-4bdb-9ea1-6d3929251d32")
 	)
+	(label "B_Button"
+		(at 168.91 146.05 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "96dc45de-ac8b-465f-a095-13123c755c1f")
+	)
 	(label "A_Button"
 		(at 128.27 102.87 0)
 		(effects
@@ -1268,16 +1278,6 @@
 			(justify left bottom)
 		)
 		(uuid "97854e56-0fc2-4cd5-969e-fea7f43e9add")
-	)
-	(label "B_Button"
-		(at 168.91 153.67 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left bottom)
-		)
-		(uuid "981d4478-9095-48dc-8eb0-68035c0e282c")
 	)
 	(label "B_Button"
 		(at 242.57 102.87 0)
@@ -1299,15 +1299,15 @@
 		)
 		(uuid "d211f8f2-7e5a-4ef1-93ae-9d1a49a19fef")
 	)
-	(label "Y_Button"
-		(at 168.91 146.05 0)
+	(label "A_Button"
+		(at 168.91 153.67 0)
 		(effects
 			(font
 				(size 1.016 1.016)
 			)
 			(justify left bottom)
 		)
-		(uuid "e109f919-7763-49fe-b5f7-a0c70df3d8f0")
+		(uuid "dd7b6087-80e0-4988-9d44-e9a15e74af83")
 	)
 	(label "X_Button"
 		(at 242.57 36.83 0)
@@ -1397,7 +1397,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "171d7e53-b678-4f63-b8e6-bb3f4e255bf9")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR05"
 			(at 130.81 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -1458,7 +1458,7 @@
 		(instances
 			(project "RetroBoy_HIL_Board"
 				(path "/db62b05b-d38e-4225-a65d-9d076c57821f/b675452f-0b1c-41e1-8e59-92003d58c6d4/62c065c2-689c-472f-a2a5-4e1681d16ea7"
-					(reference "#PWR03")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -1476,7 +1476,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "18e85519-fd48-4ccc-a64d-258722781c4e")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR014"
 			(at 208.28 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -1537,7 +1537,7 @@
 		(instances
 			(project "RetroBoy_HIL_Board"
 				(path "/db62b05b-d38e-4225-a65d-9d076c57821f/b675452f-0b1c-41e1-8e59-92003d58c6d4/62c065c2-689c-472f-a2a5-4e1681d16ea7"
-					(reference "#PWR05")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -1554,7 +1554,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "210c4994-9b97-49ea-aaa5-36740433e648")
-		(property "Reference" "S3"
+		(property "Reference" "S1"
 			(at 118.11 113.0299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1698,7 +1698,7 @@
 		(instances
 			(project "RetroBoy_HIL_Board"
 				(path "/db62b05b-d38e-4225-a65d-9d076c57821f/b675452f-0b1c-41e1-8e59-92003d58c6d4/62c065c2-689c-472f-a2a5-4e1681d16ea7"
-					(reference "S3")
+					(reference "S1")
 					(unit 1)
 				)
 			)
@@ -1716,7 +1716,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "34de8d72-f8fe-4b0b-942a-64c763efdcb9")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR016"
 			(at 245.11 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -1777,7 +1777,7 @@
 		(instances
 			(project "RetroBoy_HIL_Board"
 				(path "/db62b05b-d38e-4225-a65d-9d076c57821f/b675452f-0b1c-41e1-8e59-92003d58c6d4/62c065c2-689c-472f-a2a5-4e1681d16ea7"
-					(reference "#PWR04")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -1795,7 +1795,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3ad388ed-f19d-4603-ab1b-9b19ca6421be")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR09"
 			(at 165.1 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -1856,7 +1856,7 @@
 		(instances
 			(project "RetroBoy_HIL_Board"
 				(path "/db62b05b-d38e-4225-a65d-9d076c57821f/b675452f-0b1c-41e1-8e59-92003d58c6d4/62c065c2-689c-472f-a2a5-4e1681d16ea7"
-					(reference "#PWR040")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -1874,7 +1874,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3f6ad43b-4f0f-4ad1-83ba-4281ddde9ec9")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR02"
 			(at 93.98 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -1935,7 +1935,7 @@
 		(instances
 			(project "RetroBoy_HIL_Board"
 				(path "/db62b05b-d38e-4225-a65d-9d076c57821f/b675452f-0b1c-41e1-8e59-92003d58c6d4/62c065c2-689c-472f-a2a5-4e1681d16ea7"
-					(reference "#PWR06")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -1953,7 +1953,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4ed58537-22bc-4a78-8cb1-9b8c5b0b3f2d")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR07"
 			(at 161.29 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -2014,7 +2014,7 @@
 		(instances
 			(project "RetroBoy_HIL_Board"
 				(path "/db62b05b-d38e-4225-a65d-9d076c57821f/b675452f-0b1c-41e1-8e59-92003d58c6d4/62c065c2-689c-472f-a2a5-4e1681d16ea7"
-					(reference "#PWR023")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -2193,7 +2193,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5cbf9d91-080f-4d35-b6f5-7db39862db5c")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR015"
 			(at 245.11 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2254,7 +2254,7 @@
 		(instances
 			(project "RetroBoy_HIL_Board"
 				(path "/db62b05b-d38e-4225-a65d-9d076c57821f/b675452f-0b1c-41e1-8e59-92003d58c6d4/62c065c2-689c-472f-a2a5-4e1681d16ea7"
-					(reference "#PWR02")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -2272,7 +2272,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "63567465-3b7f-4c60-8ecb-f197e7b1cccf")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR011"
 			(at 208.28 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -2333,7 +2333,7 @@
 		(instances
 			(project "RetroBoy_HIL_Board"
 				(path "/db62b05b-d38e-4225-a65d-9d076c57821f/b675452f-0b1c-41e1-8e59-92003d58c6d4/62c065c2-689c-472f-a2a5-4e1681d16ea7"
-					(reference "#PWR010")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -2350,7 +2350,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "902fb678-6887-4a1a-b140-8666a7984a19")
-		(property "Reference" "S1"
+		(property "Reference" "S2"
 			(at 120.65 46.9899 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2494,7 +2494,7 @@
 		(instances
 			(project "RetroBoy_HIL_Board"
 				(path "/db62b05b-d38e-4225-a65d-9d076c57821f/b675452f-0b1c-41e1-8e59-92003d58c6d4/62c065c2-689c-472f-a2a5-4e1681d16ea7"
-					(reference "S1")
+					(reference "S2")
 					(unit 1)
 				)
 			)
@@ -2511,7 +2511,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "912456f0-e533-4f49-9149-daf7437598c8")
-		(property "Reference" "S2"
+		(property "Reference" "S3"
 			(at 232.41 46.9899 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2655,7 +2655,7 @@
 		(instances
 			(project "RetroBoy_HIL_Board"
 				(path "/db62b05b-d38e-4225-a65d-9d076c57821f/b675452f-0b1c-41e1-8e59-92003d58c6d4/62c065c2-689c-472f-a2a5-4e1681d16ea7"
-					(reference "S2")
+					(reference "S3")
 					(unit 1)
 				)
 			)
@@ -2673,7 +2673,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "95c3ee6c-eef3-4270-ae53-991a9d90e652")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR06"
 			(at 133.35 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2734,7 +2734,7 @@
 		(instances
 			(project "RetroBoy_HIL_Board"
 				(path "/db62b05b-d38e-4225-a65d-9d076c57821f/b675452f-0b1c-41e1-8e59-92003d58c6d4/62c065c2-689c-472f-a2a5-4e1681d16ea7"
-					(reference "#PWR01")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -2752,7 +2752,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9f8cccd5-5bb8-4645-b0ed-2436d6526d31")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR012"
 			(at 208.28 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2813,7 +2813,7 @@
 		(instances
 			(project "RetroBoy_HIL_Board"
 				(path "/db62b05b-d38e-4225-a65d-9d076c57821f/b675452f-0b1c-41e1-8e59-92003d58c6d4/62c065c2-689c-472f-a2a5-4e1681d16ea7"
-					(reference "#PWR09")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -2831,7 +2831,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aa97a421-80b9-43e3-a87e-7ec71e8e113e")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR01"
 			(at 93.98 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -2892,7 +2892,7 @@
 		(instances
 			(project "RetroBoy_HIL_Board"
 				(path "/db62b05b-d38e-4225-a65d-9d076c57821f/b675452f-0b1c-41e1-8e59-92003d58c6d4/62c065c2-689c-472f-a2a5-4e1681d16ea7"
-					(reference "#PWR07")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -2910,7 +2910,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c3830626-fb0d-4f17-a6e5-f5efcb36cebd")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR013"
 			(at 208.28 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -2971,7 +2971,7 @@
 		(instances
 			(project "RetroBoy_HIL_Board"
 				(path "/db62b05b-d38e-4225-a65d-9d076c57821f/b675452f-0b1c-41e1-8e59-92003d58c6d4/62c065c2-689c-472f-a2a5-4e1681d16ea7"
-					(reference "#PWR08")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -2989,7 +2989,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cd0dd72b-88f5-446c-8eb1-961bffa75667")
-		(property "Reference" "J2"
+		(property "Reference" "J1"
 			(at 150.495 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3074,7 +3074,7 @@
 		(instances
 			(project "RetroBoy_HIL_Board"
 				(path "/db62b05b-d38e-4225-a65d-9d076c57821f/b675452f-0b1c-41e1-8e59-92003d58c6d4/62c065c2-689c-472f-a2a5-4e1681d16ea7"
-					(reference "J2")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -3092,7 +3092,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dcd5c50d-ad39-4ef6-bfcd-ff652eea12a7")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR010"
 			(at 175.26 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -3153,7 +3153,7 @@
 		(instances
 			(project "RetroBoy_HIL_Board"
 				(path "/db62b05b-d38e-4225-a65d-9d076c57821f/b675452f-0b1c-41e1-8e59-92003d58c6d4/62c065c2-689c-472f-a2a5-4e1681d16ea7"
-					(reference "#PWR041")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -3171,7 +3171,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e24f315b-7132-4aba-ae29-588d66363c93")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR04"
 			(at 96.52 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -3232,7 +3232,7 @@
 		(instances
 			(project "RetroBoy_HIL_Board"
 				(path "/db62b05b-d38e-4225-a65d-9d076c57821f/b675452f-0b1c-41e1-8e59-92003d58c6d4/62c065c2-689c-472f-a2a5-4e1681d16ea7"
-					(reference "#PWR012")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -3250,7 +3250,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e736062d-a918-495d-aeaa-b0f2bd039f06")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR08"
 			(at 171.45 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3311,7 +3311,7 @@
 		(instances
 			(project "RetroBoy_HIL_Board"
 				(path "/db62b05b-d38e-4225-a65d-9d076c57821f/b675452f-0b1c-41e1-8e59-92003d58c6d4/62c065c2-689c-472f-a2a5-4e1681d16ea7"
-					(reference "#PWR022")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -3329,7 +3329,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fd8401a5-a40c-4f6a-8355-2b6142127482")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR03"
 			(at 96.52 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -3390,7 +3390,7 @@
 		(instances
 			(project "RetroBoy_HIL_Board"
 				(path "/db62b05b-d38e-4225-a65d-9d076c57821f/b675452f-0b1c-41e1-8e59-92003d58c6d4/62c065c2-689c-472f-a2a5-4e1681d16ea7"
-					(reference "#PWR011")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)

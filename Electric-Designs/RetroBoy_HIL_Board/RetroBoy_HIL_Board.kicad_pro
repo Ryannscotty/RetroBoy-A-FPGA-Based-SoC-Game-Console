@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 1.0,
-          "height": 1.778,
-          "width": 1.778
+          "drill": 0.0,
+          "height": 0.8,
+          "width": 0.3
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -245,6 +245,10 @@
         {
           "diameter": 0.0,
           "drill": 0.0
+        },
+        {
+          "diameter": 0.8,
+          "drill": 0.5
         }
       ],
       "zones_allow_external_fillets": false
@@ -664,7 +668,7 @@
         "uuid": "db62b05b-d38e-4225-a65d-9d076c57821f"
       }
     ],
-    "used_designators": "#PWR49-51,#PWR54-55,#PWR71",
+    "used_designators": "J2,#PWR115-117,R16-17",
     "variants": []
   },
   "sheets": [

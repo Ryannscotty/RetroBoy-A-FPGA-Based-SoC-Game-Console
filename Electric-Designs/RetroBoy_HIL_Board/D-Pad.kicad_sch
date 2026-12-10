@@ -2110,7 +2110,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "29ceb8de-7df4-452e-860c-587033ddb7f6")
-		(property "Reference" "JP8"
+		(property "Reference" "JP2"
 			(at 63.5 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2195,7 +2195,7 @@
 		(instances
 			(project "RetroBoy_HIL_Board"
 				(path "/db62b05b-d38e-4225-a65d-9d076c57821f/b675452f-0b1c-41e1-8e59-92003d58c6d4/664ca59d-806e-41bc-a159-ba551b954906"
-					(reference "JP8")
+					(reference "JP2")
 					(unit 1)
 				)
 			)
