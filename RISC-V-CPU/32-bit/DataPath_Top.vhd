@@ -92,6 +92,13 @@ signal DataMem_RD_WB_OUT_INT    :   STD_LOGIC_VECTOR(31 downto 0);
 signal RD_WB_OUT_INT            :   STD_LOGIC_VECTOR(4 downto 0); 
 signal PCPLUS4_WB_OUT_INT       :   STD_LOGIC_VECTOR(31 downto 0);
 signal RESULT                   :   STD_LOGIC_VECTOR(31 downto 0);
+------------------- HAZARD UNIT PARAMS ----------------------------------------------------------
+signal RS1_E_Hazard_in          :   STD_LOGIC_VECTOR(4 downto 0);
+signal RS2_E_Hazard_in          :   STD_LOGIC_VECTOR(4 downto 0);
+
+
+
+
 
 begin
 
@@ -208,7 +215,13 @@ DECODE_PIPELINE: entity work.exe_pipeline
                         JALR_SEL_EXE_OUT  => JALR_SEL_EXE_OUT_INT,                
                         Funct7_out_EXE_OUT  => Funct7_out_EXE_OUT_INT,              
                         ALUControl_EXE_OUT  => ALUControl_EXE_OUT_INT,
-                        Funct3_EXE_OUT  => Funct3_EXE_OUT_INT
+                        Funct3_EXE_OUT  => Funct3_EXE_OUT_INT,
+------------------------- INPUTS FROM INSTRUCTION MEMORY FOR HAZARD UNIT ----------------------------
+                        RS1_D => INSTR_MEM_OUT_D_INTERNAL(19 downto 15),
+                        RS2_D => INSTR_MEM_OUT_D_INTERNAL(24 downto 20),
+------------------------ OUTPUTS TO HAZARD UNIT BLOCK -----------------------------------------------
+                        RS1_E => RS1_E_Hazard_in,
+                        RS2_E => RS2_E_Hazard_in   
                     );
 
 

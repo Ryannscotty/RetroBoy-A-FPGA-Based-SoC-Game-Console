@@ -45,7 +45,13 @@ port
     JALR_SEL_EXE_OUT                  : OUT STD_LOGIC;
     Funct7_out_EXE_OUT                : OUT STD_LOGIC;
     ALUControl_EXE_OUT                : OUT STD_LOGIC_VECTOR(4 downto 0);
-    Funct3_EXE_OUT                    : OUT STD_LOGIC_VECTOR(2 downto 0)
+    Funct3_EXE_OUT                    : OUT STD_LOGIC_VECTOR(2 downto 0);
+-------------------- INPUTS FROM EXECUTE STAGE PIPELINE ----------------------------
+    RS1_D           : IN STD_LOGIC_VECTOR(4 downto 0);
+    RS2_D           : IN STD_LOGIC_VECTOR(4 downto 0);
+-------------------- OUTPUTS TO HARZARD UNIT ---------------------------------------
+    RS1_E           : OUT STD_LOGIC_VECTOR(4 downto 0);
+    RS2_E           : OUT STD_LOGIC_VECTOR(4 downto 0)
 
 );
 end entity exe_pipeline;
@@ -85,6 +91,8 @@ begin
             Funct7_out_EXE_OUT <= Funct7_out_DEC_IN;
             ALUControl_EXE_OUT <= ALUControl_DEC_IN;
             Funct3_EXE_OUT <= Funct3_DEC_IN;
+            RS1_E       <= RS1_D;
+            RS2_E       <= RS2_D;
         end if;
     end if;
 end process;
