@@ -52,7 +52,20 @@ signal WriteData_INT        : STD_LOGIC_VECTOR(31 downto 0);
 signal DataMEM_WR_EN_INT    : STD_LOGIC;
 signal DataMem_RD_IN_INT    : STD_LOGIC_VECTOR(31 downto 0);
 signal DataMem_FUNCT3_INT   : STD_LOGIC_VECTOR(2 downto 0);   -- load/store size
+--********************************************************************************************************--
+--********************************************************************************************************--
+--**********************************  HAZARD UNIT               ******************************************--
+--********************************************************************************************************--
+--********************************************************************************************************--
 
+signal  ForwardA_E_IN_INT       : STD_LOGIC_VECTOR(1 downto 0);
+signal  ForwardB_E_IN_INT       : STD_LOGIC_VECTOR(1 downto 0);
+signal  RS1_EXE_INT             : STD_LOGIC_VECTOR(4 downto 0);
+signal  RS2_EXE_INT             : STD_LOGIC_VECTOR(4 downto 0);
+signal  RD_MEM_INT              : STD_LOGIC_VECTOR(4 downto 0);
+signal  RD_WB_INT               : STD_LOGIC_VECTOR(4 downto 0);
+signal  RegWrite_MEM_INT        : STD_LOGIC;
+signal  RegWrite_WB_INT         : STD_LOGIC;
 
 begin
 
@@ -116,7 +129,7 @@ DATAPATH_UNIT: entity work.datapath_top
                     ALUSrc => ALUSrc_D,
                     ImmSrc_CONTROL => ImmSrc_D,
                     Register_Write_Enable => Register_Write_Enable_D,
-                    ---------------- TODO: JALR_SEL  Operations -----------------------
+                    ---------------- JALR_SEL  Operations -----------------------
                     JALR_SEL => JALR_SEL_D,
                 --------------- INPUT From Control Unit To EXECUTE STAGE PIPEPLINE ----------
                     Funct7_out => Funct7_out_D,
@@ -130,8 +143,44 @@ DATAPATH_UNIT: entity work.datapath_top
                     WriteData => WriteData_INT,
                     DataMEM_WR_EN => DataMEM_WR_EN_INT,
                     DataMem_FUNCT3 => DataMem_FUNCT3_INT,
-                    DataMem_RD_IN => DataMem_RD_IN_INT
+                    DataMem_RD_IN => DataMem_RD_IN_INT,
+                ------------ OUTPUTS/INPUT FOR HAZARD_UNIT ---------------------------------
+                    ForwardA_E_IN => ForwardA_E_IN_INT,
+                    ForwardB_E_IN => ForwardB_E_IN_INT,
+                    RS1_EXE => RS1_EXE_INT,
+                    RS2_EXE => RS2_EXE_INT,
+                    RD_MEM => RD_MEM_INT,
+                    RD_WB => RD_WB_INT,
+                    RegWrite_MEM => RegWrite_MEM_INT,
+                    RegWrite_WB  => RegWrite_WB_INT
+                    
                 );
+
+HAZARD_UNIT: entity work.hazard_unit_top
+                port map
+                (
+                -------------------- INPUTS -----------------------------------
+                    RS1_E => RS1_EXE_INT,
+                    RS2_E => RS2_EXE_INT,
+                    RD_M => RD_MEM_INT,
+                    RegWrite_M => RegWrite_MEM_INT,
+                    RD_WB => RD_WB_INT,
+                    RegWrite_WB => RegWrite_WB_INT,
+                -------------------- OUTPUTS ----------------------------------
+                    ForwardA_E => ForwardA_E_IN_INT,
+                    ForwardB_E => ForwardB_E_IN_INT
+                    
+                );
+
+
+
+
+
+
+
+
+
+
 
 
 

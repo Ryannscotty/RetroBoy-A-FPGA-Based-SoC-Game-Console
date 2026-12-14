@@ -32,9 +32,17 @@ port
     DataMem_RD_IN           : IN STD_LOGIC_VECTOR(31 downto 0);
     DataMEM_WR_EN           : OUT STD_LOGIC;
     DataMem_FUNCT3          : OUT STD_LOGIC_VECTOR(2 downto 0);
----------------- OUTPUTS    ---------------------------------
-    PC_OUT_FETCH            : OUT STD_LOGIC_VECTOR(31 downto 0)
-    
+---------------- OUTPUTS TO INSTRUCTION MEMORY  ---------------------------------
+    PC_OUT_FETCH            : OUT STD_LOGIC_VECTOR(31 downto 0);
+---------------- INPUTS FROM HAZARD UNIT TOP LEVEL -------------------------
+    ForwardA_E_IN           : IN STD_LOGIC_VECTOR(1 downto 0);
+    ForwardB_E_IN           : IN STD_LOGIC_VECTOR(1 downto 0);
+    RS1_EXE                 : OUT STD_LOGIC_VECTOR(4 downto 0);
+    RS2_EXE                 : OUT STD_LOGIC_VECTOR(4 downto 0);
+    RD_MEM                  : OUT STD_LOGIC_VECTOR(4 downto 0);
+    RD_WB                   : OUT STD_LOGIC_VECTOR(4 downto 0);
+    RegWrite_MEM            : OUT STD_LOGIC;
+    RegWrite_WB             : OUT STD_LOGIC
 );
 end entity datapath_top;
 
@@ -93,9 +101,10 @@ signal RD_WB_OUT_INT            :   STD_LOGIC_VECTOR(4 downto 0);
 signal PCPLUS4_WB_OUT_INT       :   STD_LOGIC_VECTOR(31 downto 0);
 signal RESULT                   :   STD_LOGIC_VECTOR(31 downto 0);
 ------------------- HAZARD UNIT PARAMS ----------------------------------------------------------
+signal SrcA_E_Hazard_OUT        :   STD_LOGIC_VECTOR(31 downto 0);
+signal SrcB_E_Hazard_OUT        :   STD_LOGIC_VECTOR(31 downto 0);
 signal RS1_E_Hazard_in          :   STD_LOGIC_VECTOR(4 downto 0);
 signal RS2_E_Hazard_in          :   STD_LOGIC_VECTOR(4 downto 0);
-
 
 
 
@@ -224,8 +233,8 @@ DECODE_PIPELINE: entity work.exe_pipeline
                         RS2_E => RS2_E_Hazard_in   
                     );
 
-
-
+RS1_EXE <= RS1_E_Hazard_in;
+RS2_EXE <= RS2_E_Hazard_in;
 ---------------------- EXECUTE/MEMORY STAGE PIPELINE ------------------------------------
 
 alu_inst: entity work.alu
@@ -241,7 +250,7 @@ alu_inst: entity work.alu
 mux2_inst: entity work.mux2
  port map(
     ALUSrc => ALUSrc_EXE_OUT_INT,
-    RD2 => RD2_EXE_OUT_INT,
+    RD2 => RD2_MUX2_IN,
     ImmExt => ImmExt_EXE_OUT_INT,
     SrcB => SRCB_EXE_OUT
 );
@@ -258,7 +267,7 @@ PCTarget_EXE_OUT <= ALUResult_EXE_OUT(31 downto 1) & '0' when JALR_SEL_EXE_OUT_I
                     else PCTarget_ADDER_OUT;
 PCSrc_EXE_OUT <= (JUMP_EXE_OUT_INT OR (ZERO AND BRANCH_EXE_OUT_INT));
  -- auipc: the ALU adds PC + imm, so ALU input A is the PC instead of rs1
-SRCA_EXE_OUT <= PC_EXE_OUT_INT when ALUControl_EXE_OUT_INT = "10011" else RD1_EXE_OUT_INT;                   
+SRCA_EXE_OUT <= PC_EXE_OUT_INT when ALUControl_EXE_OUT_INT = "10011" else SrcA_E_Hazard_OUT;                   
 
 MEM_PIPELINE: entity work.mem_pipeline 
                 port map
@@ -316,11 +325,51 @@ mux3_inst: entity work.mux3
     PCPLus4 => PCPLUS4_WB_OUT_INT,
     RESULT_OUT => RESULT
 );      
+----------------- INPUTS TO DATA MEMORY BLOCK --------
+DataMEM_WR_EN <= Memory_Write_Enable_MEM_OUT_INT;   --
+ALURes <= ALUResult_MEM_OUT_INT;                    --
+WriteData <= WriteData_MEM_OUT_INT;                 --
+DataMem_FUNCT3 <= Funct3_MEM_OUT_INT;               --
+------------------------------------------------------
+--------------------------- HAZARD UNIT PLUG-INs -----------------------------------------------
+hazard_unit_mux1_inst: entity work.hazard_unit_mux1
+ port map
+ (
+    ForwardA_E => ForwardA_E_IN,
+    RD1 => RD1_EXE_OUT_INT,
+    WB_Result => RESULT,
+    ALUResult => ALUResult_MEM_OUT_INT,
+    SRCA => SrcA_E_Hazard_OUT
+);
 
-DataMEM_WR_EN <= Memory_Write_Enable_MEM_OUT_INT;
-ALURes <= ALUResult_MEM_OUT_INT;
-WriteData <= WriteData_MEM_OUT_INT;
-DataMem_FUNCT3 <= Funct3_MEM_OUT_INT;
+
+hazard_unit_mux2_inst: entity work.hazard_unit_mux2
+ port map
+ (
+    ForwardB_E => ForwardB_E_IN,
+    RD2 => RD2_EXE_OUT_INT,
+    WB_Result => RESULT,
+    ALUResult => ALUResult_MEM_OUT_INT,
+    RD2_MUX2_IN => SrcB_E_Hazard_OUT
+);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
