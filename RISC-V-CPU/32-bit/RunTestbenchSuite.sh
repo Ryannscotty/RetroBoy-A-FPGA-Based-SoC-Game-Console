@@ -16,4 +16,6 @@ BTN_SYNC=../button-sync.vhd
 
 # ---- Build and run -----------------------------------------------------
 rm -f *.cf
-python3 TestBench/RunSimulationSuite.py 
+rm -rf Test/TestBench/build
+rm -rf Test/TestBench/Report/*.xml
+python3 Test/TestBench/RunSimulationSuite.py --junit Test/TestBench/Report/report.xml --strict 

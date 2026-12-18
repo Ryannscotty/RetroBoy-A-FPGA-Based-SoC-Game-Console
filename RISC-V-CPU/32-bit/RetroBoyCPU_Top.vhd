@@ -114,7 +114,7 @@ DATA_MEM: entity work.data_mem
                 RD => DataMem_RD_IN_INT
             );
 
-DATAPATH_UNIT: entity work.datapath_top
+DATAPATH: entity work.DataPath_Top
                 port map
                 (
                     ---------------- INPUT From INSTRUCT MEM BLOCK ---------

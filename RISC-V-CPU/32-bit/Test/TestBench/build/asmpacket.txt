@@ -1,0 +1,9 @@
+00500A13    -- 0x00: addi s4, zero, 5     s4 = 5
+00700A93    -- 0x04: addi s5, zero, 7     s5 = 7
+00000993    -- 0x08: addi s3, zero, 0     s3 = 0
+00000F93    -- 0x0C: addi t6, zero, 0     t6 = 0
+FFF00393    -- 0x10: addi t2, zero, -1    t2 = FFFFFFFF
+015A0C33    -- 0x14: add  s8, s4, s5      s8 = 5 + 7 = 0000000C
+413C0933    -- 0x18: sub  s2, s8, s3      s2 = s8 - 0
+018FECB3    -- 0x1C: or   s9, t6, s8      s9 = 0 or s8
+007C7BB3    -- 0x20: and  s7, s8, t2      s7 = s8 and FFFFFFFF

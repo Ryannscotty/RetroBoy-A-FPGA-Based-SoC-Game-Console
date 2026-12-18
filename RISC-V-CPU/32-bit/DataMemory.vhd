@@ -4,12 +4,17 @@ use ieee.std_logic_1164.all;
 use ieee.numeric_std.all;
 use ieee.std_logic_textio.all;
 use std.textio.all;
-
+use work.riscv_asm.all;
+use work.asm_packet.all;
 -- Data memory with byte and halfword access (RV32I loads and stores).
 --   FUNCT3 (instr 14:12): 000 lb/sb, 001 lh/sh, 010 lw/sw, 100 lbu, 101 lhu
 -- Accesses are assumed to be aligned (halfwords on even addresses, words on
 -- multiples of 4), which is what the compiler produces.
 entity data_mem is
+    generic
+    (
+        DATA_MEM_HEXFILE         : STRING := ""
+    );
     port
     (
         CLKIN           : IN STD_LOGIC;
@@ -33,11 +38,15 @@ architecture RTL of data_mem is
 ---------------------- GET MEMORY FROM FILE FUNCTION ---------------------------
     -- One 8-digit hex word per line. Words not in the file stay 0.
     impure function init_ram_hex(file_name : string) return RAM_TYPE is
-        file txt_file        : text open read_mode is file_name;
+        file txt_file        : text;
         variable text_line   : line;
         variable ram_content : RAM_TYPE := (others => (others => '0'));
         variable i           : integer := 0;
     begin
+        if file_name = "" then                                  -- no file: all zeros
+            return ram_content;
+        end if;
+        file_open(txt_file, file_name, read_mode);
         while not endfile(txt_file) and i <= RAM_TYPE'high loop
             readline(txt_file, text_line);
             if text_line'length > 0 then                        -- skip blank lines
@@ -45,11 +54,11 @@ architecture RTL of data_mem is
                 i := i + 1;
             end if;
         end loop;
+        file_close(txt_file);
         return ram_content;
     end function;
 --------------------------------------------------------------------------------
- 
-    signal memory : RAM_TYPE := init_ram_hex("TestBench/RAMTEST_DATA.txt");
+    signal memory : RAM_TYPE := init_ram_hex(DATA_MEM_HEXFILE);
 
     signal word_addr : INTEGER range 0 to 2**ADDR_BITS - 1;   -- which 32-bit word
     signal word      : STD_LOGIC_VECTOR(31 downto 0);         -- that word, as stored

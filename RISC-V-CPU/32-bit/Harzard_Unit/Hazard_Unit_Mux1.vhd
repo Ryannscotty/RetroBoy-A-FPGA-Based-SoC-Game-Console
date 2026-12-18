@@ -42,6 +42,8 @@ begin
                 SRCA <= WB_Result;
             when "10" =>
                 SRCA <= ALUResult;
+            when others =>                      -- "11" (unused): no forwarding
+                SRCA <= RD1;
         end case;
     end process;
 

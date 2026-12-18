@@ -5,7 +5,7 @@ use ieee.numeric_std.all;
 
 
 
-entity datapath_top is 
+entity DataPath_Top is 
 port
 (
 ----------------- INPUT ---------------------------------
@@ -44,10 +44,10 @@ port
     RegWrite_MEM            : OUT STD_LOGIC;
     RegWrite_WB             : OUT STD_LOGIC
 );
-end entity datapath_top;
+end entity DataPath_Top;
 
 
-architecture rtl of datapath_top is
+architecture rtl of DataPath_Top is
 
 signal nRST     : STD_LOGIC;    
 ------------------ Register file Params -----------------------
@@ -250,7 +250,7 @@ alu_inst: entity work.alu
 mux2_inst: entity work.mux2
  port map(
     ALUSrc => ALUSrc_EXE_OUT_INT,
-    RD2 => RD2_MUX2_IN,
+    RD2 => SrcB_E_Hazard_OUT,
     ImmExt => ImmExt_EXE_OUT_INT,
     SrcB => SRCB_EXE_OUT
 );
@@ -330,6 +330,12 @@ DataMEM_WR_EN <= Memory_Write_Enable_MEM_OUT_INT;   --
 ALURes <= ALUResult_MEM_OUT_INT;                    --
 WriteData <= WriteData_MEM_OUT_INT;                 --
 DataMem_FUNCT3 <= Funct3_MEM_OUT_INT;               --
+------------------------------------------------------
+----------------- OUTPUTS TO HAZARD UNIT (MEM / WB stages) --------
+RD_MEM       <= RD_MEM_OUT_INT;
+RegWrite_MEM <= Register_Write_Enable_MEM_OUT_INT;
+RD_WB        <= RD_WB_OUT_INT;
+RegWrite_WB  <= RegWrite_WB_OUT_INT;
 ------------------------------------------------------
 --------------------------- HAZARD UNIT PLUG-INs -----------------------------------------------
 hazard_unit_mux1_inst: entity work.hazard_unit_mux1

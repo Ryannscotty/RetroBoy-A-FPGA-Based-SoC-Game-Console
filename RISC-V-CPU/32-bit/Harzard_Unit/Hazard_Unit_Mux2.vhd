@@ -40,6 +40,8 @@ begin
                 RD2_MUX2_IN <= WB_Result;
             when "10" =>
                 RD2_MUX2_IN <= ALUResult;
+            when others =>                      -- "11" (unused): no forwarding
+                RD2_MUX2_IN <= RD2;
         end case;
     end process;
 
