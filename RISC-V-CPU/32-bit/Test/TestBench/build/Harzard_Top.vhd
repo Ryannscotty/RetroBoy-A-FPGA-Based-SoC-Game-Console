@@ -7,15 +7,22 @@ entity hazard_unit_top is
 port
 (
 -------------------- INPUTS -----------------------------------
+    ResultSrcE      : IN STD_LOGIC;
+    RS1_D           : IN STD_LOGIC_VECTOR(4 downto 0);
+    RS2_D           : IN STD_LOGIC_VECTOR(4 downto 0);
     RS1_E           : IN STD_LOGIC_VECTOR(4 downto 0);
     RS2_E           : IN STD_LOGIC_VECTOR(4 downto 0);
+    RD_E            : IN STD_LOGIC_VECTOR(4 downto 0);
     RD_M            : IN STD_LOGIC_VECTOR(4 downto 0);
     RegWrite_M      : IN STD_LOGIC;
     RD_WB           : IN STD_LOGIC_VECTOR(4 downto 0);
     RegWrite_WB     : IN STD_LOGIC;
 -------------------- OUTPUTS ----------------------------------
     ForwardA_E      : OUT STD_LOGIC_VECTOR(1 downto 0);
-    ForwardB_E      : OUT STD_LOGIC_VECTOR(1 downto 0)
+    ForwardB_E      : OUT STD_LOGIC_VECTOR(1 downto 0);
+    STALL_F_OUT     : OUT STD_LOGIC;
+    STALL_D_OUT     : OUT STD_LOGIC;
+    FLUSH_E_OUT     : OUT STD_LOGIC
 );
 end entity hazard_unit_top;
 
@@ -24,10 +31,11 @@ end entity hazard_unit_top;
 
 architecture rtl of hazard_unit_top is
 
+signal lwStall  : STD_LOGIC;
 
 begin
 
-
+------------------------ FORWARDING CONTROL --------------------------------------
 process(RS1_E,RS2_E,RD_M,RegWrite_M,RD_WB,RegWrite_WB)
 begin
 
@@ -49,13 +57,22 @@ begin
 
 end process;
 
+----------------------- STALL CONTROL ---------------------------------------------
+
+lwStall <= '1' when ResultSrcE = '1' AND ((RS1_D = RD_E) OR (RS2_D = RD_E)) else '0';
+
+
+STALL_F_OUT <= lwStall;
+
+STALL_D_OUT <= lwStall;
+
+FLUSH_E_OUT <= lwStall;
+
+
 
 
 
 
 
 end architecture rtl;
-
-
-
 

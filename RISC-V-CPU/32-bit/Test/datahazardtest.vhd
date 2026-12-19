@@ -23,6 +23,7 @@ end entity datahazardtest;
 
 
 architecture rtl of datahazardtest is 
+
 --********************************************************************************************************--
 --********************************************************************************************************--
 --**********************************  DATAPATH CONTROLLER UNITS ******************************************--
@@ -68,12 +69,23 @@ signal DataMem_FUNCT3_INT   : STD_LOGIC_VECTOR(2 downto 0);   -- load/store size
 
 signal  ForwardA_E_IN_INT       : STD_LOGIC_VECTOR(1 downto 0);
 signal  ForwardB_E_IN_INT       : STD_LOGIC_VECTOR(1 downto 0);
+signal  ResultSrc_E_OUT         : STD_LOGIC_VECTOR(1 downto 0);
 signal  RS1_EXE_INT             : STD_LOGIC_VECTOR(4 downto 0);
 signal  RS2_EXE_INT             : STD_LOGIC_VECTOR(4 downto 0);
 signal  RD_MEM_INT              : STD_LOGIC_VECTOR(4 downto 0);
 signal  RD_WB_INT               : STD_LOGIC_VECTOR(4 downto 0);
+signal  RS1_D_OUT_INT           : STD_LOGIC_VECTOR(4 downto 0);
+signal  RS2_D_OUT_INT           : STD_LOGIC_VECTOR(4 downto 0);
+signal  RD_E_OUT_INT            : STD_LOGIC_VECTOR(4 downto 0);
 signal  RegWrite_MEM_INT        : STD_LOGIC;
 signal  RegWrite_WB_INT         : STD_LOGIC;
+signal  STALL_F_OUT_INT         : STD_LOGIC;
+signal  STALL_D_OUT_INT         : STD_LOGIC;
+signal  FLUSH_E_OUT_INT         : STD_LOGIC;
+
+
+
+
 
 begin
 
@@ -130,6 +142,7 @@ DATA_MEM: entity work.data_mem
                 RD => DataMem_RD_IN_INT
             );
 
+
 DATAPATH: entity work.DataPath_Top
                 port map
                 (
@@ -163,33 +176,44 @@ DATAPATH: entity work.DataPath_Top
                 ------------ OUTPUTS/INPUT FOR HAZARD_UNIT ---------------------------------
                     ForwardA_E_IN => ForwardA_E_IN_INT,
                     ForwardB_E_IN => ForwardB_E_IN_INT,
+                    ResultSrc_E => ResultSrc_E_OUT,
                     RS1_EXE => RS1_EXE_INT,
                     RS2_EXE => RS2_EXE_INT,
                     RD_MEM => RD_MEM_INT,
                     RD_WB => RD_WB_INT,
+                    RS1_D_OUT => RS1_D_OUT_INT,
+                    RS2_D_OUT => RS2_D_OUT_INT,
                     RegWrite_MEM => RegWrite_MEM_INT,
-                    RegWrite_WB  => RegWrite_WB_INT
+                    RegWrite_WB  => RegWrite_WB_INT,
+                    RD_E_OUT => RD_E_OUT_INT,   
+                    STALLF => STALL_F_OUT_INT,
+                    STALLD => STALL_D_OUT_INT,
+                    FLUSHE => FLUSH_E_OUT_INT
                     
                 );
-
-WriteBack_OUT <= WriteData_INT;
 
 HAZARD_UNIT: entity work.hazard_unit_top
                 port map
                 (
                 -------------------- INPUTS -----------------------------------
+                    ResultSrcE => ResultSrc_E_OUT(0),
+                    RS1_D => RS1_D_OUT_INT,
+                    RS2_D => RS2_D_OUT_INT,
                     RS1_E => RS1_EXE_INT,
                     RS2_E => RS2_EXE_INT,
+                    RD_E => RD_E_OUT_INT,
                     RD_M => RD_MEM_INT,
                     RegWrite_M => RegWrite_MEM_INT,
                     RD_WB => RD_WB_INT,
                     RegWrite_WB => RegWrite_WB_INT,
                 -------------------- OUTPUTS ----------------------------------
                     ForwardA_E => ForwardA_E_IN_INT,
-                    ForwardB_E => ForwardB_E_IN_INT
+                    ForwardB_E => ForwardB_E_IN_INT,
+                    STALL_F_OUT => STALL_F_OUT_INT,
+                    STALL_D_OUT => STALL_D_OUT_INT,
+                    FLUSH_E_OUT => FLUSH_E_OUT_INT
                     
                 );
-
 
 
 
@@ -203,4 +227,3 @@ HAZARD_UNIT: entity work.hazard_unit_top
 
 
 end architecture rtl;
-

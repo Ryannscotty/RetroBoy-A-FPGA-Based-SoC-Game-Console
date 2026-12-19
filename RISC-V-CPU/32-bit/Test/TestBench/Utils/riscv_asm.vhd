@@ -75,14 +75,15 @@ constant t5 : STD_LOGIC_VECTOR(4 downto 0) := x30;
 constant t6 : STD_LOGIC_VECTOR(4 downto 0) := x31;
 
 ------------------- PROCEDURES & FUNCTIONS --------------------------------
-function RTYPE(
-                        funct7  : STD_LOGIC_VECTOR(6 downto 0);
-                        rs2     : STD_LOGIC_VECTOR(4 downto 0);
-                        rs1     : STD_LOGIC_VECTOR(4 downto 0);
-                        funct3  : STD_LOGIC_VECTOR(2 downto 0);
-                        rd      : STD_LOGIC_VECTOR(4 downto 0);
-                        opcode  : STD_LOGIC_VECTOR(6 downto 0)
-                    ) return STD_LOGIC_VECTOR;
+function RTYPE
+(
+    funct7  : STD_LOGIC_VECTOR(6 downto 0);
+    rs2     : STD_LOGIC_VECTOR(4 downto 0);
+    rs1     : STD_LOGIC_VECTOR(4 downto 0);
+    funct3  : STD_LOGIC_VECTOR(2 downto 0);
+    rd      : STD_LOGIC_VECTOR(4 downto 0);
+    opcode  : STD_LOGIC_VECTOR(6 downto 0)
+) return STD_LOGIC_VECTOR;
 
 
 function ADD_i(rd  : STD_LOGIC_VECTOR(4 downto 0); rs1 : STD_LOGIC_VECTOR(4 downto 0); rs2 : STD_LOGIC_VECTOR(4 downto 0))
@@ -96,6 +97,21 @@ return STD_LOGIC_VECTOR;
 
 function AND_i(rd  : STD_LOGIC_VECTOR(4 downto 0); rs1 : STD_LOGIC_VECTOR(4 downto 0); rs2 : STD_LOGIC_VECTOR(4 downto 0))
 return STD_LOGIC_VECTOR;
+
+------------------------------ I-TYPE ISA -----------------------------------------------
+function ITYPE
+(
+    Imm     : STD_LOGIC_VECTOR(31 downto 0);
+    rs1     : STD_LOGIC_VECTOR(4 downto 0);
+    funct3  : STD_LOGIC_VECTOR(2 downto 0);
+    rd      : STD_LOGIC_VECTOR(4 downto 0);
+    opcode  : STD_LOGIC_VECTOR(6 downto 0)
+) return STD_LOGIC_VECTOR;
+
+function lw(rd : STD_LOGIC_VECTOR(4 downto 0); rs1 : STD_LOGIC_VECTOR(4 downto 0); imm : STD_LOGIC_VECTOR(31 downto 0))
+return STD_LOGIC_VECTOR;
+
+
 
 
 
@@ -141,13 +157,26 @@ begin
     return RTYPE("0000000",rs2,rs1,"111",rd,"0110011");
 end function;
 
+-------------------------------- ITYPE ----------------------------------------------------------------------------
+
+function ITYPE
+(
+    Imm     : STD_LOGIC_VECTOR(31 downto 0);
+    rs1     : STD_LOGIC_VECTOR(4 downto 0);
+    funct3  : STD_LOGIC_VECTOR(2 downto 0);
+    rd      : STD_LOGIC_VECTOR(4 downto 0);
+    opcode  : STD_LOGIC_VECTOR(6 downto 0)
+) return STD_LOGIC_VECTOR is 
+begin 
+    return Imm(11 downto 0) & rs1 & funct3 & rd & opcode;
+end function;    
 
 
-
-
-
-
-
+function lw(rd : STD_LOGIC_VECTOR(4 downto 0); rs1 : STD_LOGIC_VECTOR(4 downto 0); imm : STD_LOGIC_VECTOR(31 downto 0))
+return STD_LOGIC_VECTOR is 
+begin 
+    return ITYPE(imm,rs1,"010",rd,"0000011");
+end function;
 
 
 

@@ -1,7 +1,7 @@
 library ieee;
 use ieee.std_logic_1164.all;
 use work.riscv_asm.all;     -- register names: s2, s7, s8, s9
-
+use work.print_pkg.all;
 
 entity datahazardtest_tb is
 end entity datahazardtest_tb;
@@ -66,7 +66,7 @@ begin
 -- Once a cycle, look at the instruction in the Memory stage: its ALU result
 -- is the s8 it used. Also note which forward the instruction in Execute gets
 -- for s8; one cycle later that instruction is the one in Memory.
-forwardingTest: process
+Test: process
     alias RD_M     is << signal .datahazardtest_tb.dut.RD_MEM_INT        : STD_LOGIC_VECTOR(4 downto 0) >>;
     alias RESULT_M is << signal .datahazardtest_tb.dut.ALURes_INT        : STD_LOGIC_VECTOR(31 downto 0) >>;
     alias RS1_E    is << signal .datahazardtest_tb.dut.RS1_EXE_INT       : STD_LOGIC_VECTOR(4 downto 0) >>;
@@ -76,19 +76,24 @@ forwardingTest: process
     variable fwd    : STD_LOGIC_VECTOR(1 downto 0) := "00";
     variable seen   : natural := 0;     -- how many of the 4 instructions reached Memory
     variable errors : natural := 0;
-begin
-    for cycle in 1 to 20 loop
+
+------------------------ FORWARDING TEST PROCEDURE ------------------------------------
+    PROCEDURE forwardtest(RD_M  : STD_LOGIC_VECTOR; RESULT_M : STD_LOGIC_VECTOR; RS1_E : STD_LOGIC_VECTOR;
+                          RS2_E : STD_LOGIC_VECTOR; FWD_A : STD_LOGIC_VECTOR; FWD_B : STD_LOGIC_VECTOR
+                          ) is 
+    begin 
+        for cycle in 1 to 20 loop
         wait until falling_edge(INT_CLK);
 
         -- the instruction in Memory, and the s8 it used
         if RD_M = s8 then
-            report "add s8, s4, s5   s8 = " & to_hstring(RESULT_M);
+            print("add s8, s4, s5   s8 = " & to_hstring(RESULT_M));
         elsif RD_M = s2 then
-            report "sub s2, s8, s3   s8 = " & to_hstring(RESULT_M) & "   ForwardA = " & to_string(fwd);
+            print("sub s2, s8, s3   s8 = " & to_hstring(RESULT_M) & "   ForwardA = " & to_string(fwd));
         elsif RD_M = s9 then
-            report "or  s9, t6, s8   s8 = " & to_hstring(RESULT_M) & "   ForwardB = " & to_string(fwd);
+            print("or  s9, t6, s8   s8 = " & to_hstring(RESULT_M) & "   ForwardB = " & to_string(fwd));
         elsif RD_M = s7 then
-            report "and s7, s8, t2   s8 = " & to_hstring(RESULT_M) & "   ForwardA = " & to_string(fwd);
+            print("and s7, s8, t2   s8 = " & to_hstring(RESULT_M) & "   ForwardA = " & to_string(fwd));
         end if;
 
         if RD_M = s8 or RD_M = s2 or RD_M = s9 or RD_M = s7 then
@@ -112,11 +117,25 @@ begin
         errors := errors + 1;
     end if;
     if errors = 0 then
-        report "PASS: s8 kept its value through all 4 instructions";
+        print("PASS: s8 kept its value through all 4 instructions");
     else
         report "FAIL: " & integer'image(errors) & " error(s)" severity error;
     end if;
+    end PROCEDURE;
+--------------------------- STALLS TEST PROCEDURE ------------------------------------------
+
+
+
+begin
+----------------------------------------------------------------------------------------
+    print(" starting forwarding test ......");
+
+    forwardtest(RD_M,RESULT_M,RS1_E,RS2_E,FWD_A,FWD_B);
+
     std.env.stop;
 end process;
+--------------------------------------------------------------------------------------------
+
+
 
 end architecture rtl;

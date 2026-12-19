@@ -34,13 +34,20 @@ port
     DataMem_FUNCT3          : OUT STD_LOGIC_VECTOR(2 downto 0);
 ---------------- OUTPUTS TO INSTRUCTION MEMORY  ---------------------------------
     PC_OUT_FETCH            : OUT STD_LOGIC_VECTOR(31 downto 0);
----------------- INPUTS FROM HAZARD UNIT TOP LEVEL -------------------------
+---------------- INPUTS/OUTPUTS FROM HAZARD UNIT TOP LEVEL -------------------------
+    STALLF                  : IN STD_LOGIC;
+    STALLD                  : IN STD_LOGIC;
+    FLUSHE                  : IN STD_LOGIC;
     ForwardA_E_IN           : IN STD_LOGIC_VECTOR(1 downto 0);
     ForwardB_E_IN           : IN STD_LOGIC_VECTOR(1 downto 0);
+    ResultSrc_E             : OUT STD_LOGIC_VECTOR(1 downto 0);
     RS1_EXE                 : OUT STD_LOGIC_VECTOR(4 downto 0);
     RS2_EXE                 : OUT STD_LOGIC_VECTOR(4 downto 0);
     RD_MEM                  : OUT STD_LOGIC_VECTOR(4 downto 0);
     RD_WB                   : OUT STD_LOGIC_VECTOR(4 downto 0);
+    RS1_D_OUT               : OUT STD_LOGIC_VECTOR(4 downto 0);
+    RS2_D_OUT               : OUT STD_LOGIC_VECTOR(4 downto 0);
+    RD_E_OUT                : OUT STD_LOGIC_VECTOR(4 downto 0);
     RegWrite_MEM            : OUT STD_LOGIC;
     RegWrite_WB             : OUT STD_LOGIC
 );
@@ -121,6 +128,7 @@ PROG_COUNTER: entity work.program_counter
                 port map
                 (
                     CLKIN => CLK,
+                    EN => STALLF,
                     RST => RESET,
                     PC_NEXT => PC_NEXT_FETCH, -- input from mux1 
                     PC => PC_OUT_FETCH_i -- output to instruction memory 
@@ -148,6 +156,7 @@ FETCH_PIPELINE: entity work.dec_pipeline
                     port map 
                     (
                         CLKIN => CLK,
+                        EN  => STALLD,
                         CLR => RESET,
                         INSTRUCTION_MEM_IN => INSTRUC_MEM_IN,
                         PC_IN => PC_OUT_FETCH_i,
@@ -187,7 +196,8 @@ DECODE_PIPELINE: entity work.exe_pipeline
                     port map
                     (
                         CLK => CLK,
-                        CLR => RESET,
+                        CLR => FLUSHE,
+
 ----------- INPUTS FROM CONTROL UNIT DECODE STAGE PIPELINE ----------
                         ResultSrc_DEC_IN => ResultSrc,                 
                         Memory_Write_Enable_DEC_IN => Memory_Write_Enable,       
@@ -232,9 +242,12 @@ DECODE_PIPELINE: entity work.exe_pipeline
                         RS1_E => RS1_E_Hazard_in,
                         RS2_E => RS2_E_Hazard_in   
                     );
-
+RS1_D_OUT   <= INSTR_MEM_OUT_D_INTERNAL(19 downto 15);
+ResultSrc_E <= ResultSrc_EXE_OUT_INT;
+RS2_D_OUT   <= INSTR_MEM_OUT_D_INTERNAL(24 downto 20);
 RS1_EXE <= RS1_E_Hazard_in;
 RS2_EXE <= RS2_E_Hazard_in;
+RD_E_OUT <= RD_EXE_OUT_INT;
 ---------------------- EXECUTE/MEMORY STAGE PIPELINE ------------------------------------
 
 alu_inst: entity work.alu
