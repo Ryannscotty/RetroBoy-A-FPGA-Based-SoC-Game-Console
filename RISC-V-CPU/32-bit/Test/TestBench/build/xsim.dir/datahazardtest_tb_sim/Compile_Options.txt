@@ -1,1 +1,0 @@
--L "machxo2" "datahazardtest_tb" -s "datahazardtest_tb_sim" 
