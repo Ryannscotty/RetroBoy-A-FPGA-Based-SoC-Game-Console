@@ -1,0 +1,39 @@
+#-----------------------------------------------------------
+# xsim v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Sat Dec 19 11:01:14 2026
+# Process ID         : 627401
+# Current directory  : /home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/build
+# Command line       : xsim -mode tcl -source {xsim.dir/datahazardtest_tb_sim/xsim_script.tcl}
+# Log file           : /home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/build/xsim.log
+# Journal file       : /home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/build/xsim.jou
+# Running On         : rscottubuntu-5440
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-1345U
+# CPU Frequency      : 3800.000 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 12
+# Host memory        : 16439 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 18586 MB
+# Available Virtual  : 8301 MB
+#-----------------------------------------------------------
+source xsim.dir/datahazardtest_tb_sim/xsim_script.tcl
+# xsim {datahazardtest_tb_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+ starting forwarding test ......
+add s8, s4, s5   s8 = 0000000C
+sub s2, s8, s3   s8 = 0000000C   ForwardA = 10
+or  s9, t6, s8   s8 = 0000000C   ForwardB = 01
+and s7, s8, t2   s8 = 0000000C   ForwardA = 00
+PASS: s8 kept its value through all 4 instructions
+free(): invalid pointer
+FATAL_ERROR: Vivado Simulator kernel has discovered an exceptional condition from which it cannot recover. Process will terminate. For technical support on this issue, please open a WebCase with this project attached at http://www.xilinx.com/support.
+Time: 4 us  Iteration: 1  Process: /datahazardtest_tb/Test
+  File: /home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/build/datahazardtest_tb.vhd
+exit
+INFO: [Common 17-206] Exiting xsim at Sat Dec 19 11:01:16 2026...

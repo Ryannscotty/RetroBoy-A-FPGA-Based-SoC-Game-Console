@@ -71,7 +71,7 @@ TESTBENCH_FILES = [
 
 testbench_dir = Path(__file__).resolve().parent
 utils_dir = testbench_dir / "Utils"
-build_dir = testbench_dir / "build"         # the temporary folder: emptied every run
+build_dir = testbench_dir / "sim_test"         # the temporary folder: emptied every run
 osch_mock_file = utils_dir / "osch_mock.vhd"
 print_pkg_file = utils_dir / "print_pkg.vhd"
 
