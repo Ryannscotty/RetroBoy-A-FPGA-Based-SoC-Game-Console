@@ -80,8 +80,8 @@ signal  STALL_F_OUT_INT         : STD_LOGIC;
 signal  STALL_D_OUT_INT         : STD_LOGIC;
 signal  FLUSH_E_OUT_INT         : STD_LOGIC;
 signal  FLUSH_D_OUT_INT         : STD_LOGIC;
-
-
+signal  Fetchaddress_INT        : STD_LOGIC_VECTOR(31 downto 0);
+signal  FetchEnable_INT         : STD_LOGIC;
 
 
 
@@ -120,7 +120,9 @@ INSTR_MEM: entity work.instr_mem
             port map
             (
             ---------------- INPUT --------------------------
-                PC => PC_FETCH,
+                CLK => CLK,
+                FETCHADDR_IN => Fetchaddress_INT,
+                FETCH_EN => FetchEnable_INT,
             ---------------- OUTPUT -------------------------
                 INSTRUCTIONS => INSTRUC_MEM_RD
             );
@@ -165,8 +167,9 @@ DATAPATH: entity work.DataPath_Top
                     ALUControl => ALUControl_D,
                 ------------ OUTPUTS To Control Unit -------------------------
                     INSTRUC_MEM_DECODE => INSTRUC_MEM_DECODE_OUT,
-                ------------ OUTPUTS To Instruction memory BLOCK -------------------
-                    PC_OUT_FETCH => PC_FETCH,
+                ------------ OUTPUTS/INPUTS To Instruction memory BLOCK -------------------
+                    Fetchaddress_OUT => Fetchaddress_INT,
+                    FetchEnable_OUT  => FetchEnable_INT,
                 ------------ OUTPUT/INPUT from memory pipeline to data memory block -----------
                     ALURes => ALURes_INT,
                     WriteData => WriteData_INT,

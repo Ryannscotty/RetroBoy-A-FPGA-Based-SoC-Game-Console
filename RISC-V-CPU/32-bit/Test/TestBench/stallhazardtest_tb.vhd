@@ -133,6 +133,8 @@ variable errors : natural := 0;
         print("PASS: s7 kept its value through all 4 instructions");
     else
         print("FAIL: " & integer'image(errors) & " error(s)");
+        -- severity error makes the simulator print "Error:", so RunSimulationSuite.py marks the test as failed
+        report "load-use stall test failed with " & integer'image(errors) & " error(s)" severity error;
     end if;
     end PROCEDURE;
 begin

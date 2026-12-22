@@ -117,6 +117,8 @@ begin
         print("PASS: both stores wrote the forwarded value");
     else
         print("FAIL: " & integer'image(errors) & " error(s)");
+        -- severity error makes the simulator print "Error:", so RunSimulationSuite.py marks the test as failed
+        report "store forwarding test failed with " & integer'image(errors) & " error(s)" severity error;
     end if;
     std.env.stop;
 

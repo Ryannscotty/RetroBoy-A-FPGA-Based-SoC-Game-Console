@@ -15,14 +15,16 @@ generic
 );
 port
 (
-    PC           : IN  STD_LOGIC_VECTOR(31 downto 0);
+    CLK          : IN   STD_LOGIC;
+    FETCH_EN     : IN   STD_LOGIC;
+    FETCHADDR_IN : IN  STD_LOGIC_VECTOR(31 downto 0);
     INSTRUCTIONS : OUT STD_LOGIC_VECTOR(31 downto 0)
 );
 end entity instr_mem;
  
 architecture RTL of instr_mem is
  
-    constant ADDR_BITS : integer := BITS;                          -- 2**6 = 64 words
+    constant ADDR_BITS : integer := BITS;                          
     type RAM_TYPE is array (0 to 2**ADDR_BITS - 1) of STD_LOGIC_VECTOR(31 downto 0);
 ---------------------- GET MEMORY FROM FILE FUNCTION ---------------------------
     -- One 8-digit hex word per line. Words not in the file stay 0.
@@ -71,9 +73,14 @@ begin
 --B_TYPE <= (19 downto 0 => instructions(31)) & instructions(7) & instructions(30 downto 25) & instructions(11 downto 8) & '0';
 --J_TYPE <= (11 downto 0 => instructions(31)) & instructions(19 downto 12) & instructions(20) & instructions(30 downto 21) & '0';
 
- 
-INSTRUCTIONS <= memory(TO_INTEGER(UNSIGNED(PC(ADDR_BITS + 1 downto 2))));
-
+    process(CLK)
+    begin 
+        if rising_edge(CLK) then 
+            if (FETCH_EN = '1') then 
+                INSTRUCTIONS <= memory(TO_INTEGER(UNSIGNED(FETCHADDR_IN(ADDR_BITS + 1 downto 2))));
+            end if;
+        end if;
+    end process;
 
 
 end architecture RTL;

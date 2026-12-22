@@ -31,8 +31,9 @@ port
     DataMem_RD_IN           : IN STD_LOGIC_VECTOR(31 downto 0);
     DataMEM_WR_EN           : OUT STD_LOGIC;
     DataMem_FUNCT3          : OUT STD_LOGIC_VECTOR(2 downto 0);
----------------- OUTPUTS TO INSTRUCTION MEMORY  ---------------------------------
-    PC_OUT_FETCH            : OUT STD_LOGIC_VECTOR(31 downto 0);
+---------------- OUTPUTS/INPUTS TO INSTRUCTION MEMORY  ---------------------------------
+    Fetchaddress_OUT        : OUT STD_LOGIC_VECTOR(31 downto 0);
+    FetchEnable_OUT         : OUT STD_LOGIC;
 ---------------- INPUTS/OUTPUTS FROM HAZARD UNIT TOP LEVEL -------------------------
     STALLF                  : IN STD_LOGIC;
     STALLD                  : IN STD_LOGIC;
@@ -113,9 +114,9 @@ signal SrcA_E_Hazard_OUT        :   STD_LOGIC_VECTOR(31 downto 0);
 signal SrcB_E_Hazard_OUT        :   STD_LOGIC_VECTOR(31 downto 0);
 signal RS1_E_Hazard_in          :   STD_LOGIC_VECTOR(4 downto 0);
 signal RS2_E_Hazard_in          :   STD_LOGIC_VECTOR(4 downto 0);
-
-
-
+-------------------- INSTRUCTION MEMORY ----------------------------------------------------------
+signal Fetchaddress             : STD_LOGIC_VECTOR(31 downto 0);
+signal FetchEnable              : STD_LOGIC;
 
 begin
 
@@ -125,6 +126,13 @@ nRST <= NOT RESET;
 
 
 ---------------------- FETCH/DECODE STAGE PIPEPINE -------------------------------------------------
+
+Fetchaddress <= (others => '0') when RESET = '1' else PC_NEXT_FETCH;
+FetchEnable <= '1' when STALLF = '0' else '0';
+
+Fetchaddress_OUT <= Fetchaddress;
+FetchEnable_OUT <= FetchEnable;
+
 PROG_COUNTER: entity work.program_counter
                 port map
                 (
@@ -132,10 +140,9 @@ PROG_COUNTER: entity work.program_counter
                     STALLF => STALLF,
                     RST => RESET,
                     PC_NEXT => PC_NEXT_FETCH, -- input from mux1 
-                    PC => PC_OUT_FETCH_i -- output to instruction memory 
+                    PC => PC_OUT_FETCH_i  
                 );
 
-PC_OUT_FETCH <= PC_OUT_FETCH_i;
 
 MULTIPLEXER_1: entity work.mux1
                 port map
