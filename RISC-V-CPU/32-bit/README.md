@@ -10,7 +10,7 @@
 
 **The Memory Mapped IO Unit**
 <p align="center">
-  <img src="../../Docs/MMIO_Interface.png" width="800" alt="MMIO">
+  <img src="../../Docs/MMIO_Interface.png" width="1000" alt="MMIO">
 </p>
 
 ## Features
