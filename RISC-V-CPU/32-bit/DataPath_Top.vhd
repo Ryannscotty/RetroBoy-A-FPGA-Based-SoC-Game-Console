@@ -38,6 +38,7 @@ port
     STALLF                  : IN STD_LOGIC;
     STALLD                  : IN STD_LOGIC;
     FLUSHE                  : IN STD_LOGIC;
+    FLUSHD                  : IN STD_LOGIC;
     ForwardA_E_IN           : IN STD_LOGIC_VECTOR(1 downto 0);
     ForwardB_E_IN           : IN STD_LOGIC_VECTOR(1 downto 0);
     ResultSrc_E             : OUT STD_LOGIC_VECTOR(1 downto 0);
@@ -48,6 +49,7 @@ port
     RS1_D_OUT               : OUT STD_LOGIC_VECTOR(4 downto 0);
     RS2_D_OUT               : OUT STD_LOGIC_VECTOR(4 downto 0);
     RD_E_OUT                : OUT STD_LOGIC_VECTOR(4 downto 0);
+    PCSRC                   : OUT STD_LOGIC;
     RegWrite_MEM            : OUT STD_LOGIC;
     RegWrite_WB             : OUT STD_LOGIC
 );
@@ -144,6 +146,9 @@ MULTIPLEXER_1: entity work.mux1
                     PCPlus4 => PC_PLUS_4_OUT, -- incoming from fetch pipeline stage 
                     PCNext => PC_NEXT_FETCH -- output to program counter block 
                 );
+
+PCSRC <= PCSrc_EXE_OUT;
+
 PROG_COUNTER_PLUS_4: entity work.adder1
                     port map 
                     (
@@ -157,7 +162,7 @@ FETCH_PIPELINE: entity work.dec_pipeline
                     (
                         CLKIN => CLK,
                         EN  => STALLD,
-                        CLR => RESET,
+                        CLR => FLUSHD,
                         INSTRUCTION_MEM_IN => INSTRUC_MEM_IN,
                         PC_IN => PC_OUT_FETCH_i,
                         PCPLUS4_IN => PC_PLUS_4_OUT, 
@@ -292,7 +297,7 @@ MEM_PIPELINE: entity work.mem_pipeline
                     ResultSrc_EXE_IN => ResultSrc_EXE_OUT_INT,
                     Memory_Write_Enable_EXE_IN => Memory_Write_Enable_EXE_OUT_INT,
                     ALUResult_EXE_IN => ALUResult_EXE_OUT,
-                    WriteData_MEM_IN => RD2_EXE_OUT_INT,
+                    WriteData_MEM_IN => SrcB_E_Hazard_OUT,
                     RD_EXE_OUT_IN   => RD_EXE_OUT_INT,
                     PCPLUS4_OUT_D_IN => PCPlus4_OUT_EXE_INT,
                     Funct3_EXE_IN => Funct3_EXE_OUT_INT,

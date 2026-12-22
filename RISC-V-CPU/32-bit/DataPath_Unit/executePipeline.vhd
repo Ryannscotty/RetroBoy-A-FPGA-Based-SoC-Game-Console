@@ -7,7 +7,7 @@ entity exe_pipeline is
 port
 (
     CLK                              : IN STD_LOGIC;
-    CLR                              : IN STD_LOGIC := '0';  -- '1' loads a bubble: RESET now, (RESET or FlushE) with a hazard unit
+    CLR                              : IN STD_LOGIC;  -- '1' loads a bubble: RESET now, (RESET or FlushE) with a hazard unit
 ----------- INPUTS FROM CONTROL UNIT DECODE STAGE PIPELINE ----------
     ResultSrc_DEC_IN                 : IN STD_LOGIC_VECTOR(1 downto 0);
     Memory_Write_Enable_DEC_IN       : IN STD_LOGIC;
@@ -69,11 +69,24 @@ begin
 
     if rising_edge(CLK) then
         if CLR = '1' then
-            -- bubble: only the signals that change state need clearing
-            Register_Write_Enable_EXE_OUT <= '0';
+            RD1_EXE_OUT <= (others => '0');
+            RD2_EXE_OUT <= (others => '0');
+            PC_EXE_OUT <= (others => '0');
+            RD_EXE_OUT <= (others => '0');
+            ImmExt_EXE_OUT <= (others => '0');
+            PCPlus4_EXE_OUT <= (others => '0');
+            ResultSrc_EXE_OUT <= (others => '0');
             Memory_Write_Enable_EXE_OUT <= '0';
             JUMP_EXE_OUT <= '0';
             BRANCH_EXE_OUT <= '0';
+            ALUSrc_EXE_OUT <= '0';
+            Register_Write_Enable_EXE_OUT <= '0';
+            JALR_SEL_EXE_OUT <= '0';
+            Funct7_out_EXE_OUT <= '0';
+            ALUControl_EXE_OUT <= (others => '0');
+            Funct3_EXE_OUT <= (others => '0');
+            RS1_E       <= (others => '0');
+            RS2_E       <= (others => '0');
         else
             RD1_EXE_OUT <= RD1_IN;
             RD2_EXE_OUT <= RD2_IN;

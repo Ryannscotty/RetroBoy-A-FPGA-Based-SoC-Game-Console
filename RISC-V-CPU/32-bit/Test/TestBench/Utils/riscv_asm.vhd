@@ -108,7 +108,7 @@ function ITYPE
     opcode  : STD_LOGIC_VECTOR(6 downto 0)
 ) return STD_LOGIC_VECTOR;
 
-function lw(rd : STD_LOGIC_VECTOR(4 downto 0); rs1 : STD_LOGIC_VECTOR(4 downto 0); imm : STD_LOGIC_VECTOR(31 downto 0))
+function lw(rd : STD_LOGIC_VECTOR(4 downto 0); imm : STD_LOGIC_VECTOR(31 downto 0); rs1 : STD_LOGIC_VECTOR(4 downto 0))
 return STD_LOGIC_VECTOR;
 
 
@@ -172,7 +172,7 @@ begin
 end function;    
 
 
-function lw(rd : STD_LOGIC_VECTOR(4 downto 0); rs1 : STD_LOGIC_VECTOR(4 downto 0); imm : STD_LOGIC_VECTOR(31 downto 0))
+function lw(rd : STD_LOGIC_VECTOR(4 downto 0); imm : STD_LOGIC_VECTOR(31 downto 0); rs1 : STD_LOGIC_VECTOR(4 downto 0))
 return STD_LOGIC_VECTOR is 
 begin 
     return ITYPE(imm,rs1,"010",rd,"0000011");

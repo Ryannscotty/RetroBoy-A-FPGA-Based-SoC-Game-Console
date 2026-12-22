@@ -68,11 +68,13 @@ signal  RD_WB_INT               : STD_LOGIC_VECTOR(4 downto 0);
 signal  RS1_D_OUT_INT           : STD_LOGIC_VECTOR(4 downto 0);
 signal  RS2_D_OUT_INT           : STD_LOGIC_VECTOR(4 downto 0);
 signal  RD_E_OUT_INT            : STD_LOGIC_VECTOR(4 downto 0);
+signal  PCSRC_INT               : STD_LOGIC;
 signal  RegWrite_MEM_INT        : STD_LOGIC;
 signal  RegWrite_WB_INT         : STD_LOGIC;
 signal  STALL_F_OUT_INT         : STD_LOGIC;
 signal  STALL_D_OUT_INT         : STD_LOGIC;
 signal  FLUSH_E_OUT_INT         : STD_LOGIC;
+signal  FLUSH_D_OUT_INT         : STD_LOGIC;
 
 
 
@@ -172,6 +174,7 @@ DATAPATH: entity work.DataPath_Top
                     RS2_EXE => RS2_EXE_INT,
                     RD_MEM => RD_MEM_INT,
                     RD_WB => RD_WB_INT,
+                    PCSRC => PCSRC_INT,
                     RS1_D_OUT => RS1_D_OUT_INT,
                     RS2_D_OUT => RS2_D_OUT_INT,
                     RegWrite_MEM => RegWrite_MEM_INT,
@@ -179,6 +182,7 @@ DATAPATH: entity work.DataPath_Top
                     RD_E_OUT => RD_E_OUT_INT,   
                     STALLF => STALL_F_OUT_INT,
                     STALLD => STALL_D_OUT_INT,
+                    FLUSHD => FLUSH_D_OUT_INT,
                     FLUSHE => FLUSH_E_OUT_INT
                     
                 );
@@ -197,11 +201,13 @@ HAZARD_UNIT: entity work.hazard_unit_top
                     RegWrite_M => RegWrite_MEM_INT,
                     RD_WB => RD_WB_INT,
                     RegWrite_WB => RegWrite_WB_INT,
+                    PCSrc => PCSRC_INT,
                 -------------------- OUTPUTS ----------------------------------
                     ForwardA_E => ForwardA_E_IN_INT,
                     ForwardB_E => ForwardB_E_IN_INT,
                     STALL_F_OUT => STALL_F_OUT_INT,
                     STALL_D_OUT => STALL_D_OUT_INT,
+                    FLUSH_D_OUT => FLUSH_D_OUT_INT,
                     FLUSH_E_OUT => FLUSH_E_OUT_INT
                     
                 );

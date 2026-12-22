@@ -7,7 +7,7 @@ port
 (
     CLKIN                   : IN STD_LOGIC;
     EN                      : IN STD_LOGIC;
-    CLR                     : IN STD_LOGIC := '0';  -- '1' loads a bubble: RESET now, (RESET or FlushD) with a hazard unit
+    CLR                     : IN STD_LOGIC;  -- '1' loads a bubble: RESET now, (RESET or FlushD) with a hazard unit
     INSTRUCTION_MEM_IN      : IN STD_LOGIC_VECTOR(31 downto 0);
     PC_IN                   : IN STD_LOGIC_VECTOR(31 downto 0);
     PCPLUS4_IN              : IN STD_LOGIC_VECTOR(31 downto 0);

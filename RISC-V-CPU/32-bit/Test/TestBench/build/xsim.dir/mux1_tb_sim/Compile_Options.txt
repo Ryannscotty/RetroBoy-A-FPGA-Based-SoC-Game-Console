@@ -1,0 +1,1 @@
+-L "machxo2" "mux1_tb" -s "mux1_tb_sim" 

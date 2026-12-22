@@ -17,11 +17,13 @@ port
     RegWrite_M      : IN STD_LOGIC;
     RD_WB           : IN STD_LOGIC_VECTOR(4 downto 0);
     RegWrite_WB     : IN STD_LOGIC;
+    PCSrc           : IN STD_LOGIC;
 -------------------- OUTPUTS ----------------------------------
     ForwardA_E      : OUT STD_LOGIC_VECTOR(1 downto 0);
     ForwardB_E      : OUT STD_LOGIC_VECTOR(1 downto 0);
     STALL_F_OUT     : OUT STD_LOGIC;
     STALL_D_OUT     : OUT STD_LOGIC;
+    FLUSH_D_OUT     : OUT STD_LOGIC;
     FLUSH_E_OUT     : OUT STD_LOGIC
 );
 end entity hazard_unit_top;
@@ -66,7 +68,9 @@ STALL_F_OUT <= lwStall;
 
 STALL_D_OUT <= lwStall;
 
-FLUSH_E_OUT <= lwStall;
+FLUSH_D_OUT <= PCSrc;
+
+FLUSH_E_OUT <= lwStall OR PCSrc;
 
 
 
