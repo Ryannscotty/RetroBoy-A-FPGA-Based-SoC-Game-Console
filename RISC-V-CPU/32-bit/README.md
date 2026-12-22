@@ -8,6 +8,11 @@
   <img src="../../Docs/RISCV_CPU.png" width="800" alt="RISCVCPU">
 </p>
 
+**The Memory Mapped IO Unit**
+<p align="center">
+  <img src="../../Docs/MMIO_Interface.png" width="800" alt="MMIO">
+</p>
+
 ## Features
 - RV32I base instructions, byte/half loads
 - Target: Artix-7 FPGA
