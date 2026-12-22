@@ -24,7 +24,6 @@ port
     Funct7_out              : IN STD_LOGIC;
     ALUControl              : IN STD_LOGIC_VECTOR(4 downto 0);
 ----------------- OUTPUTS  ----------------------------------
-    ZERO_OUT                : OUT STD_LOGIC;
     INSTRUC_MEM_DECODE      : OUT STD_LOGIC_VECTOR(31 downto 0);
 -------------------- OUTPUT/INPUT to/from DATA MEM Block ---------------
     ALURes                  : OUT STD_LOGIC_VECTOR(31 downto 0);
@@ -130,7 +129,7 @@ PROG_COUNTER: entity work.program_counter
                 port map
                 (
                     CLKIN => CLK,
-                    EN => STALLF,
+                    STALLF => STALLF,
                     RST => RESET,
                     PC_NEXT => PC_NEXT_FETCH, -- input from mux1 
                     PC => PC_OUT_FETCH_i -- output to instruction memory 
@@ -161,7 +160,8 @@ FETCH_PIPELINE: entity work.dec_pipeline
                     port map 
                     (
                         CLKIN => CLK,
-                        EN  => STALLD,
+                        STALLD  => STALLD,
+                        RESET => RESET,
                         CLR => FLUSHD,
                         INSTRUCTION_MEM_IN => INSTRUC_MEM_IN,
                         PC_IN => PC_OUT_FETCH_i,
@@ -202,7 +202,7 @@ DECODE_PIPELINE: entity work.exe_pipeline
                     (
                         CLK => CLK,
                         CLR => FLUSHE,
-
+                        RESET => RESET,
 ----------- INPUTS FROM CONTROL UNIT DECODE STAGE PIPELINE ----------
                         ResultSrc_DEC_IN => ResultSrc,                 
                         Memory_Write_Enable_DEC_IN => Memory_Write_Enable,       

@@ -10,7 +10,8 @@ use work.asm_packet.all;
 entity instr_mem is
 generic
 (
-    INSTRUC_MEM_HEXFILE     :  STRING := ""
+    INSTRUC_MEM_HEXFILE     :  STRING := "";
+    BITS                    : INTEGER := 6
 );
 port
 (
@@ -21,7 +22,7 @@ end entity instr_mem;
  
 architecture RTL of instr_mem is
  
-    constant ADDR_BITS : integer := 6;                          -- 2**6 = 64 words
+    constant ADDR_BITS : integer := BITS;                          -- 2**6 = 64 words
     type RAM_TYPE is array (0 to 2**ADDR_BITS - 1) of STD_LOGIC_VECTOR(31 downto 0);
 ---------------------- GET MEMORY FROM FILE FUNCTION ---------------------------
     -- One 8-digit hex word per line. Words not in the file stay 0.

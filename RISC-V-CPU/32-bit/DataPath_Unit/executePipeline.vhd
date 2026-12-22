@@ -8,6 +8,7 @@ port
 (
     CLK                              : IN STD_LOGIC;
     CLR                              : IN STD_LOGIC;  -- '1' loads a bubble: RESET now, (RESET or FlushE) with a hazard unit
+    RESET                            : IN STD_LOGIC;
 ----------- INPUTS FROM CONTROL UNIT DECODE STAGE PIPELINE ----------
     ResultSrc_DEC_IN                 : IN STD_LOGIC_VECTOR(1 downto 0);
     Memory_Write_Enable_DEC_IN       : IN STD_LOGIC;
@@ -68,7 +69,7 @@ process(CLK)
 begin
 
     if rising_edge(CLK) then
-        if CLR = '1' then
+        if CLR = '1' OR RESET = '1' then
             RD1_EXE_OUT <= (others => '0');
             RD2_EXE_OUT <= (others => '0');
             PC_EXE_OUT <= (others => '0');

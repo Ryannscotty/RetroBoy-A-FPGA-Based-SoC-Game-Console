@@ -14,6 +14,7 @@ architecture sim of instruction_mem is
     signal PC      : STD_LOGIC_VECTOR(31 downto 0);
     signal PC_NEXT : STD_LOGIC_VECTOR(31 downto 0);
     signal INSTR   : STD_LOGIC_VECTOR(31 downto 0);
+    signal STALLF   : STD_LOGIC;
 begin
 
     CLK     <= not CLK after 5 ns when RUNNING else '0';
@@ -24,7 +25,7 @@ begin
         port map (PC => PC, PC_NEXT => PC_NEXT);
 
     U_PC : entity work.program_counter
-        port map (CLKIN => CLK, RST => RST, PC_NEXT => PC_NEXT, PC => PC);
+        port map (CLKIN => CLK,STALLF => '0',RST => RST, PC_NEXT => PC_NEXT, PC => PC);
 
     U_IMEM : entity work.instr_mem
         port map (PC => PC, INSTRUCTIONS => INSTR);

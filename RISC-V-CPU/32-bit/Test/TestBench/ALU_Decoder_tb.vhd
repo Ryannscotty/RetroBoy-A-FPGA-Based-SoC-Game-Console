@@ -132,9 +132,9 @@ architecture sim of alu_tb is
   signal opb5       : std_logic := '0';
   signal funct7b5   : std_logic := '0';
   signal funct3     : std_logic_vector(2 downto 0) := "000";
-  signal ALUOp      : std_logic_vector(1 downto 0) := "00";
+  signal ALUOp      : std_logic_vector(2 downto 0) := "000";
   signal DecControl : ctl;
-
+  signal FUNCT7_IN  : std_logic_vector(6 downto 0) := (others => '0');
   -- Value as hex digits ('X' for undefined nibbles)
   function hex(v : std_logic_vector) return string is
     constant DIGITS : string(1 to 16) := "0123456789ABCDEF";
@@ -264,12 +264,13 @@ begin
     port map (
       SrcA       => SrcA,
       SrcB       => SrcB,
+      FUNCT7_IN => FUNCT7_IN,
       ALUControl => ALUControl,
       ALUResult  => ALUResult,
       Zero       => Zero
     );
 
-  dut_dec : entity work.aludec
+  dut_dec : entity work.alu_dec
     port map (
       opb5       => opb5,
       funct3     => funct3,

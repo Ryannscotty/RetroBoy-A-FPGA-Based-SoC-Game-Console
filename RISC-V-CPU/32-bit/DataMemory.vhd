@@ -13,7 +13,8 @@ use work.asm_packet.all;
 entity data_mem is
     generic
     (
-        DATA_MEM_HEXFILE         : STRING := ""
+        DATA_MEM_HEXFILE         : STRING := "";
+        BITS                     : INTEGER := 6
     );
     port
     (
@@ -32,7 +33,7 @@ architecture RTL of data_mem is
 
 ------------- MEM TEST ------------------------
  
-    constant ADDR_BITS : integer := 6;                          -- 2**6 = 64 words
+    constant ADDR_BITS : integer := BITS;                          -- 2**6 = 64 words
     type RAM_TYPE is array (0 to 2**ADDR_BITS - 1) of STD_LOGIC_VECTOR(31 downto 0);
  
 ---------------------- GET MEMORY FROM FILE FUNCTION ---------------------------

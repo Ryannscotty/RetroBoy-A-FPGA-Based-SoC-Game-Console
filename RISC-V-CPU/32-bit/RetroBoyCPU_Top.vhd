@@ -4,10 +4,15 @@ use ieee.numeric_std.all;
 
 
 entity retroboycpu is 
+generic 
+(
+    BITS        : INTEGER := 6
+);
 port
 (
     CLK         : IN STD_LOGIC;
-    RESET       : IN STD_LOGIC
+    RESET       : IN STD_LOGIC;
+    TestLed1    : OUT STD_LOGIC
 );
 end entity retroboycpu;
 
@@ -109,7 +114,8 @@ Control_Unit: entity work.control_unit_top
 INSTR_MEM: entity work.instr_mem
             generic map 
             (
-                INSTRUC_MEM_HEXFILE  => ""
+                INSTRUC_MEM_HEXFILE  => "",
+                BITS => BITS
             )
             port map
             (
@@ -122,7 +128,8 @@ INSTR_MEM: entity work.instr_mem
 DATA_MEM: entity work.data_mem
             generic map 
             (
-                DATA_MEM_HEXFILE => ""    
+                DATA_MEM_HEXFILE => "",
+                BITS => BITS
             )
             port map
             (
