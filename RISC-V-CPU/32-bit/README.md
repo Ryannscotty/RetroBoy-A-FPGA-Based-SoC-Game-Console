@@ -15,7 +15,7 @@
 - ✅ Implement Single-Cycle Processor
 - ✅ Implement 5-stage Pipeline
 - ✅ Hazard unit (Data hazards support-->forwarding,stalls)
-- [ ] Hazard unit (Control hazards support-->flush,bubbles)
+- ✅ Hazard unit (Control hazards support-->flush,bubbles)
 - [ ] Memory-mapped I/O Unit
 - [ ] GPIO MMIO Peripheral
 - [ ] Test Blinky Led
