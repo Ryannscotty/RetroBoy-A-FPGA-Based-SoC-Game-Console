@@ -23,17 +23,27 @@ port
     JALR_SEL                : IN STD_LOGIC;
     Funct7_out              : IN STD_LOGIC;
     ALUControl              : IN STD_LOGIC_VECTOR(4 downto 0);
+--------------- INPUTS FROM MMIO BRIDGE TO MMIO CONTROLLER -------------------------------------
+    MMIO_CS                 : IN STD_LOGIC;
+    MMIO_WR_EN              : IN STD_LOGIC;
+    MMIO_RD_EN              : IN STD_LOGIC;
+    MMIO_Addr_IN            : IN STD_LOGIC_VECTOR(31 downto 0);
+    MMIO_WR_Data            : IN STD_LOGIC_VECTOR(31 downto 0);
+--------------- INPUT TO WRITEBACK STAGE PIPELINE ---------------------------------------
+    IsIOFlag                : IN STD_LOGIC;
 ----------------- OUTPUTS  ----------------------------------
     INSTRUC_MEM_DECODE      : OUT STD_LOGIC_VECTOR(31 downto 0);
 -------------------- OUTPUT/INPUT to/from DATA MEM Block ---------------
-    ALURes                  : OUT STD_LOGIC_VECTOR(31 downto 0);
-    WriteData               : OUT STD_LOGIC_VECTOR(31 downto 0);
     DataMem_RD_IN           : IN STD_LOGIC_VECTOR(31 downto 0);
-    DataMEM_WR_EN           : OUT STD_LOGIC;
-    DataMem_FUNCT3          : OUT STD_LOGIC_VECTOR(2 downto 0);
 ---------------- OUTPUTS/INPUTS TO INSTRUCTION MEMORY  ---------------------------------
     Fetchaddress_OUT        : OUT STD_LOGIC_VECTOR(31 downto 0);
     FetchEnable_OUT         : OUT STD_LOGIC;
+----------------- OUTPUT TO MMIO BRIDGE ----------------------------------------------
+    MMIO_Funct3             : OUT STD_LOGIC_VECTOR(2 downto 0);
+    MMIO_ReadFlag           : OUT STD_LOGIC;
+    MMIO_WRFlag             : OUT STD_LOGIC;
+    MMIO_WriteData          : OUT STD_LOGIC_VECTOR(31 downto 0);
+    MMIO_Addr               : OUT STD_LOGIC_VECTOR(31 downto 0);
 ---------------- INPUTS/OUTPUTS FROM HAZARD UNIT TOP LEVEL -------------------------
     STALLF                  : IN STD_LOGIC;
     STALLD                  : IN STD_LOGIC;
@@ -58,7 +68,11 @@ end entity DataPath_Top;
 
 architecture rtl of DataPath_Top is
 
-signal nRST     : STD_LOGIC;    
+signal nRST     : STD_LOGIC;
+signal ADDR_WB  : STD_LOGIC_VECTOR(1 downto 0);
+signal FUNCT3   : STD_LOGIC_VECTOR(2 downto 0);
+signal ReadData : STD_LOGIC_VECTOR(31 downto 0);
+signal load     : STD_LOGIC;
 ------------------ Register file Params -----------------------
 signal RD1_INT,RD2_INT                                   : STD_LOGIC_VECTOR(31 downto 0);
 ------------------ sign extender Params -----------------------
@@ -117,6 +131,11 @@ signal RS2_E_Hazard_in          :   STD_LOGIC_VECTOR(4 downto 0);
 -------------------- INSTRUCTION MEMORY ----------------------------------------------------------
 signal Fetchaddress             : STD_LOGIC_VECTOR(31 downto 0);
 signal FetchEnable              : STD_LOGIC;
+---------------------- MMIO CONTROLLER ------------------------------------------------------------
+signal LE_ReadData              : STD_LOGIC_VECTOR(31 downto 0);
+signal MMIO_RD_WB_OUT_INT       : STD_LOGIC_VECTOR(31 downto 0);
+signal IsIOFlag_OUT_INT         : STD_LOGIC;
+signal MMIO_RD_IN_INT           : STD_LOGIC_VECTOR(31 downto 0);
 
 begin
 
@@ -319,6 +338,15 @@ MEM_PIPELINE: entity work.mem_pipeline
                     Funct3_MEM_OUT => Funct3_MEM_OUT_INT
                     
                 );
+
+
+load <= '1' when ResultSrc_MEM_OUT_INT = "01" else '0';               
+---------------------- OUTPUTS TO MMIO BRIDGE -------------------------
+MMIO_Funct3 <= Funct3_MEM_OUT_INT;
+MMIO_ReadFlag   <= load;
+MMIO_WRFlag <= Memory_Write_Enable_MEM_OUT_INT;
+MMIO_WriteData  <= WriteData_MEM_OUT_INT;
+MMIO_Addr   <= ALUResult_MEM_OUT_INT;
 --------------------- MEMORY/WRITEBACK STAGE PIPELINE -----------------------------------
 WRITEBACK_PIEPLINE: entity work.wb_pipeline
                     port map
@@ -329,33 +357,48 @@ WRITEBACK_PIEPLINE: entity work.wb_pipeline
                     RegWrite_WB_IN => Register_Write_Enable_MEM_OUT_INT,
                     ResultSRC_WB_IN => ResultSrc_MEM_OUT_INT,
                     ALUResult_WB_IN => ALUResult_MEM_OUT_INT,
-                    DataMem_RD_WB_IN => DataMem_RD_IN, -- input from data memory block module 
+                    MMIO_RD_WB_IN => MMIO_RD_IN_INT, -- input from MMIO Controller read data module
+                    IsIOFlag    => IsIOFlag,
                     RD_WB_IN => RD_MEM_OUT_INT,
                     PCPLUS4_WB_IN => PCPLUS4_MEM_OUT_INT,
+                    ALUResult_WB_BITS => ALUResult_MEM_OUT_INT(1 downto 0),
+                    FUNCT3_MEM_IN => Funct3_MEM_OUT_INT,
                     ------------- OUTPUTS ---------------------------------------
+                    ALUResult_WB_BITS_OUT => ADDR_WB,
+                    IsIOFlag_OUT    => IsIOFlag_OUT_INT,
+                    FUNCT3_WB_OUT => FUNCT3,
                     RegWrite_WB_OUT => RegWrite_WB_OUT_INT,
                     ResultSRC_WB_OUT => ResultSRC_WB_OUT_INT,
                     ALUResult_WB_OUT => ALUResult_WB_OUT_INT,
-                    DataMem_RD_WB_OUT => DataMem_RD_WB_OUT_INT,
+                    MMIO_RD_WB_OUT => MMIO_RD_WB_OUT_INT,
                     RD_WB_OUT => RD_WB_OUT_INT,
                     PCPLUS4_WB_OUT => PCPLUS4_WB_OUT_INT
                     
                     );
+------------------ MUX for Load Extenders INPUT ----------------
+
+LE_ReadData <= MMIO_RD_WB_OUT_INT when IsIOFlag_OUT_INT = '1' else DataMem_RD_IN; 
+
+-------- BLOCK FOR LOAD EXTENDER ---------------------
+LoadExtender: entity work.loadextender 
+                port map
+                (
+                    -- inputs ---
+                    raw_word => LE_ReadData,  -- input from data memory block module 
+                    addr_WB => ADDR_WB,
+                    funct3_WB => FUNCT3,
+                    -- outputs --
+                    ReadData => ReadData
+                );
 
 mux3_inst: entity work.mux3
  port map(
     RESULT_Src => ResultSRC_WB_OUT_INT,
     ALU_RESULT => ALUResult_WB_OUT_INT,
-    READ_MEM_DATA => DataMem_RD_WB_OUT_INT,
+    READ_MEM_DATA =>  ReadData,
     PCPLus4 => PCPLUS4_WB_OUT_INT,
     RESULT_OUT => RESULT
 );      
------------------ INPUTS TO DATA MEMORY BLOCK --------
-DataMEM_WR_EN <= Memory_Write_Enable_MEM_OUT_INT;   --
-ALURes <= ALUResult_MEM_OUT_INT;                    --
-WriteData <= WriteData_MEM_OUT_INT;                 --
-DataMem_FUNCT3 <= Funct3_MEM_OUT_INT;               --
-------------------------------------------------------
 ----------------- OUTPUTS TO HAZARD UNIT (MEM / WB stages) --------
 RD_MEM       <= RD_MEM_OUT_INT;
 RegWrite_MEM <= Register_Write_Enable_MEM_OUT_INT;
@@ -388,9 +431,19 @@ hazard_unit_mux2_inst: entity work.hazard_unit_mux2
 
 
 
-
-
-
+----------------------------------------- MMIO CONTROLLER UNIT ------------------------------------------
+MMIO_CONTROLLER: entity work.mmio_controller
+                    port map
+                    (
+                    ------------- INPUT --------------------
+                        MMIO_CS => MMIO_CS,
+                        MMIO_WR_EN => MMIO_WR_EN,
+                        MMIO_RD_EN => MMIO_RD_EN,
+                        MMIO_Addr_IN => MMIO_Addr_IN,
+                        MMIO_WR_Data => MMIO_WR_Data,
+                     ----------- OUTPUT ------------------
+                        MMIO_ReadData   => MMIO_RD_IN_INT
+                    );
 
 
 

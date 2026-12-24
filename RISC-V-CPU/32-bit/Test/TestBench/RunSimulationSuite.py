@@ -60,6 +60,7 @@ SOURCE_FILES = [
         "../../Control_Unit/*.vhd",
         "../../DataPath_Unit/*.vhd",
         "../../Harzard_Unit/*.vhd",
+        "../../MMIO_Unit/**/*.vhd",                 # MMIO controller and its peripheral cores
         "../../Test/*.vhd",
         "../TestBench/Utils/*.vhd",                 # helpers: compiled, no testbench needed
         "../TestBench/Mock_Instructions/*.txt",     # data files the testbenches open

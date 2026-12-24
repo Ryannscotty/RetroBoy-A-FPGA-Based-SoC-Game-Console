@@ -52,11 +52,12 @@ signal INSTRUC_MEM_DECODE_OUT : STD_LOGIC_VECTOR(31 downto 0);
 --**********************************  DATA MEMORY UNIT          ******************************************--
 --********************************************************************************************************--
 --********************************************************************************************************--
-signal ALURes_INT           : STD_LOGIC_VECTOR(31 downto 0); 
-signal WriteData_INT        : STD_LOGIC_VECTOR(31 downto 0);
-signal DataMEM_WR_EN_INT    : STD_LOGIC;
+signal DM_WR_EN_INT         : STD_LOGIC;
+signal DM_Addr_INT          : STD_LOGIC_VECTOR(31 downto 0);
+signal DM_WriteData_INT     : STD_LOGIC_VECTOR(31 downto 0);
 signal DataMem_RD_IN_INT    : STD_LOGIC_VECTOR(31 downto 0);
-signal DataMem_FUNCT3_INT   : STD_LOGIC_VECTOR(2 downto 0);   -- load/store size
+signal DM_Funct3_INT        : STD_LOGIC_VECTOR(2 downto 0);
+signal IsIOFlag_INT         : STD_LOGIC;
 --********************************************************************************************************--
 --********************************************************************************************************--
 --**********************************  HAZARD UNIT               ******************************************--
@@ -82,8 +83,21 @@ signal  FLUSH_E_OUT_INT         : STD_LOGIC;
 signal  FLUSH_D_OUT_INT         : STD_LOGIC;
 signal  Fetchaddress_INT        : STD_LOGIC_VECTOR(31 downto 0);
 signal  FetchEnable_INT         : STD_LOGIC;
-
-
+--********************************************************************************************************--
+--********************************************************************************************************--
+--**********************************  MMIO BRIDGE UNIT          ******************************************--
+--********************************************************************************************************--
+--********************************************************************************************************--
+signal MMIO_Funct3_INT          : STD_LOGIC_VECTOR(2 downto 0);
+signal MMIO_ReadFlag_INT        : STD_LOGIC;
+signal MMIO_WRFlag_INT          : STD_LOGIC;
+signal MMIO_WriteData_INT       : STD_LOGIC_VECTOR(31 downto 0);
+signal MMIO_Addr_INT            : STD_LOGIC_VECTOR(31 downto 0);
+signal MMIO_CS_INT                  : STD_LOGIC;
+signal MMIO_WR_EN_INT               : STD_LOGIC;
+signal MMIO_RD_EN_INT               : STD_LOGIC;
+signal MMIO_Addr_OUT_INT            : STD_LOGIC_VECTOR(31 downto 0);
+signal MMIO_WriteData_OUT_INT       : STD_LOGIC_VECTOR(31 downto 0);
 
 
 begin
@@ -136,11 +150,11 @@ DATA_MEM: entity work.data_mem
             port map
             (
                 CLKIN => CLK,
-                -------- INPUTS From MEMORY STAGE PIPELINE -----------------
-                MEM_WR_EN => DataMEM_WR_EN_INT,
-                FUNCT3 => DataMem_FUNCT3_INT,
-                ALU_RESULT_ADDR => ALURes_INT,
-                WR_DATA => WriteData_INT,
+                -------- INPUTS From MMIO BRIDGE -----------------
+                MEM_WR_EN => DM_WR_EN_INT,
+                FUNCT3 => DM_Funct3_INT,
+                ALU_RESULT_ADDR => DM_Addr_INT,
+                WR_DATA => DM_WriteData_INT,
                 --------- OUTPUT To WRITEBACK STAGE PIPELINE --------------------
                 RD => DataMem_RD_IN_INT
             );
@@ -170,12 +184,15 @@ DATAPATH: entity work.DataPath_Top
                 ------------ OUTPUTS/INPUTS To Instruction memory BLOCK -------------------
                     Fetchaddress_OUT => Fetchaddress_INT,
                     FetchEnable_OUT  => FetchEnable_INT,
-                ------------ OUTPUT/INPUT from memory pipeline to data memory block -----------
-                    ALURes => ALURes_INT,
-                    WriteData => WriteData_INT,
-                    DataMEM_WR_EN => DataMEM_WR_EN_INT,
-                    DataMem_FUNCT3 => DataMem_FUNCT3_INT,
-                    DataMem_RD_IN => DataMem_RD_IN_INT,
+                ------------ INPUT To The WriteBack Stage Pipeline -----------
+                   DataMem_RD_IN => DataMem_RD_IN_INT,
+                   IsIOFlag => IsIOFlag_INT,
+                ------------- OUTPUT TO MMIO BRIDGE's INPUT STAGE ---------------------------
+                    MMIO_Funct3 => MMIO_Funct3_INT,
+                    MMIO_ReadFlag => MMIO_ReadFlag_INT,
+                    MMIO_WRFlag => MMIO_WRFlag_INT,
+                    MMIO_WriteData => MMIO_WriteData_INT,
+                    MMIO_Addr => MMIO_Addr_INT, 
                 ------------ OUTPUTS/INPUT FOR HAZARD_UNIT ---------------------------------
                     ForwardA_E_IN => ForwardA_E_IN_INT,
                     ForwardB_E_IN => ForwardB_E_IN_INT,
@@ -193,7 +210,13 @@ DATAPATH: entity work.DataPath_Top
                     STALLF => STALL_F_OUT_INT,
                     STALLD => STALL_D_OUT_INT,
                     FLUSHD => FLUSH_D_OUT_INT,
-                    FLUSHE => FLUSH_E_OUT_INT
+                    FLUSHE => FLUSH_E_OUT_INT,
+                -------------------------- INPUT TO MMIO CONTROLLER ---------------------------
+                    MMIO_CS => MMIO_CS_INT,
+                    MMIO_WR_EN => MMIO_WR_EN_INT,
+                    MMIO_RD_EN => MMIO_RD_EN_INT,
+                    MMIO_Addr_IN => MMIO_Addr_OUT_INT,
+                    MMIO_WR_Data => MMIO_WriteData_OUT_INT
                     
                 );
 
@@ -224,7 +247,29 @@ HAZARD_UNIT: entity work.hazard_unit_top
 
 
 
-
+MMIO_BRIDGE: entity work.mmio_top -- MMIO BRIDGE ----
+                port map
+                (
+                --------------- INPUTS -------------
+                    Funct3          => MMIO_Funct3_INT,
+                    ADDR            => MMIO_Addr_INT,
+                    WriteFlag       => MMIO_WRFlag_INT,
+                    ReadFlag        => MMIO_ReadFlag_INT,
+                    WriteData       => MMIO_WriteData_INT,
+                ------------ OUTPUTS DATA MEMORY BLOCK  -------------------------
+                    DM_WR_EN        => DM_WR_EN_INT,
+                    DM_Addr         => DM_Addr_INT,
+                    DM_WriteData    => DM_WriteData_INT,
+                    DM_Funct3       => DM_Funct3_INT, 
+                ------------- OUTPUT TO WRITEBACK STAGE PIPELINE INSIDE DATAPATH TOP ---------
+                    IsIOFlag        => IsIOFlag_INT,
+                ------------ OUTPUTS MMIO CONTROLLER BLOCK INSIDE DATAPATH TOP ---------------------
+                     MMIO_CS        => MMIO_CS_INT,
+                     MMIO_WR_EN     => MMIO_WR_EN_INT,
+                     MMIO_RD_EN     => MMIO_RD_EN_INT, 
+                     MMIO_Addr      => MMIO_Addr_OUT_INT,
+                     MMIO_WR_Data   => MMIO_WriteData_OUT_INT
+                );
 
 
 

@@ -72,7 +72,12 @@ stalltest: process
 
 
 alias RD_M     is << signal .stallhazardtest_tb.dut.RD_MEM_INT        : STD_LOGIC_VECTOR(4 downto 0) >>;
-alias DataMem_ReadData is << signal .stallhazardtest_tb.dut.DataMem_RD_IN_INT   : STD_LOGIC_VECTOR(31 downto 0) >>;
+-- The lw is checked in Writeback, where its value reaches the register file.
+-- Since C3 the data memory output is a raw word that arrives one edge after the
+-- load's Memory cycle, so it can't be checked while the lw is in Memory.
+alias RD_WB     is << signal .stallhazardtest_tb.dut.RD_WB_INT         : STD_LOGIC_VECTOR(4 downto 0) >>;
+alias REG_WRITE_WB is << signal .stallhazardtest_tb.dut.RegWrite_WB_INT : STD_LOGIC >>;
+alias RESULT_WB is << signal .stallhazardtest_tb.dut.DATAPATH.RESULT   : STD_LOGIC_VECTOR(31 downto 0) >>;
 alias RESULT_M is << signal .stallhazardtest_tb.dut.ALURes_INT        : STD_LOGIC_VECTOR(31 downto 0) >>;
 alias RS1_E    is << signal .stallhazardtest_tb.dut.DATAPATH.RD1_EXE_OUT_INT       : STD_LOGIC_VECTOR(31 downto 0) >>;
 alias RS2_D    is << signal .stallhazardtest_tb.dut.DATAPATH.RD2_INT       : STD_LOGIC_VECTOR(31 downto 0) >>;
@@ -86,10 +91,18 @@ variable errors : natural := 0;
         for cycle in 1 to 20 loop
         wait until falling_edge(INT_CLK);
 
-        -- the instruction in Memory, and the s7 it used
-        if RD_M = s7 then
-            print("lw s7, 40(s5)    s7 = " & to_hstring(DataMem_ReadData));
-        elsif RD_M = s8 then
+        -- the lw, checked in Writeback: the value written to s7
+        if REG_WRITE_WB = '1' and RD_WB = s7 then
+            print("lw s7, 40(s5)    s7 = " & to_hstring(RESULT_WB));
+            seen := seen + 1;
+            if RESULT_WB /= S7_EXPECTED then
+                print("    should be " & to_hstring(S7_EXPECTED));
+                errors := errors + 1;
+            end if;
+        end if;
+
+        -- the instructions after it, in Memory, and the s7 each one used
+        if RD_M = s8 then
             print("and s8, s7, t3   s7 = " & to_hstring(RESULT_M));
         elsif RD_M = t2 then
             print("or  t2, s6, s7   s7 = " & to_hstring(RESULT_M));
@@ -97,13 +110,7 @@ variable errors : natural := 0;
             print("and s3, s7, s2   s7 = " & to_hstring(RESULT_M));
         end if;
 
-        if RD_M = s7 then
-            seen := seen + 1;
-            if DataMem_ReadData /= S7_EXPECTED then
-                print("    should be " & to_hstring(S7_EXPECTED));
-                errors := errors + 1;
-            end if;
-        elsif(RD_M = s8) then 
+        if(RD_M = s8) then 
             seen := seen + 1;
             if RESULT_M /= S7_EXPECTED then
                 print("    should be " & to_hstring(S7_EXPECTED));
@@ -126,7 +133,7 @@ variable errors : natural := 0;
     end loop;
 
     if seen /= 4 then
-        print("only " & integer'image(seen) & " of the 4 instructions reached Memory");
+        print("only " & integer'image(seen) & " of the 4 instructions were seen (the lw in Writeback, the other 3 in Memory)");
         errors := errors + 1;
     end if;
     if errors = 0 then

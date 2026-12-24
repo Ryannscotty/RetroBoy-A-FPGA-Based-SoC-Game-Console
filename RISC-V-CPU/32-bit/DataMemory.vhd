@@ -81,10 +81,14 @@ begin
                 wr_lanes <= WR_DATA(7 downto 0) & WR_DATA(7 downto 0) &
                             WR_DATA(7 downto 0) & WR_DATA(7 downto 0);
                 case ALU_RESULT_ADDR(1 downto 0) is
-                    when "00"   => byte_en <= "0001";
-                    when "01"   => byte_en <= "0010";
-                    when "10"   => byte_en <= "0100";
-                    when others => byte_en <= "1000";
+                    when "00"   => 
+                        byte_en <= "0001";
+                    when "01"   => 
+                        byte_en <= "0010";
+                    when "10"   => 
+                        byte_en <= "0100";
+                    when others => 
+                        byte_en <= "1000";
                 end case;
             when "01" =>                                    -- sh: one halfword
                 wr_lanes <= WR_DATA(15 downto 0) & WR_DATA(15 downto 0);
@@ -109,30 +113,32 @@ begin
                     end if;
                 end loop;
             end if;
+            word <= memory(word_addr);
         end if;
     end process;
 
+    RD <= word;
     ----------------------- LOADS: lb / lh / lw / lbu / lhu ------------------------
-    word <= memory(word_addr);
+   -- word <= memory(word_addr);
 
-    with ALU_RESULT_ADDR(1 downto 0) select
-        rd_byte <= word(7 downto 0)   when "00",
-                   word(15 downto 8)  when "01",
-                   word(23 downto 16) when "10",
-                   word(31 downto 24) when others;
+--    with ALU_RESULT_ADDR(1 downto 0) select
+--        rd_byte <= word(7 downto 0)   when "00",
+--                   word(15 downto 8)  when "01",
+--                   word(23 downto 16) when "10",
+--                   word(31 downto 24) when others;
 
-    rd_half <= word(31 downto 16) when ALU_RESULT_ADDR(1) = '1' else word(15 downto 0);
+--    rd_half <= word(31 downto 16) when ALU_RESULT_ADDR(1) = '1' else word(15 downto 0);
 
-    process(FUNCT3, word, rd_byte, rd_half)
-    begin
-        case FUNCT3 is
-            when "000"  => RD <= STD_LOGIC_VECTOR(RESIZE(SIGNED(rd_byte), 32));    -- lb:  sign-extend
-            when "001"  => RD <= STD_LOGIC_VECTOR(RESIZE(SIGNED(rd_half), 32));    -- lh:  sign-extend
-            when "100"  => RD <= STD_LOGIC_VECTOR(RESIZE(UNSIGNED(rd_byte), 32));  -- lbu: zero-extend
-            when "101"  => RD <= STD_LOGIC_VECTOR(RESIZE(UNSIGNED(rd_half), 32));  -- lhu: zero-extend
-            when others => RD <= word;                                             -- lw
-        end case;
-    end process;
+--    process(FUNCT3, word, rd_byte, rd_half)
+--    begin
+--        case FUNCT3 is
+--            when "000"  => RD <= STD_LOGIC_VECTOR(RESIZE(SIGNED(rd_byte), 32));    -- lb:  sign-extend
+--            when "001"  => RD <= STD_LOGIC_VECTOR(RESIZE(SIGNED(rd_half), 32));    -- lh:  sign-extend
+--            when "100"  => RD <= STD_LOGIC_VECTOR(RESIZE(UNSIGNED(rd_byte), 32));  -- lbu: zero-extend
+--            when "101"  => RD <= STD_LOGIC_VECTOR(RESIZE(UNSIGNED(rd_half), 32));  -- lhu: zero-extend
+--            when others => RD <= word;                                             -- lw
+--        end case;
+--    end process;
 
 
 end architecture RTL;
