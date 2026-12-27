@@ -25,10 +25,7 @@ port
     ALUControl              : IN STD_LOGIC_VECTOR(4 downto 0);
 --------------- INPUTS FROM MMIO BRIDGE TO MMIO CONTROLLER -------------------------------------
     MMIO_CS                 : IN STD_LOGIC;
-    MMIO_WR_EN              : IN STD_LOGIC;
-    MMIO_RD_EN              : IN STD_LOGIC;
-    MMIO_Addr_IN            : IN STD_LOGIC_VECTOR(31 downto 0);
-    MMIO_WR_Data            : IN STD_LOGIC_VECTOR(31 downto 0);
+    MMIO_Addr_IN            : IN STD_LOGIC_VECTOR(10 downto 0);
 --------------- INPUT TO WRITEBACK STAGE PIPELINE ---------------------------------------
     IsIOFlag                : IN STD_LOGIC;
 ----------------- OUTPUTS  ----------------------------------
@@ -44,6 +41,11 @@ port
     MMIO_WRFlag             : OUT STD_LOGIC;
     MMIO_WriteData          : OUT STD_LOGIC_VECTOR(31 downto 0);
     MMIO_Addr               : OUT STD_LOGIC_VECTOR(31 downto 0);
+----------------- INPUTS FROM IO CORE ---------------------------------------------
+    TESTLED_CORE_RD         : IN STD_LOGIC_VECTOR(31 downto 0);
+----------------- OUTPUT TO IO CORES ----------------------------------------------
+    TestLedCore_CS          : OUT STD_LOGIC;
+    IO_CORE_REG_ADDR        : OUT STD_LOGIC_VECTOR(4 downto 0);
 ---------------- INPUTS/OUTPUTS FROM HAZARD UNIT TOP LEVEL -------------------------
     STALLF                  : IN STD_LOGIC;
     STALLD                  : IN STD_LOGIC;
@@ -384,7 +386,7 @@ LoadExtender: entity work.loadextender
                 port map
                 (
                     -- inputs ---
-                    raw_word => LE_ReadData,  -- input from data memory block module 
+                    raw_word => LE_ReadData,  -- input from data memory block module or MMIO  
                     addr_WB => ADDR_WB,
                     funct3_WB => FUNCT3,
                     -- outputs --
@@ -435,17 +437,19 @@ hazard_unit_mux2_inst: entity work.hazard_unit_mux2
 MMIO_CONTROLLER: entity work.mmio_controller
                     port map
                     (
-                    ------------- INPUT --------------------
+                    ------------- INPUT FROM MMIO BRIDGE --------------------
                         MMIO_CS => MMIO_CS,
-                        MMIO_WR_EN => MMIO_WR_EN,
-                        MMIO_RD_EN => MMIO_RD_EN,
-                        MMIO_Addr_IN => MMIO_Addr_IN,
-                        MMIO_WR_Data => MMIO_WR_Data,
-                     ----------- OUTPUT ------------------
-                        MMIO_ReadData   => MMIO_RD_IN_INT
+                        MMIO_Addr_IN => MMIO_Addr_IN(10 downto 5),
+                    ------------ INPUTS FROM IO CORE(Read Data) -----------
+                        TESTLED_CORE_RD_Data => TESTLED_CORE_RD,    
+                    
+                    -------- OUTPUT TO WRITEBACK_PIEPLINE ------------------------
+                        ReadData_OUT => MMIO_RD_IN_INT,   
+                    -------- OUTPUTS TO IO CORES --------------------------
+                        TestLedCore_CS => TestLedCore_CS
                     );
 
-
+IO_CORE_REG_ADDR <= MMIO_Addr_IN(4 downto 0);
 
 
 

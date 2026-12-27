@@ -12,7 +12,7 @@ port
 (
     CLK         : IN STD_LOGIC;
     RESET       : IN STD_LOGIC;
-    TestLed1    : OUT STD_LOGIC
+    TestLedS    : OUT STD_LOGIC_VECTOR(2 downto 0)
 );
 end entity retroboycpu;
 
@@ -96,9 +96,11 @@ signal MMIO_Addr_INT            : STD_LOGIC_VECTOR(31 downto 0);
 signal MMIO_CS_INT                  : STD_LOGIC;
 signal MMIO_WR_EN_INT               : STD_LOGIC;
 signal MMIO_RD_EN_INT               : STD_LOGIC;
-signal MMIO_Addr_OUT_INT            : STD_LOGIC_VECTOR(31 downto 0);
+signal MMIO_Addr_OUT_INT            : STD_LOGIC_VECTOR(10 downto 0);
 signal MMIO_WriteData_OUT_INT       : STD_LOGIC_VECTOR(31 downto 0);
-
+signal IO_CORE_ADDR                 : STD_LOGIC_VECTOR(4 downto 0);
+signal TestLed_cs                   : STD_LOGIC;
+signal TESTLED_RD_INT               : STD_LOGIC_VECTOR(31 downto 0);
 
 begin
 
@@ -211,12 +213,14 @@ DATAPATH: entity work.DataPath_Top
                     STALLD => STALL_D_OUT_INT,
                     FLUSHD => FLUSH_D_OUT_INT,
                     FLUSHE => FLUSH_E_OUT_INT,
+                -------------- INPUT FROM IO CORES --------------------------------------------
+                    TESTLED_CORE_RD => TESTLED_RD_INT,
+                -------------- OUTPUT TO IO CORES ---------------------------------------------
+                    TestLedCore_CS => TestLed_cs,
+                    IO_CORE_REG_ADDR => IO_CORE_ADDR,
                 -------------------------- INPUT TO MMIO CONTROLLER ---------------------------
                     MMIO_CS => MMIO_CS_INT,
-                    MMIO_WR_EN => MMIO_WR_EN_INT,
-                    MMIO_RD_EN => MMIO_RD_EN_INT,
-                    MMIO_Addr_IN => MMIO_Addr_OUT_INT,
-                    MMIO_WR_Data => MMIO_WriteData_OUT_INT
+                    MMIO_Addr_IN => MMIO_Addr_OUT_INT
                     
                 );
 
@@ -274,7 +278,24 @@ MMIO_BRIDGE: entity work.mmio_top -- MMIO BRIDGE ----
 
 
 
-
+TEST_LEDs_CORE: entity work.testled_gpio_core
+                port map 
+                (
+                ----------- INPUT 
+                    CLKIN => CLK,
+                    RESET => RESET,
+                ----------- INPUT 
+                    ADDR => IO_CORE_ADDR,
+                    WR_Data => MMIO_WriteData_OUT_INT,
+                    WR_EN => MMIO_WR_EN_INT,
+                    RD_EN => MMIO_RD_EN_INT,
+                ----------- INPUT 
+                    TestLeds_CS => TestLed_cs,
+                ----------- OUTPUT 
+                    ReadData => TESTLED_RD_INT,
+                ----------- OUTPUT TO GPIO PIN 
+                    TestLEDS => TestLedS
+                );
 
 
 

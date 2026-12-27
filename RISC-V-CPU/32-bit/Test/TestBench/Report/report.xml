@@ -1,37 +1,69 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuites><testsuite name="vivado_simulation" tests="24" failures="21" skipped="0" time="27.537"><testcase classname="vivado_simulation" name="ALU" time="1.217"><failure message="ANALYZE FAIL">INFO: [VRFC 10-163] Analyzing VHDL file "/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_tb.vhd" into library work
+<testsuites><testsuite name="vivado_simulation" tests="32" failures="24" skipped="0" time="50.744"><testcase classname="vivado_simulation" name="ALU" time="1.018"><failure message="ANALYZE FAIL">INFO: [VRFC 10-163] Analyzing VHDL file "/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_tb.vhd" into library work
 INFO: [VRFC 10-3107] analyzing entity 'alu_tb'
-ERROR: [VRFC 10-3353] formal port 'funct7_in' has no actual or default value [/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_tb.vhd:213]
+ERROR: [VRFC 10-1471] type error near funct7_in ; current type std_logic_vector; expected type std_logic [/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_tb.vhd:217]
 ERROR: [VRFC 10-9458] unit 'sim' is ignored due to previous errors [/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_tb.vhd:29]
 INFO: [VRFC 10-8704] VHDL file '/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_tb.vhd' is ignored due to errors
 </failure><system-out>INFO: [VRFC 10-163] Analyzing VHDL file "/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_tb.vhd" into library work
 INFO: [VRFC 10-3107] analyzing entity 'alu_tb'
-ERROR: [VRFC 10-3353] formal port 'funct7_in' has no actual or default value [/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_tb.vhd:213]
+ERROR: [VRFC 10-1471] type error near funct7_in ; current type std_logic_vector; expected type std_logic [/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_tb.vhd:217]
 ERROR: [VRFC 10-9458] unit 'sim' is ignored due to previous errors [/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_tb.vhd:29]
 INFO: [VRFC 10-8704] VHDL file '/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_tb.vhd' is ignored due to errors
-</system-out></testcase><testcase classname="vivado_simulation" name="ALU_decoder" time="1.218"><failure message="ANALYZE FAIL">INFO: [VRFC 10-163] Analyzing VHDL file "/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_Decoder_tb.vhd" into library work
+</system-out></testcase><testcase classname="vivado_simulation" name="ALU_decoder" time="0.994"><failure message="ANALYZE FAIL">INFO: [VRFC 10-163] Analyzing VHDL file "/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_Decoder_tb.vhd" into library work
 INFO: [VRFC 10-3107] analyzing entity 'alu_tb'
-ERROR: [VRFC 10-3353] formal port 'funct7_in' has no actual or default value [/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_Decoder_tb.vhd:263]
-ERROR: [VRFC 10-2987] 'aludec' is not compiled in library 'work' [/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_Decoder_tb.vhd:272]
+ERROR: [VRFC 10-1471] type error near funct7_in ; current type std_logic_vector; expected type std_logic [/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_Decoder_tb.vhd:267]
+ERROR: [VRFC 10-719] formal port/generic &lt;opb5&gt; is not declared in &lt;alu_dec&gt; [/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_Decoder_tb.vhd:275]
+ERROR: [VRFC 10-3353] formal port 'op_bit_5' has no actual or default value [/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_Decoder_tb.vhd:273]
 ERROR: [VRFC 10-9458] unit 'sim' is ignored due to previous errors [/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_Decoder_tb.vhd:29]
 INFO: [VRFC 10-8704] VHDL file '/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_Decoder_tb.vhd' is ignored due to errors
 </failure><system-out>INFO: [VRFC 10-163] Analyzing VHDL file "/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_Decoder_tb.vhd" into library work
 INFO: [VRFC 10-3107] analyzing entity 'alu_tb'
-ERROR: [VRFC 10-3353] formal port 'funct7_in' has no actual or default value [/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_Decoder_tb.vhd:263]
-ERROR: [VRFC 10-2987] 'aludec' is not compiled in library 'work' [/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_Decoder_tb.vhd:272]
+ERROR: [VRFC 10-1471] type error near funct7_in ; current type std_logic_vector; expected type std_logic [/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_Decoder_tb.vhd:267]
+ERROR: [VRFC 10-719] formal port/generic &lt;opb5&gt; is not declared in &lt;alu_dec&gt; [/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_Decoder_tb.vhd:275]
+ERROR: [VRFC 10-3353] formal port 'op_bit_5' has no actual or default value [/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_Decoder_tb.vhd:273]
 ERROR: [VRFC 10-9458] unit 'sim' is ignored due to previous errors [/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_Decoder_tb.vhd:29]
 INFO: [VRFC 10-8704] VHDL file '/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/ALU_Decoder_tb.vhd' is ignored due to errors
-</system-out></testcase><testcase classname="vivado_simulation" name="datahazardtest" time="6.218"><system-out>
+</system-out></testcase><testcase classname="vivado_simulation" name="branchhazardtest" time="5.436"><system-out>
 ****** xsim v2025.1 (64-bit)
   **** SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
   **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
   **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
-  **** Start of session at: Sat Dec 19 11:01:14 2026
+  **** Start of session at: Sat Dec 26 23:25:59 2026
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 
-source xsim.dir/datahazardtest_tb_sim/xsim_script.tcl
-# xsim {datahazardtest_tb_sim} -autoloadwcfg -runall
+source xsim.dir/branchhazardtest_tb_sim/xsim_script.tcl
+# xsim {branchhazardtest_tb_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+ starting branch test ......
+x9 &lt;= 00000000
+x18 &lt;= 00000003
+x19 &lt;= 00000000
+x9 &lt;= 00000001
+x19 &lt;= 00000001
+x9 &lt;= 00000002
+x19 &lt;= 00000003
+x9 &lt;= 00000003
+x19 &lt;= 00000006
+x1 &lt;= 00000028
+x20 &lt;= 00000044
+x21 &lt;= 00000055
+PASS: branches, jal and jalr went to the right places, and no skipped instruction ran
+$stop called at time : 24200 ns
+exit
+INFO: [Common 17-206] Exiting xsim at Sat Dec 26 23:26:01 2026...
+</system-out></testcase><testcase classname="vivado_simulation" name="forwardhazardtest" time="5.530"><system-out>
+****** xsim v2025.1 (64-bit)
+  **** SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+  **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+  **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+  **** Start of session at: Sat Dec 26 23:26:04 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/forwardhazardtest_tb_sim/xsim_script.tcl
+# xsim {forwardhazardtest_tb_sim} -autoloadwcfg -runall
 Time resolution is 1 ps
 run -all
  starting forwarding test ......
@@ -40,28 +72,104 @@ sub s2, s8, s3   s8 = 0000000C   ForwardA = 10
 or  s9, t6, s8   s8 = 0000000C   ForwardB = 01
 and s7, s8, t2   s8 = 0000000C   ForwardA = 00
 PASS: s8 kept its value through all 4 instructions
-free(): invalid pointer
-FATAL_ERROR: Vivado Simulator kernel has discovered an exceptional condition from which it cannot recover. Process will terminate. For technical support on this issue, please open a WebCase with this project attached at http://www.xilinx.com/support.
-Time: 4 us  Iteration: 1  Process: /datahazardtest_tb/Test
-  File: /home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/datahazardtest_tb.vhd
+$stop called at time : 4 us
 exit
-INFO: [Common 17-206] Exiting xsim at Sat Dec 19 11:01:16 2026...
-</system-out></testcase><testcase classname="vivado_simulation" name="instruction_memory" time="1.225"><failure message="ANALYZE FAIL">INFO: [VRFC 10-163] Analyzing VHDL file "/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/instruction_memory_tb.vhd" into library work
-INFO: [VRFC 10-3107] analyzing entity 'instruction_mem'
-ERROR: [VRFC 10-3353] formal port 'en' has no actual or default value [/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/instruction_memory_tb.vhd:26]
-ERROR: [VRFC 10-9458] unit 'sim' is ignored due to previous errors [/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/instruction_memory_tb.vhd:10]
-INFO: [VRFC 10-8704] VHDL file '/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/instruction_memory_tb.vhd' is ignored due to errors
-</failure><system-out>INFO: [VRFC 10-163] Analyzing VHDL file "/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/instruction_memory_tb.vhd" into library work
-INFO: [VRFC 10-3107] analyzing entity 'instruction_mem'
-ERROR: [VRFC 10-3353] formal port 'en' has no actual or default value [/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/instruction_memory_tb.vhd:26]
-ERROR: [VRFC 10-9458] unit 'sim' is ignored due to previous errors [/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/instruction_memory_tb.vhd:10]
-INFO: [VRFC 10-8704] VHDL file '/home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/instruction_memory_tb.vhd' is ignored due to errors
-</system-out></testcase><testcase classname="vivado_simulation" name="Mux1" time="5.876"><system-out>
+INFO: [Common 17-206] Exiting xsim at Sat Dec 26 23:26:06 2026...
+</system-out></testcase><testcase classname="vivado_simulation" name="instruction_memory" time="5.280"><system-out>
 ****** xsim v2025.1 (64-bit)
   **** SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
   **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
   **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
-  **** Start of session at: Sat Dec 19 11:01:21 2026
+  **** Start of session at: Sat Dec 26 23:26:10 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/instruction_mem_sim/xsim_script.tcl
+# xsim {instruction_mem_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PC = 00000000   INSTRUCTION = 00000493   (reset)
+PC = 00000004   INSTRUCTION = 00300913
+PC = 00000008   INSTRUCTION = 00000993
+PC = 0000000C   INSTRUCTION = 00148493
+PC = 00000010   INSTRUCTION = 009989B3
+PC = 00000014   INSTRUCTION = FF249CE3
+PC = 00000018   INSTRUCTION = 00000663
+PC = 0000001C   INSTRUCTION = FFF00293
+PC = 00000020   INSTRUCTION = FFF00313
+PC = 00000024   INSTRUCTION = 018000EF
+PC = 00000024   INSTRUCTION = 018000EF   (held by stall)
+PC = 00000024   INSTRUCTION = 018000EF   (held by stall)
+PC = 00000028   INSTRUCTION = 05500A93
+PC = 0000002C   INSTRUCTION = 000A8463
+PC = 00000030   INSTRUCTION = 0000006F
+PC = 00000034   INSTRUCTION = FFF00393
+PC = 00000038   INSTRUCTION = FFF00E13
+PC = 0000003C   INSTRUCTION = 04400A13
+PC = 00000040   INSTRUCTION = 00008067
+PC = 00000044   INSTRUCTION = FFF00E93
+PC = 00000048   INSTRUCTION = FFF00F13
+PC = 0000004C   INSTRUCTION = 00000000
+PC = 00000050   INSTRUCTION = 00000000
+PC = 00000054   INSTRUCTION = 00000000
+PC = 00000058   INSTRUCTION = 00000000
+PC = 0000005C   INSTRUCTION = 00000000
+PC = 00000060   INSTRUCTION = 00000000
+PC = 00000064   INSTRUCTION = 00000000
+PC = 00000068   INSTRUCTION = 00000000
+PASS: 56 checks, the memory always held the instruction at the current PC
+exit
+INFO: [Common 17-206] Exiting xsim at Sat Dec 26 23:26:12 2026...
+</system-out></testcase><testcase classname="vivado_simulation" name="loadstoretest" time="5.547"><system-out>
+****** xsim v2025.1 (64-bit)
+  **** SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+  **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+  **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+  **** Start of session at: Sat Dec 26 23:26:15 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/loadstoretest_tb_sim/xsim_script.tcl
+# xsim {loadstoretest_tb_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+ starting load/store test ......
+x5 &lt;= 8BF31000
+x5 &lt;= 8BF312A1
+x9 &lt;= 8BF312A1
+x18 &lt;= FFFFFFA1
+x19 &lt;= 000000A1
+x20 &lt;= 00000012
+x21 &lt;= FFFFFFF3
+x22 &lt;= 0000008B
+x23 &lt;= FFFFFF8B
+x24 &lt;= 000012A1
+x25 &lt;= FFFF8BF3
+x26 &lt;= 00008BF3
+x10 &lt;= 000000F3
+x6 &lt;= 0000005C
+x7 &lt;= FFFFFB2E
+x27 &lt;= FB2E5CA1
+x11 &lt;= 5CF3FB2E
+x12 &lt;= FB2E5CA1
+x13 &lt;= FB2E5CA2
+x14 &lt;= FFFFFFA1
+x15 &lt;= FFFFFF42
+x16 &lt;= 0000005C
+x17 &lt;= 00005CF3
+x28 &lt;= 00005D4F
+x29 &lt;= FB2E5CA1
+x30 &lt;= FB2E5CA1
+PASS: every load width, offset and extension, and every store width, gave the right value
+$stop called at time : 24200 ns
+exit
+INFO: [Common 17-206] Exiting xsim at Sat Dec 26 23:26:17 2026...
+</system-out></testcase><testcase classname="vivado_simulation" name="Mux1" time="5.216"><system-out>
+****** xsim v2025.1 (64-bit)
+  **** SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+  **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+  **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+  **** Start of session at: Sat Dec 26 23:26:20 2026
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 
@@ -74,13 +182,13 @@ Time: 2320 ns  Iteration: 0  Process: /mux1_tb/stim_proc  File: /home/rscott/Des
 Note: mux1_tb PASSED
 Time: 2320 ns  Iteration: 0  Process: /mux1_tb/stim_proc  File: /home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/mux1_tb.vhd
 exit
-INFO: [Common 17-206] Exiting xsim at Sat Dec 19 11:01:23 2026...
-</system-out></testcase><testcase classname="vivado_simulation" name="Mux2" time="5.841"><failure message="RUN FAIL">
+INFO: [Common 17-206] Exiting xsim at Sat Dec 26 23:26:22 2026...
+</system-out></testcase><testcase classname="vivado_simulation" name="Mux2" time="5.197"><failure message="RUN FAIL">
 ****** xsim v2025.1 (64-bit)
   **** SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
   **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
   **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
-  **** Start of session at: Sat Dec 19 11:01:27 2026
+  **** Start of session at: Sat Dec 26 23:26:26 2026
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 
@@ -323,13 +431,13 @@ Failure: mux1_tb FAILED
 Time: 2320 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/mux2_tb.vhd
 $finish called at time : 2320 ns
 exit
-INFO: [Common 17-206] Exiting xsim at Sat Dec 19 11:01:29 2026...
+INFO: [Common 17-206] Exiting xsim at Sat Dec 26 23:26:28 2026...
 </failure><system-out>
 ****** xsim v2025.1 (64-bit)
   **** SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
   **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
   **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
-  **** Start of session at: Sat Dec 19 11:01:27 2026
+  **** Start of session at: Sat Dec 26 23:26:26 2026
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 
@@ -572,13 +680,13 @@ Failure: mux1_tb FAILED
 Time: 2320 ns  Iteration: 0  Process: /mux2_tb/stim_proc  File: /home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/mux2_tb.vhd
 $finish called at time : 2320 ns
 exit
-INFO: [Common 17-206] Exiting xsim at Sat Dec 19 11:01:29 2026...
-</system-out></testcase><testcase classname="vivado_simulation" name="RegisterFile" time="5.942"><system-out>
+INFO: [Common 17-206] Exiting xsim at Sat Dec 26 23:26:28 2026...
+</system-out></testcase><testcase classname="vivado_simulation" name="RegisterFile" time="5.332"><system-out>
 ****** xsim v2025.1 (64-bit)
   **** SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
   **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
   **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
-  **** Start of session at: Sat Dec 19 11:01:33 2026
+  **** Start of session at: Sat Dec 26 23:26:31 2026
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 
@@ -600,5 +708,47 @@ Time: 23276 ns  Iteration: 0  Process: /regfile_tb/stimulus  File: /home/rscott/
 Note: TEST PASSED
 Time: 23276 ns  Iteration: 0  Process: /regfile_tb/stimulus  File: /home/rscott/Desktop/RetroBoy-GameConsole/RetroBoy-A-FPGA-Based-SoC-Game-Console/RISC-V-CPU/32-bit/Test/TestBench/RegisterFile_tb.vhd
 exit
-INFO: [Common 17-206] Exiting xsim at Sat Dec 19 11:01:35 2026...
-</system-out></testcase><testcase classname="vivado_simulation" name="ADDER1" time="0.000"><failure message="NO TESTBENCH">expected TestBench/ADDER1_tb.vhd</failure><system-out>expected TestBench/ADDER1_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="ADDER2" time="0.000"><failure message="NO TESTBENCH">expected TestBench/ADDER2_tb.vhd</failure><system-out>expected TestBench/ADDER2_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="Control_Unit_Top" time="0.000"><failure message="NO TESTBENCH">expected TestBench/Control_Unit_Top_tb.vhd</failure><system-out>expected TestBench/Control_Unit_Top_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="DataMemory" time="0.000"><failure message="NO TESTBENCH">expected TestBench/DataMemory_tb.vhd</failure><system-out>expected TestBench/DataMemory_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="DataPath_Top" time="0.000"><failure message="NO TESTBENCH">expected TestBench/DataPath_Top_tb.vhd</failure><system-out>expected TestBench/DataPath_Top_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="decodePipeline" time="0.000"><failure message="NO TESTBENCH">expected TestBench/decodePipeline_tb.vhd</failure><system-out>expected TestBench/decodePipeline_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="executePipeline" time="0.000"><failure message="NO TESTBENCH">expected TestBench/executePipeline_tb.vhd</failure><system-out>expected TestBench/executePipeline_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="Harzard_Top" time="0.000"><failure message="NO TESTBENCH">expected TestBench/Harzard_Top_tb.vhd</failure><system-out>expected TestBench/Harzard_Top_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="Hazard_Unit_Mux1" time="0.000"><failure message="NO TESTBENCH">expected TestBench/Hazard_Unit_Mux1_tb.vhd</failure><system-out>expected TestBench/Hazard_Unit_Mux1_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="Hazard_Unit_Mux2" time="0.000"><failure message="NO TESTBENCH">expected TestBench/Hazard_Unit_Mux2_tb.vhd</failure><system-out>expected TestBench/Hazard_Unit_Mux2_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="main_decoder" time="0.000"><failure message="NO TESTBENCH">expected TestBench/main_decoder_tb.vhd</failure><system-out>expected TestBench/main_decoder_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="memoryPipeline" time="0.000"><failure message="NO TESTBENCH">expected TestBench/memoryPipeline_tb.vhd</failure><system-out>expected TestBench/memoryPipeline_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="Mux3" time="0.000"><failure message="NO TESTBENCH">expected TestBench/Mux3_tb.vhd</failure><system-out>expected TestBench/Mux3_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="ProgramCounter" time="0.000"><failure message="NO TESTBENCH">expected TestBench/ProgramCounter_tb.vhd</failure><system-out>expected TestBench/ProgramCounter_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="RetroBoyCPU_Top" time="0.000"><failure message="NO TESTBENCH">expected TestBench/RetroBoyCPU_Top_tb.vhd</failure><system-out>expected TestBench/RetroBoyCPU_Top_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="SignExtender" time="0.000"><failure message="NO TESTBENCH">expected TestBench/SignExtender_tb.vhd</failure><system-out>expected TestBench/SignExtender_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="writebackPipeline" time="0.000"><failure message="NO TESTBENCH">expected TestBench/writebackPipeline_tb.vhd</failure><system-out>expected TestBench/writebackPipeline_tb.vhd</system-out></testcase></testsuite></testsuites>
+INFO: [Common 17-206] Exiting xsim at Sat Dec 26 23:26:33 2026...
+</system-out></testcase><testcase classname="vivado_simulation" name="stallhazardtest" time="5.608"><system-out>
+****** xsim v2025.1 (64-bit)
+  **** SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+  **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+  **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+  **** Start of session at: Sat Dec 26 23:26:37 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/stallhazardtest_tb_sim/xsim_script.tcl
+# xsim {stallhazardtest_tb_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+Starting stall test ..........
+lw s7, 40(s5)    s7 = FFFFFFFF
+and s8, s7, t3   s7 = FFFFFFFF
+or  t2, s6, s7   s7 = FFFFFFFF
+and s3, s7, s2   s7 = FFFFFFFF
+PASS: s7 kept its value through all 4 instructions
+$stop called at time : 4 us
+exit
+INFO: [Common 17-206] Exiting xsim at Sat Dec 26 23:26:38 2026...
+</system-out></testcase><testcase classname="vivado_simulation" name="storehazardtest" time="5.586"><system-out>
+****** xsim v2025.1 (64-bit)
+  **** SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+  **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+  **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+  **** Start of session at: Sat Dec 26 23:26:42 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/storehazardtest_tb_sim/xsim_script.tcl
+# xsim {storehazardtest_tb_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+Starting store forwarding test ..........
+store to 00000000:  00000333
+store to 00000004:  00000444
+PASS: both stores wrote the forwarded value
+$stop called at time : 4 us
+exit
+INFO: [Common 17-206] Exiting xsim at Sat Dec 26 23:26:44 2026...
+</system-out></testcase><testcase classname="vivado_simulation" name="ADDER1" time="0.000"><failure message="NO TESTBENCH">expected TestBench/ADDER1_tb.vhd</failure><system-out>expected TestBench/ADDER1_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="ADDER2" time="0.000"><failure message="NO TESTBENCH">expected TestBench/ADDER2_tb.vhd</failure><system-out>expected TestBench/ADDER2_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="Control_Unit_Top" time="0.000"><failure message="NO TESTBENCH">expected TestBench/Control_Unit_Top_tb.vhd</failure><system-out>expected TestBench/Control_Unit_Top_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="DataMemory" time="0.000"><failure message="NO TESTBENCH">expected TestBench/DataMemory_tb.vhd</failure><system-out>expected TestBench/DataMemory_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="DataPath_Top" time="0.000"><failure message="NO TESTBENCH">expected TestBench/DataPath_Top_tb.vhd</failure><system-out>expected TestBench/DataPath_Top_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="decodePipeline" time="0.000"><failure message="NO TESTBENCH">expected TestBench/decodePipeline_tb.vhd</failure><system-out>expected TestBench/decodePipeline_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="executePipeline" time="0.000"><failure message="NO TESTBENCH">expected TestBench/executePipeline_tb.vhd</failure><system-out>expected TestBench/executePipeline_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="Harzard_Top" time="0.000"><failure message="NO TESTBENCH">expected TestBench/Harzard_Top_tb.vhd</failure><system-out>expected TestBench/Harzard_Top_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="Hazard_Unit_Mux1" time="0.000"><failure message="NO TESTBENCH">expected TestBench/Hazard_Unit_Mux1_tb.vhd</failure><system-out>expected TestBench/Hazard_Unit_Mux1_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="Hazard_Unit_Mux2" time="0.000"><failure message="NO TESTBENCH">expected TestBench/Hazard_Unit_Mux2_tb.vhd</failure><system-out>expected TestBench/Hazard_Unit_Mux2_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="loadextender" time="0.000"><failure message="NO TESTBENCH">expected TestBench/loadextender_tb.vhd</failure><system-out>expected TestBench/loadextender_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="main_decoder" time="0.000"><failure message="NO TESTBENCH">expected TestBench/main_decoder_tb.vhd</failure><system-out>expected TestBench/main_decoder_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="memoryPipeline" time="0.000"><failure message="NO TESTBENCH">expected TestBench/memoryPipeline_tb.vhd</failure><system-out>expected TestBench/memoryPipeline_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="mmio_controller" time="0.000"><failure message="NO TESTBENCH">expected TestBench/mmio_controller_tb.vhd</failure><system-out>expected TestBench/mmio_controller_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="mmio_top" time="0.000"><failure message="NO TESTBENCH">expected TestBench/mmio_top_tb.vhd</failure><system-out>expected TestBench/mmio_top_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="Mux3" time="0.000"><failure message="NO TESTBENCH">expected TestBench/Mux3_tb.vhd</failure><system-out>expected TestBench/Mux3_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="ProgramCounter" time="0.000"><failure message="NO TESTBENCH">expected TestBench/ProgramCounter_tb.vhd</failure><system-out>expected TestBench/ProgramCounter_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="RetroBoyCPU_Top" time="0.000"><failure message="NO TESTBENCH">expected TestBench/RetroBoyCPU_Top_tb.vhd</failure><system-out>expected TestBench/RetroBoyCPU_Top_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="SignExtender" time="0.000"><failure message="NO TESTBENCH">expected TestBench/SignExtender_tb.vhd</failure><system-out>expected TestBench/SignExtender_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="TestLed_GPIO_CORE" time="0.000"><failure message="NO TESTBENCH">expected TestBench/TestLed_GPIO_CORE_tb.vhd</failure><system-out>expected TestBench/TestLed_GPIO_CORE_tb.vhd</system-out></testcase><testcase classname="vivado_simulation" name="writebackPipeline" time="0.000"><failure message="NO TESTBENCH">expected TestBench/writebackPipeline_tb.vhd</failure><system-out>expected TestBench/writebackPipeline_tb.vhd</system-out></testcase></testsuite></testsuites>

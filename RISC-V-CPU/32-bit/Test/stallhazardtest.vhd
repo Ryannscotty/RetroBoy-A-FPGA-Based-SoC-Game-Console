@@ -74,8 +74,13 @@ signal IsIOFlag_INT                 : STD_LOGIC;
 signal MMIO_CS_INT                  : STD_LOGIC;
 signal MMIO_WR_EN_INT               : STD_LOGIC;
 signal MMIO_RD_EN_INT               : STD_LOGIC;
-signal MMIO_Addr_OUT_INT            : STD_LOGIC_VECTOR(31 downto 0);
+signal MMIO_Addr_OUT_INT            : STD_LOGIC_VECTOR(10 downto 0);   -- slot (10..5) and register (4..0)
 signal MMIO_WriteData_OUT_INT       : STD_LOGIC_VECTOR(31 downto 0);
+-- test LED GPIO core (slot 4), wired like RetroBoyCPU_Top
+signal IO_CORE_ADDR_INT             : STD_LOGIC_VECTOR(4 downto 0);    -- register bits, DataPath_Top -> core
+signal TestLed_CS_INT               : STD_LOGIC;                       -- controller chip-select -> core
+signal TESTLED_RD_INT               : STD_LOGIC_VECTOR(31 downto 0);   -- core read data -> controller
+signal TestLedS_INT                 : STD_LOGIC_VECTOR(2 downto 0);    -- LED pins (testbenches can watch these)
 --********************************************************************************************************--
 --********************************************************************************************************--
 --**********************************  HAZARD UNIT               ******************************************--
@@ -196,10 +201,10 @@ DATAPATH: entity work.DataPath_Top
                     MMIO_WriteData => WriteData_INT,
                     MMIO_Addr => ALURes_INT,
                     MMIO_CS => MMIO_CS_INT,
-                    MMIO_WR_EN => MMIO_WR_EN_INT,
-                    MMIO_RD_EN => MMIO_RD_EN_INT,
                     MMIO_Addr_IN => MMIO_Addr_OUT_INT,
-                    MMIO_WR_Data => MMIO_WriteData_OUT_INT,
+                    TESTLED_CORE_RD => TESTLED_RD_INT,
+                    TestLedCore_CS => TestLed_CS_INT,
+                    IO_CORE_REG_ADDR => IO_CORE_ADDR_INT,
                 ------------ OUTPUTS/INPUT FOR HAZARD_UNIT ---------------------------------
                     ForwardA_E_IN => ForwardA_E_IN_INT,
                     ForwardB_E_IN => ForwardB_E_IN_INT,
@@ -239,6 +244,20 @@ MMIO_BRIDGE: entity work.mmio_top
                     MMIO_RD_EN      => MMIO_RD_EN_INT,
                     MMIO_Addr       => MMIO_Addr_OUT_INT,
                     MMIO_WR_Data    => MMIO_WriteData_OUT_INT
+                );
+
+TEST_LEDS_CORE: entity work.testled_gpio_core
+                port map
+                (
+                    CLKIN       => CLKIN,
+                    RESET       => RESET,
+                    ADDR        => IO_CORE_ADDR_INT,
+                    WR_Data     => MMIO_WriteData_OUT_INT,
+                    WR_EN       => MMIO_WR_EN_INT,
+                    RD_EN       => MMIO_RD_EN_INT,
+                    TestLeds_CS => TestLed_CS_INT,
+                    ReadData    => TESTLED_RD_INT,
+                    TestLEDS    => TestLedS_INT
                 );
 
 HAZARD_UNIT: entity work.hazard_unit_top
