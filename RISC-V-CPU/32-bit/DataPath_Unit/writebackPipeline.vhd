@@ -41,19 +41,22 @@ begin
     process(CLK)
     begin
         if rising_edge(CLK) then
+            ------------ CONTROL BIT: cleared by CLR, so a cleared stage writes no register ----------
             if CLR = '1' then
-                RegWrite_WB_OUT <= '0';                 -- a cleared stage writes no register
+                RegWrite_WB_OUT <= '0';
             else
-                RegWrite_WB_OUT   <= RegWrite_WB_IN;
-                IsIOFlag_OUT    <= IsIOFlag;
-                ResultSRC_WB_OUT  <= ResultSRC_WB_IN;
-                ALUResult_WB_OUT  <= ALUResult_WB_IN;
-                MMIO_RD_WB_OUT <= MMIO_RD_WB_IN;  -- data memory read in the Memory stage
-                RD_WB_OUT         <= RD_WB_IN;
-                PCPLUS4_WB_OUT    <= PCPLUS4_WB_IN;
-                ALUResult_WB_BITS_OUT <= ALUResult_WB_BITS;
-                FUNCT3_WB_OUT <= FUNCT3_MEM_IN;
+                RegWrite_WB_OUT <= RegWrite_WB_IN;
             end if;
+            ------------ DATA FIELDS: loaded every edge (no reset, no enable) ------------------------
+            -- Their value in a cleared stage does not matter, because RegWrite_WB_OUT is '0'.
+            IsIOFlag_OUT          <= IsIOFlag;
+            ResultSRC_WB_OUT      <= ResultSRC_WB_IN;
+            ALUResult_WB_OUT      <= ALUResult_WB_IN;
+            MMIO_RD_WB_OUT        <= MMIO_RD_WB_IN;       -- MMIO controller read data (combinational in Memory)
+            RD_WB_OUT             <= RD_WB_IN;
+            PCPLUS4_WB_OUT        <= PCPLUS4_WB_IN;
+            ALUResult_WB_BITS_OUT <= ALUResult_WB_BITS;
+            FUNCT3_WB_OUT         <= FUNCT3_MEM_IN;
         end if;
     end process;
 

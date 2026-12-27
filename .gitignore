@@ -17,3 +17,5 @@ Electric-Designs/RetroBoy_HIL_Board/Libraries/joystick/.history
 RISC-V-CPU/32-bit/Test/TestBench/sim_test
 RISC-V-CPU/32-bit/Test/TestBench/build/
 RISC-V-CPU/32-bit/Diagrams/
+RISC-V-CPU/32-bit/BoardWrappers/Basys3_GUI_Build/
+RISC-V-CPU/32-bit/Docs/BoardWrapper_Reset_Bug.pdf

@@ -4,8 +4,6 @@ use ieee.std_logic_1164.all;
 use ieee.numeric_std.all;
 use ieee.std_logic_textio.all;
 use std.textio.all;
-use work.riscv_asm.all;
-use work.asm_packet.all;
 -- Data memory with byte and halfword access (RV32I loads and stores).
 --   FUNCT3 (instr 14:12): 000 lb/sb, 001 lh/sh, 010 lw/sw, 100 lbu, 101 lhu
 -- Accesses are assumed to be aligned (halfwords on even addresses, words on

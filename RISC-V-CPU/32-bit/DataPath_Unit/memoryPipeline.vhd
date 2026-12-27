@@ -43,19 +43,22 @@ begin
     process(CLK)
     begin
         if rising_edge(CLK) then
+            ------------ CONTROL BITS: cleared by CLR, so a cleared stage writes nothing ------------
             if CLR = '1' then
                 Register_Write_Enable_MEM_OUT <= '0';
                 Memory_Write_Enable_MEM_OUT <= '0';
             else
                 Register_Write_Enable_MEM_OUT <= Register_Write_Enable_EXE_IN;
-                ResultSrc_MEM_OUT <= ResultSrc_EXE_IN;
                 Memory_Write_Enable_MEM_OUT <= Memory_Write_Enable_EXE_IN;
-                ALUResult_MEM_OUT <= ALUResult_EXE_IN;
-                WriteData_MEM_OUT <= WriteData_MEM_IN;
-                RD_MEM_OUT <= RD_EXE_OUT_IN;
-                PCPLUS4_MEM_OUT <= PCPLUS4_OUT_D_IN;
-                Funct3_MEM_OUT <= Funct3_EXE_IN;
             end if;
+            ------------ DATA FIELDS: loaded every edge (no reset, no enable) ------------------------
+            -- Their value in a cleared stage does not matter, because both write enables are '0'.
+            ResultSrc_MEM_OUT <= ResultSrc_EXE_IN;
+            ALUResult_MEM_OUT <= ALUResult_EXE_IN;
+            WriteData_MEM_OUT <= WriteData_MEM_IN;
+            RD_MEM_OUT <= RD_EXE_OUT_IN;
+            PCPLUS4_MEM_OUT <= PCPLUS4_OUT_D_IN;
+            Funct3_MEM_OUT <= Funct3_EXE_IN;
         end if;
     end process;
 
