@@ -24,8 +24,8 @@ the board design, this board will act as an breakout testing harness with the ab
 - ✅ LCD Display
 - ✅ Game Cartridge Container
 - [ ] Power Network
-- [ ] Processor 1
-- [ ] Processor 2
+- [ ] Processor 1(Artix-7)
+- [ ] Processor 2(Zynq-7000s)
 - [ ] Flash,DDR3 and PSRAM Memory
 - [ ] Bluetooth Module
 - [ ] WiFi Module
