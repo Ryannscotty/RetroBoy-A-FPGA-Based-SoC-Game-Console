@@ -10,7 +10,7 @@ create_clock -name sys_clk_pin -period 10.000 -waveform {0 5} [get_ports CLKIN]
 ## CPU clock: mhz_1_div toggles every 50 CLKIN cycles (100 MHz / 100 = 1 MHz).
 ## It is made by a flip-flop, so Vivado must be told it is a clock derived from CLKIN.
 ## If the divider register is renamed, change mhz_1_div_reg here to match.
-create_generated_clock -name cpu_clk_1mhz -source [get_ports CLKIN] -divide_by 100 [get_pins mhz_1_div_reg/Q]
+create_generated_clock -name cpu_clk_1mhz -source [get_ports CLKIN] -divide_by 100 [get_pins mhz_50_div_reg/Q]
 
 ## ---------------------------------------------------------------------------
 ## Reset: centre button BTNC (active high, the wrapper synchronises it to CLKIN)
